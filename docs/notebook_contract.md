@@ -1,6 +1,6 @@
 # Notebook and shared-data contract
 
-Daniel prepares data once. Every owner imports it; nobody imports/runs another notebook or recreates splits. The working code lives in src modules. Notebook 00 completed its real-data CUDA run and validated the frozen 64 × 64 handoff. The README records the measured pilot results, observed counts and manifest hash. The remaining development templates are not completed experiments.
+Daniel prepares data once. Every owner imports it; nobody imports/runs another notebook or recreates splits. The working code lives in src modules. Notebook 00 completed its real-data CUDA run and validated the frozen 64 × 64 handoff. The README records the measured pilot results, observed counts and manifest hash. Notebooks 01–06 now share executable input/seed/readiness setup; their method experiments remain pending.
 
 ## Layout and ownership
 
@@ -28,6 +28,25 @@ Each experiment notebook (01–06) uses the same seven numbered sections:
 Use `**Owner:** Name` in the opening cell and state the actual implementation status. Keep experiment-specific instructions within the matching section, use the shared setup/import interface and preserve seeds and artifact names from configuration. A template or toy metric example is not an experimental result.
 
 Preparation (00) follows the same numbered presentation with its own inventory, duplicate review, partition checks and resolution/freeze workflow. It produces the artifacts rather than loading them. The master has an explicit setup section and retains the instructor's component numbering (0–7), while consuming the same prepared artifacts and preserving the final test gate.
+
+## Executable team starter
+
+All six component notebooks use `src/experiment_data.py` and the same reviewed
+manifest, normalization and source-archive identity pins. They expose
+`train_records`, `holdout_records`, `validation_records`, corresponding datasets and
+loaders, `CLASS_NAMES`, `CLASS_TO_INDEX`, `IMAGE_SIZE`, `NORMALIZATION`, `SEEDS` and
+`DATA_IDENTITY`. The selected size and full-precision statistics come from the handoff.
+
+`configure_seed(seed)` resets Python/NumPy/PyTorch and deterministic backend settings.
+Call it before creating each run's model/optimizer. `make_loaders` creates independent
+seeded generators, shuffles train only, uses zero workers and retains final batches.
+Create fresh loaders for every independent trial/seed. The initial batch size is 64.
+
+Run All validates the existing inputs and exports readiness evidence under the owner's
+result folder. It checks every development image path and samples one pixel hash per
+material per development split, plus tensor shape, finiteness and identity alignment.
+These 27 content checks do not repeat the full audit. Readiness reports are distinct
+from model-performance results. See `docs/team_notebook_quickstart.md`.
 
 ## Frozen artifact format
 

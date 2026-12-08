@@ -15,15 +15,17 @@ The approved scope, budgets and rewards are recorded in [BRIEF.md](BRIEF.md). Th
 
 **Notebook 00 has completed its real-data CUDA run and exported a validated frozen handoff. The next implementation milestone is `01_foundations.ipynb`.** No final model comparison, CPU deployment benchmark or test-set performance result is available yet.
 
+Notebooks 01–06 now share executable frozen-data imports, deterministic seed/loader setup and image-readiness checks. Each owner can run their notebook to validate the handoff and export a readiness report before implementing their method. See [the team quickstart](docs/team_notebook_quickstart.md).
+
 | Notebook | Responsibility | Current status |
 |---|---|---|
 | `00_data_preparation.ipynb` | Inventory, duplicate decisions, partitions, resolution pilots and frozen artifacts | Executed on RealWaste; 64 × 64 selected; handoff validated |
-| `01_foundations.ipynb` | Tuned baseline, scratch CNN and training-recipe ablation | Next; shared image adapter and scratch CNN available; main experiments pending |
-| `02_adaptation.ipynb` | Pretrained adaptation and random-initialization control | Standardized owner template |
-| `03_generated_data.ipynb` | Conditional VAE and real-repeat/no-addition controls | Standardized owner template |
-| `04_decision_layer.ipynb` | Learned routing, rules and reward/collapse audit | Standardized owner template |
-| `05_compression_cost.ipynb` | Distillation, quantization and common CPU benchmark | Standardized owner template |
-| `06_trust.ipynb` | Calibration, robustness, explanations, group audits and recommendation | Standardized owner template |
+| `01_foundations.ipynb` | Tuned baseline, scratch CNN and training-recipe ablation | Shared data/seed/readiness setup implemented; main experiments pending |
+| `02_adaptation.ipynb` | Pretrained adaptation and random-initialization control | Shared data/seed/readiness setup implemented; adaptation methods pending |
+| `03_generated_data.ipynb` | Conditional VAE and real-repeat/no-addition controls | Shared data/seed/readiness setup implemented; generator and controls pending |
+| `04_decision_layer.ipynb` | Learned routing, rules and reward/collapse audit | Shared data/seed/readiness setup implemented; policy methods pending |
+| `05_compression_cost.ipynb` | Distillation, quantization and common CPU benchmark | Shared data/seed/readiness setup implemented; method/benchmark work pending |
+| `06_trust.ipynb` | Calibration, robustness, explanations, group audits and recommendation | Shared data/seed/readiness setup implemented; measured analyses pending |
 | `final_project.ipynb` | Required integrated reproduction notebook | Integration scaffold |
 
 These statuses distinguish working shared components from completed experimental sections. Completing preparation does not establish deployment suitability.
@@ -147,7 +149,7 @@ Distribute the same frozen manifest and metadata to teammates outside Git and ve
 ### Run order
 
 1. On a new preparation machine, run [notebook 00](notebooks/00_data_preparation.ipynb) top to bottom with CUDA available. It records the archive checksum, creates audit evidence, runs or verifies cached pilots, exports the handoff and adds observed evidence to the brief. The reviewed run is already complete.
-2. For foundations and other component notebooks, load the existing frozen handoff. Reuse `RealWasteDataset` and the recorded resolution, normalization, labels and split IDs. Do not recreate partitions or rerun preparation merely to begin a component.
+2. For foundations and other component notebooks, receive the existing frozen handoff and raw dataset, then Run All in the owner's notebook. The common `src/experiment_data.py` setup pins the reviewed manifest, full-precision normalization and recorded archive identity; it creates shared `RealWasteDataset` instances and deterministic loaders. A successful run exports input checks and a data-readiness report. See [the team quickstart](docs/team_notebook_quickstart.md).
 3. Implement the tuned baseline, main scratch CNN and matched warm-up ablation in [notebook 01](notebooks/01_foundations.ipynb). Comparisons use training seeds 0, 1 and 2 with matched tuning effort. Finalize its experiment protocol before trials.
 4. Component owners implement notebooks 02–06 and return compatible checkpoints, configurations, histories and aligned holdout/validation predictions. See [the notebook contract](docs/notebook_contract.md) and [the Section 1 plan](docs/section1_plan.md).
 5. Integrate completed components in [the master notebook](notebooks/final_project.ipynb). Freeze all team choices before the single final test campaign. The master must not silently retrain missing checkpoints or repeatedly score test during development.
@@ -163,9 +165,11 @@ python -m unittest discover -s tests -p "test_*.py" -v
 python tests/test_utils.py
 ```
 
-Local constructed-data verification passes **31 unit tests and four utility checks**. The 14 preparation/pilot tests cover duplicate components and contradictory reviews, count derivation, train-only normalization, both image/model resolutions, freeze loading, invalid metadata, input changes, pilot caching/corruption, the resolution rule and brief-update idempotence. CPU smoke tests explicitly select CPU even when CUDA is available; a regression test simulates that hardware condition.
+Local constructed-data verification passes **39 unit tests and four utility checks**. The 14 preparation/pilot tests cover duplicate components and contradictory reviews, count derivation, train-only normalization, both image/model resolutions, freeze loading, invalid metadata, input changes, pilot caching/corruption, the resolution rule and brief-update idempotence. CPU smoke tests explicitly select CPU even when CUDA is available; a regression test simulates that hardware condition.
 
-All 18 code cells in the reviewed notebook export parse successfully. The export contains no traceback or warning output and reaches the validated frozen handoff and brief update. Observed split totals, audit coverage and promotion-rule flags agree with the displayed outputs. This review used the exported notebook; it did not independently rehash the files on Daniel's laptop.
+Eight shared-starter integration checks cover a different valid freeze, altered normalization, missing inputs, changed sampled raw pixels, seed resets, repeatable train ordering, stable evaluation order and all six notebooks. Their shared code cells were executed in notebook order against the same isolated constructed image fixture on CPU, substituting only the fixture's identity pins and CPU availability. Their manifest, normalization and sampled tensor fingerprints agreed. Tests select cells tagged `shared_setup`, so later owner training cells are outside smoke-test execution. Delivered notebooks have empty outputs and retain the actual RealWaste identity pins; each owner still runs the real-data readiness check locally.
+
+All 18 code cells in the reviewed notebook-00 export parse successfully. The export contains no traceback or warning output and reaches the validated frozen handoff and brief update. Observed split totals, audit coverage and promotion-rule flags agree with the displayed outputs. This review used the exported notebook; it did not independently rehash the files on Daniel's laptop.
 
 Earlier synthetic execution also exercised the preparation notebook twice with explicit CPU-only overrides to check figures, exports and cached reruns. Synthetic checks and the real-data CUDA run serve different purposes; neither replaces the final multi-seed comparison and CPU benchmark.
 
@@ -177,6 +181,7 @@ Earlier synthetic execution also exercised the preparation notebook twice with e
 | `src/data.py` | Image inventory, partitions, dHash candidates and contrast groups |
 | `src/preparation.py` | Confirmed duplicates, partition checks, provenance, exports and brief evidence |
 | `src/prepared_data.py` | Frozen-data loader with test hidden by default |
+| `src/experiment_data.py` | Pinned team handoff, deterministic run setup/loaders and sampled image-readiness checks |
 | `src/image_data.py` | Image decoding, training-only normalization and PyTorch Dataset |
 | `src/models.py` | Shared scratch CNN; further foundations models remain pending |
 | `src/resolution_pilots.py` | Matched pilots, verified caching and fixed promotion rule |
