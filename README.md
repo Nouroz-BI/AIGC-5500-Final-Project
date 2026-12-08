@@ -39,7 +39,10 @@ The requirements file is still the development starting list, not a verified fin
 
 1. `notebooks/00_data_preparation.ipynb`: inventory, duplicate review and provisional split/group counts. Real data is required. Resolution pilots and the final freeze are the next implementation milestone.
 2. `notebooks/01_foundations.ipynb`: development template with a working metric check and the planned baseline/CNN/ablation sequence. Training functions are not implemented yet.
-3. `notebooks/final_project.ipynb`: the supplied master scaffold, reserved for integrating all pieces. It is not yet an end-to-end reproduction notebook.
+3. `notebooks/02_adaptation.ipynb` through `06_trust.ipynb`: standardized owner templates with the same frozen-data import interface. Method implementations belong to each owner.
+4. `notebooks/final_project.ipynb`: the required master integration scaffold. Keep it; it is not yet an end-to-end reproduction notebook.
+
+See [the notebook contract](docs/notebook_contract.md). The shared loader rejects missing/provisional artifacts and hides test by default; actual data preparation, the tensor Dataset adapter and the resolution pilots remain pending.
 
 The final master must call the same modules and reproduce report tables/figures. It must not silently retrain a missing checkpoint or repeatedly score test during development. No measured runtime estimate is available yet.
 
@@ -54,7 +57,7 @@ Record Python, torch, torchvision, driver and platform versions with each run. T
 
 ## Results and validation
 
-No experimental model results yet. Preparation verification: five split/identity tests, six evaluation/uncertainty tests and the four supplied utility checks pass on constructed inputs. Notebook code cells parse; real-data execution and GPU/CPU model checks have not been performed. Full test command after installing development dependencies: `python -m pytest tests`.
+No experimental model results yet. Preparation verification: five split/identity tests, six evaluation/uncertainty tests and the four supplied utility checks pass on constructed inputs. Six additional handoff-loader checks pass on constructed artifacts. Notebook code cells parse; real-data execution and GPU/CPU model checks have not been performed. Full test command after installing development dependencies: `python -m pytest tests`.
 
 ## Changes relative to the starter
 
@@ -83,4 +86,4 @@ The required 20–25 minute presentation has not yet been recorded. Before submi
 - Instructor feedback dated December 4, 2026: fixed budgets, resolution evidence, uncertainty/group audits, reward/collapse checks and ownership clarification.
 - Single, S., Iranmanesh, S., & Raad, R. (2023). RealWaste. UCI Machine Learning Repository. https://doi.org/10.24432/C5SS4G.
 - Torchvision ResNet-18 IMAGENET1K_V1 is the approved planned adaptation checkpoint; no checkpoint has been used in the preparation code.
-- OpenAI ChatGPT assisted with planning, approval corrections, preparation modules, test cases and development notebook templates. Team members must review, execute and defend the implementation and results.
+- OpenAI ChatGPT assisted with planning, approval corrections, preparation modules, test cases, the frozen-data handoff loader and development notebook templates. Team members must review, execute and defend the implementation and results.
