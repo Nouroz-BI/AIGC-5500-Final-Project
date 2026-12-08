@@ -1,0 +1,3 @@
+elapsed_seconds,epoch,hardware,image_size,macro_f1,textile_recall,textile_support,total_pilot_seconds
+60.126266700001,3,NVIDIA GeForce RTX 3060 Laptop GPU,64,0.480257888883064,0.02127659574468085,47,78.68037049999839
+91.49343500000032,3,NVIDIA GeForce RTX 3060 Laptop GPU,128,0.4656792041305942,0.0,47,105.22480110000106

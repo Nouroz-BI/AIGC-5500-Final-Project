@@ -1,6 +1,6 @@
 # Section 1: data, baseline and training foundations
 
-Status: preparation code and metric checks only. No data downloaded, validation pilots run, resolution selected, models trained, or test predictions produced. Main comparison runs must wait for the resolution evidence in BRIEF.md.
+Status: notebook 00 completed its RealWaste CUDA run, including evidenced duplicate handling, proportional splits, both resolution pilots, train-only normalization and validated exports. The selected resolution is 64 × 64. Observed train/holdout/validation/test counts are 2,778/473/710/720, plus 70 excluded training textiles. The README records measured pilot results and the frozen manifest hash. Main foundations comparisons remain pending; no test predictions have been produced.
 
 ## Responsibility and dependencies
 
@@ -58,14 +58,14 @@ The textile FPR is NOT calculated only on textile images (that would have no neg
 
 ## Source-helper differences
 
-`src/utils.py` is preserved unmodified. Its split helper takes equal per-class sizes and its cap shifts allocation offsets. `src/data.py` instead allocates each class 60/10/15/remainder first, then excludes surplus textile TRAIN rows so evaluation IDs do not move. It fails on decoded-pixel duplicates until the audit resolves them; any resulting count change requires documented scope correction. dHash pairs are candidates requiring review, not automatically discarded images.
+`src/utils.py` preserves the instructor's executable helper logic, with formatting, comments and docstrings updated to the team's conventions. Its split helper takes equal per-class sizes and its cap shifts allocation offsets. `src/data.py` instead allocates each class 60/10/15/remainder first, then excludes surplus textile TRAIN rows so evaluation IDs do not move. It fails on decoded-pixel duplicates until the audit resolves them; any resulting count change requires documented scope correction. dHash pairs are candidates requiring review, not automatically discarded images.
 
 The starter `time_model` times forward passes only; retain this for optional supplemental timing, and implement ONE shared official decoded-image-to-decision benchmark with Eric. Include preprocessing and both models if invoked; exclude file I/O and human response. Report 30 warm-ups, ≥300 timed batch-1 inputs, one thread, median/p95, parameters, serialized total size and fresh-process peak RSS growth including weights. Use the same definition for every candidate.
 
 ## Acceptance checks
 
-- Exact or near duplicates cannot straddle splits; review and export decisions before freeze. Do not alter labels/splits after model results.
-- Planned counts match 2,778/473/710/721 plus 70 excluded; textile counts are 120/31/47/50. Investigate actual differences, never force them by misallocation.
+- Confirmed duplicate components are reduced to one representative before splitting. Exact pixel groups are checked exhaustively; visual review covers the six recorded pairs. Other dHash candidates remain unverified and this coverage limitation is exported. Do not alter labels/splits after model results.
+- Proposed counts were 2,778/473/710/721 plus 70 excluded. Removing only the confirmed Food Organics copy produces 2,778/473/710/720 plus 70 excluded; derive and validate actual counts per material and record the amendment in BRIEF before comparisons. Textile counts remain 120/31/47/50.
 - Low-contrast validation count is 142 if the planned counts survive audit; document tie-breaking and per-split threshold values.
 - Check example batches and nine-logit output, finite loss/gradients, optimizer updates and a tiny-training-batch overfit check. A toy check must not touch held-out data.
 - Tests cover split disjointness/identity/counts, exclusions, duplicate rejection, group masks, known confusion counts, Wilson bounds and deferral behavior.

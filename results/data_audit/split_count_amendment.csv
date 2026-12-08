@@ -1,0 +1,5 @@
+count_change,images,low_contrast,proposed_images,split,textiles
+0,2778,555,2778,train,120
+0,473,94,473,holdout,31
+0,710,142,710,val,47
+-1,720,144,721,test,50

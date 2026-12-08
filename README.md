@@ -1,89 +1,218 @@
 # Sort or Escalate: Reliable Waste Classification Under a Laptop CPU Budget
 
-We classify RealWaste materials and study when to use a cheap model, an adapted model or human review. The approved client budgets are fixed: median latency ≤25 ms, p95 ≤50 ms, total saved inference weights/buffers ≤50 MB, and validation textile recall ≥70%.
+- **Course:** AIGC 5500 - Advanced Deep Learning
+- **Institution:** Humber College
+- **Team:** MVPs
+- **Data preparation and foundations owner:** Daniel Alejandro Castillo Martin
 
-## Current status and recommendation
+## Project overview
 
-Section 1 preparation is implemented: class-proportional partitions, train-only textile capping, contrast groups, inventory hashes, duplicate candidates and shared metrics with recall uncertainty. The data has not been downloaded or audited here, no models have been trained, and there is no deployment recommendation yet. The development notebooks explicitly distinguish working preparation from the remaining training implementation.
+This project classifies RealWaste images into nine material categories and studies when a waste-sorting operator should receive a model prediction or a request for human review. We compare a simple baseline, a CNN trained from scratch, pretrained adaptation, generated training data, routing and model compression under fixed laptop CPU deployment budgets.
 
-See [BRIEF.md](BRIEF.md) for approval conditions and [the Section 1 plan](docs/section1_plan.md) for milestones, dependencies, notebook design and output contracts. The submitted sign-off is preserved as historical evidence in `docs/scope_submitted_2026-12-03.md`; it is not the corrected current brief.
+The approved scope, budgets and rewards are recorded in [BRIEF.md](BRIEF.md). The original submitted scope is preserved in [the December 3 sign-off](docs/scope_submitted_2026-12-03.md); subsequent clarifications and measured preparation evidence belong to the current brief.
 
-## Data and split policy
+## Current progress
 
-Download [RealWaste from UCI](https://archive.ics.uci.edu/dataset/908/realwaste), licensed CC BY 4.0, and extract the image archive outside version control under `data/raw/`. Record the source archive SHA-256. Point `00_data_preparation.ipynb` at the directory containing the nine material folders.
+**Notebook 00 has completed its real-data CUDA run and exported a validated frozen handoff. The next implementation milestone is `01_foundations.ipynb`.** No final model comparison, CPU deployment benchmark or test-set performance result is available yet.
 
-Planned counts are 2,778 training, 473 holdout, 710 validation and 721 test images, plus 70 excluded textile training images. The 120 training textiles represent 4.32% of training. Exact duplicates and possible near duplicates must be audited before a manifest is frozen; any resulting count change must be documented before comparisons. The second group is the lowest-20% contrast within each split, with image ID tie-breaking. Test performance is reserved for the final team freeze.
+| Notebook | Responsibility | Current status |
+|---|---|---|
+| `00_data_preparation.ipynb` | Inventory, duplicate decisions, partitions, resolution pilots and frozen artifacts | Executed on RealWaste; 64 × 64 selected; handoff validated |
+| `01_foundations.ipynb` | Tuned baseline, scratch CNN and training-recipe ablation | Next; shared image adapter and scratch CNN available; main experiments pending |
+| `02_adaptation.ipynb` | Pretrained adaptation and random-initialization control | Standardized owner template |
+| `03_generated_data.ipynb` | Conditional VAE and real-repeat/no-addition controls | Standardized owner template |
+| `04_decision_layer.ipynb` | Learned routing, rules and reward/collapse audit | Standardized owner template |
+| `05_compression_cost.ipynb` | Distillation, quantization and common CPU benchmark | Standardized owner template |
+| `06_trust.ipynb` | Calibration, robustness, explanations, group audits and recommendation | Standardized owner template |
+| `final_project.ipynb` | Required integrated reproduction notebook | Integration scaffold |
 
-- Train fits classifier/generator/student weights and estimates input statistics.
-- Holdout fits policy, calibration and thresholds on top of trained models.
-- Validation supports pilots, tuning, model selection and audits.
-- Test is evaluated once, after all team choices are frozen, for final candidates only.
+These statuses distinguish working shared components from completed experimental sections. Completing preparation does not establish deployment suitability.
 
-## Local setup and checks
+## Fixed deployment requirements
 
-Use Python 3.12 and a fresh project environment. In PowerShell, from the repository root:
+| Requirement | Approved limit |
+|---|---|
+| Median decoded-RGB-to-decision latency | ≤25 ms |
+| 95th-percentile latency | ≤50 ms |
+| Total serialized inference weights and buffers | ≤50 decimal MB, including every deployed model and router |
+| Validation Textile Trash recall | ≥70%; deferred textiles count as misses |
+| Reference inference conditions | Core Ultra 7 155U, 32 GB RAM, Windows 11 Pro, one CPU thread, batch 1 |
+
+Official timing includes preprocessing and every invoked model, with disk access and human response excluded. Use 30 warm-up inputs and at least 300 timed inputs. The starter forward-pass timing helper is supplemental; it does not establish compliance with the end-to-end budget.
+
+## Completed data preparation
+
+### Dataset and duplicate audit
+
+[RealWaste](https://archive.ics.uci.edu/dataset/908/realwaste), licensed CC BY 4.0, contains **4,752 images across nine materials**: Cardboard, Food Organics, Glass, Metal, Miscellaneous Trash, Paper, Plastic, Textile Trash and Vegetation. This order is shared by labels and model outputs.
+
+Notebook 00 decodes every image, records relative image IDs and original dimensions, hashes original-resolution EXIF-oriented RGB pixels, and measures contrast. The raw images remain unchanged.
+
+| Audit result | Observed value |
+|---|---:|
+| Original images | 4,752 |
+| Images in exact decoded-pixel duplicate groups | 0 |
+| dHash candidate pairs at Hamming distance ≤4 | 442 |
+| Visually reviewed pairs | 6 |
+| Reviewed pairs judged distinct | 5 |
+| Confirmed photographic duplicate pairs | 1 |
+| Unreviewed candidate pairs | 436 |
+| Working inventory after confirmed duplicate exclusion | 4,751 |
+
+`Food Organics_81.jpg` and `Food Organics_82.jpg` depict the same photograph, although their decoded-pixel hashes differ. The general rule retains the lexicographically smallest image ID in each confirmed duplicate component, retaining 81 and excluding 82 before partitioning. The other five reviewed pairs contain different objects and remain available. Static comparisons and original pixel hashes are saved as evidence.
+
+dHash is a similarity screen, not an exclusion rule. The remaining 436 pairs are **unverified**, so the audit does not establish that every photographic duplicate has been removed. Shared backgrounds cause false matches; automatically discarding all candidates would remove unsupported cases.
+
+### Frozen partitions and audit groups
+
+Use partition seed **2026**. Within each material, allocate floor(60%)/floor(10%)/floor(15%)/remainder to train/holdout/validation/test. After allocating all four partitions, retain 120 training textiles and mark the remaining 70 training textiles as excluded. The cap does not move images into evaluation sets.
+
+| Partition | Images | Textile Trash | Low contrast | Purpose |
+|---|---:|---:|---:|---|
+| Train | 2,778 | 120 | 555 | Fit model weights and RGB normalization |
+| Holdout | 473 | 31 | 94 | Fit downstream calibration, policies and thresholds |
+| Validation | 710 | 47 | 142 | Resolution pilots, tuning, model selection and audits |
+| Test | 720 | 50 | 144 | Final evaluation after all team choices are frozen |
+| Excluded training textiles | 70 | 70 | 0 | Traceability only; never used for training |
+
+The four active partitions contain **4,681 images**; adding 70 excluded records accounts for the 4,751-image working inventory. The proposal's test count was 721; the observed count is 720 after duplicate exclusion. This amendment preserves the split rule, textile cap and deployment budgets.
+
+Low contrast is the standard deviation of resized grayscale pixels using coefficients 0.299/0.587/0.114. Within each active split, select the lowest floor(20% × N), breaking ties by image ID. Selection uses neither material labels nor model predictions. The final contrast resolution is **64 × 64**.
+
+### Resolution pilot results
+
+Both pilots used the same scratch CNN, seed 0, AdamW, learning rate 0.001, weight decay 0.01, batch 64, three epochs, one epoch of linear warm-up followed by cosine decay, and gradient clipping at 1.0. Each resolution fitted normalization on retained training images only. The best epoch was selected by validation macro F1, then lower validation loss, then earlier epoch. Holdout and test were not passed to the pilot models.
+
+| Input size | Selected epoch | Validation macro F1 | Textile recall | GPU epoch-loop time | Total pilot time |
+|---|---:|---:|---:|---:|---:|
+| 64 × 64 | 3 | 0.480258 | 1/47 = 2.13% | 60.126 s | 78.680 s |
+| 128 × 128 | 3 | 0.465679 | 0/47 = 0.00% | 91.493 s | 105.225 s |
+
+**Selected resolution: 64 × 64.** The predeclared rule promotes 128 only if its macro F1 improves by at least 0.03, textile recall does not decrease, and its three-epoch GPU loop takes at most 180 seconds. Here, the macro F1 change is approximately **−0.014579**, textile recall decreases, and the time condition passes. The first two conditions fail, so 64 is retained.
+
+Epoch-loop time includes training, validation and batch image loading. Normalization fitting, model setup and exports are outside that measure; total pilot time is reported separately. These GPU training times are not CPU inference latency measurements.
+
+Both pilots have textile recall far below the fixed 70% deployment requirement. Their role is resolution selection. They are single-seed, three-epoch measurements, not the final three-seed comparison or a deployment recommendation. Main foundations experiments use their own declared training budget and checkpoints.
+
+### Training normalization and frozen identity
+
+The selected pilot supplies training-only RGB population statistics on the 0–1 pixel scale:
+
+| Channel | Mean | Standard deviation |
+|---|---:|---:|
+| R | 0.598343 | 0.152222 |
+| G | 0.619564 | 0.152191 |
+| B | 0.632215 | 0.175981 |
+
+Displayed statistics are rounded. Consumers must load full-precision values from `metadata.json`, rather than copy this table or refit statistics.
+
+- Source archive SHA-256: `1ede08b32358ee62065bcc1c8cb47a2ece04e8dff5b1fb53342bb8750895b2f3`.
+- Frozen manifest SHA-256: `ad533ed0c4e54cd31789b13ce265cbe0db9ca4b95600198397e30331c9cf3213`.
+- Recorded pilot directory: `results/resolution_pilots/ab40c29ef66fac3a/`.
+- Final development loader exposes `train`, `holdout` and `val`; test access is disabled by default.
+
+The schema-2 metadata binds resolution, normalization, split counts, the source archive, manifest, audit coverage, source/config hashes and pilot evidence. It records partial visual-review coverage explicitly. A different existing freeze is rejected instead of silently overwritten.
+
+## Setup and execution
+
+### Environment
+
+The reviewed real-data run used **Python 3.12.10**, **PyTorch 2.9.1+cu128** and an **NVIDIA GeForce RTX 3060 Laptop GPU**. Training hardware is the MSI i7-12700H laptop with 16 GB RAM. Official inference measurements will use the separate CPU reference machine listed above.
+
+From the repository root in PowerShell:
 
 ```powershell
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
-python -m unittest discover -s tests -p "test_data.py" -v
-python -m unittest discover -s tests -p "test_evaluation.py" -v
+```
+
+Select this `.venv` as the notebook kernel. The requirements file remains a development dependency list, not a complete version lock. Record the verified environment before final submission and rehearse installation on the CPU reference machine; document GPU/CPU wheel differences.
+
+### Data and handoff locations
+
+Keep the downloaded archive at `data/raw/realwaste.zip` and extract the dataset so the nine material folders are under `data/raw/realwaste-main/RealWaste/`.
+
+| Location | Contents and use |
+|---|---|
+| `data/raw/` | Original archive and images; local and ignored by Git |
+| `data/processed/provisional/` | Intermediate snapshot; ignored and unsuitable for experiment loading |
+| `data/processed/realwaste/` | Frozen `manifest.csv` and `metadata.json`; local shared handoff, ignored by Git |
+| `results/data_audit/` | Current audit CSV/JSON tables, exclusions, review evidence and figure; commit these |
+| `results/resolution_pilots/` | Pilot metrics, histories, decision and provenance CSV/JSON; commit these |
+| `*.pt` pilot checkpoints | Retain locally or transfer outside Git; hashes remain in run records |
+
+Distribute the same frozen manifest and metadata to teammates outside Git and verify the manifest hash above. Each machine also needs the same raw dataset. Committing the repository alone does not distribute ignored data or checkpoints. Retain local pilot checkpoints because cache verification requires their contents and hashes.
+
+### Run order
+
+1. On a new preparation machine, run [notebook 00](notebooks/00_data_preparation.ipynb) top to bottom with CUDA available. It records the archive checksum, creates audit evidence, runs or verifies cached pilots, exports the handoff and adds observed evidence to the brief. The reviewed run is already complete.
+2. For foundations and other component notebooks, load the existing frozen handoff. Reuse `RealWasteDataset` and the recorded resolution, normalization, labels and split IDs. Do not recreate partitions or rerun preparation merely to begin a component.
+3. Implement the tuned baseline, main scratch CNN and matched warm-up ablation in [notebook 01](notebooks/01_foundations.ipynb). Comparisons use training seeds 0, 1 and 2 with matched tuning effort. Finalize its experiment protocol before trials.
+4. Component owners implement notebooks 02–06 and return compatible checkpoints, configurations, histories and aligned holdout/validation predictions. See [the notebook contract](docs/notebook_contract.md) and [the Section 1 plan](docs/section1_plan.md).
+5. Integrate completed components in [the master notebook](notebooks/final_project.ipynb). Freeze all team choices before the single final test campaign. The master must not silently retrain missing checkpoints or repeatedly score test during development.
+
+See [the preparation guide](docs/preparation_handoff.md) for implementation rationale and reproduction details.
+
+## Validation
+
+Run the complete unittest suite and the instructor's utility checks:
+
+```powershell
+python -m unittest discover -s tests -p "test_*.py" -v
 python tests/test_utils.py
 ```
 
-The requirements file is still the development starting list, not a verified final lock. Before training, confirm torch and torchvision are compatible and the GPU machine detects CUDA; use the official PyTorch installation instructions for the machine. Before submission replace requirements.txt with `python -m pip freeze > requirements.txt` from the verified reference environment and rehearse installation on the CPU laptop. Document any GPU-wheel installation difference instead of claiming one untested environment works everywhere.
+Local constructed-data verification passes **31 unit tests and four utility checks**. The 14 preparation/pilot tests cover duplicate components and contradictory reviews, count derivation, train-only normalization, both image/model resolutions, freeze loading, invalid metadata, input changes, pilot caching/corruption, the resolution rule and brief-update idempotence. CPU smoke tests explicitly select CPU even when CUDA is available; a regression test simulates that hardware condition.
 
-## Notebook run order
+All 18 code cells in the reviewed notebook export parse successfully. The export contains no traceback or warning output and reaches the validated frozen handoff and brief update. Observed split totals, audit coverage and promotion-rule flags agree with the displayed outputs. This review used the exported notebook; it did not independently rehash the files on Daniel's laptop.
 
-1. `notebooks/00_data_preparation.ipynb`: inventory, duplicate review and provisional split/group counts. Real data is required. Resolution pilots and the final freeze are the next implementation milestone.
-2. `notebooks/01_foundations.ipynb`: development template with a working metric check and the planned baseline/CNN/ablation sequence. Training functions are not implemented yet.
-3. `notebooks/02_adaptation.ipynb` through `06_trust.ipynb`: standardized owner templates with the same frozen-data import interface. Method implementations belong to each owner.
-4. `notebooks/final_project.ipynb`: the required master integration scaffold. Keep it; it is not yet an end-to-end reproduction notebook.
+Earlier synthetic execution also exercised the preparation notebook twice with explicit CPU-only overrides to check figures, exports and cached reruns. Synthetic checks and the real-data CUDA run serve different purposes; neither replaces the final multi-seed comparison and CPU benchmark.
 
-See [the notebook contract](docs/notebook_contract.md). The shared loader rejects missing/provisional artifacts and hides test by default; actual data preparation, the tensor Dataset adapter and the resolution pilots remain pending.
+## Shared implementation and coding conventions
 
-The final master must call the same modules and reproduce report tables/figures. It must not silently retrain a missing checkpoint or repeatedly score test during development. No measured runtime estimate is available yet.
-
-## Hardware
-
-| Purpose | Machine |
+| Module | Responsibility |
 |---|---|
-| Classifier/generator training | MSI, i7-12700H, RTX 3060 Laptop GPU 6 GB, 16 GB RAM, Windows 11 |
-| All official inference costs | Intel Core Ultra 7 155U, 32 GB RAM, Windows 11 Pro, one CPU thread, batch 1 |
+| `src/config.py` | Labels, seeds, textile cap, budgets and router reward |
+| `src/data.py` | Image inventory, partitions, dHash candidates and contrast groups |
+| `src/preparation.py` | Confirmed duplicates, partition checks, provenance, exports and brief evidence |
+| `src/prepared_data.py` | Frozen-data loader with test hidden by default |
+| `src/image_data.py` | Image decoding, training-only normalization and PyTorch Dataset |
+| `src/models.py` | Shared scratch CNN; further foundations models remain pending |
+| `src/resolution_pilots.py` | Matched pilots, verified caching and fixed promotion rule |
+| `src/evaluation.py` | Slice/material metrics, Wilson intervals, FPR and deferral-aware recall |
+| `src/utils.py` | Instructor helpers with consistent formatting, comments and docstrings |
 
-Record Python, torch, torchvision, driver and platform versions with each run. Transfer checkpoints outside Git and verify hashes. Benchmark on the same plugged-in machine, power mode and background-load conditions for every model.
+The instructor's utility behavior and tests are retained. Project partitioning lives in `src/data.py` because class-proportional allocation and a training-only cap require different behavior from the starter split helper. Undefined metric denominators are reported as null.
 
-## Results and validation
+Shared Python style uses single quotes, spaces around assignments/defaults/keyword arguments, readable multiline expressions and comments around meaningful operations. Notebook subsections group related work; they are not required for every cell. The selected image size comes from frozen metadata; the legacy `IMAGE_SIZE` placeholder is not the experiment source of truth.
 
-No experimental model results yet. Preparation verification: five split/identity tests, six evaluation/uncertainty tests and the four supplied utility checks pass on constructed inputs. Six additional handoff-loader checks pass on constructed artifacts. Notebook code cells parse; real-data execution and GPU/CPU model checks have not been performed. Full test command after installing development dependencies: `python -m pytest tests`.
+## Team contributions
 
-## Changes relative to the starter
-
-`src/utils.py` is unchanged. New `src/data.py` supports proportional per-class counts and excludes the surplus training textiles only AFTER allocating all four partitions, preserving evaluation IDs. New `src/evaluation.py` computes per-material recall, FPR, Wilson intervals and review-aware metrics within each slice. Empty denominators are null.
-
-The starter timing helper measures forward passes only. Eric and Daniel must add the common official decoded-image-to-decision benchmark, including preprocessing and all invoked models, before reporting costs against the brief. Retain the starter helper for supplemental measurements rather than relabeling forward time as end-to-end latency.
-
-## Contributions
-
-| Piece | Owner |
+| Component | Owner |
 |---|---|
-| 1. Data, baseline and training foundations | Daniel Castillo |
-| 2. Adaptation | Abhi Patel |
-| 3. Generated data | Bryan Jacome |
-| 4. Decision layer | Nouroz Ali |
-| 5. Compression and cost | Eric Ly |
-| 6. Trust and decision; master integration | Daniel Castillo, with audit support from all component owners |
+| Data, baseline and training foundations | Daniel Castillo |
+| Adaptation | Abhi Patel |
+| Generated data | Bryan Jacome |
+| Decision layer | Nouroz Ali |
+| Compression and cost | Eric Ly |
+| Trust, recommendation and master integration | Daniel Castillo, with component-owner audit support |
 
-## Presentation
+## Remaining milestones
 
-The required 20–25 minute presentation has not yet been recorded. Before submission add the named presenter, actual duration and tested Humber OneDrive view link, plus slides and report PDFs. No link is claimed available at this stage.
+- Complete foundations tuning, the three-seed baseline/CNN comparison and the matched recipe ablation.
+- Complete each owner's method, controls and compatible exports.
+- Complete CPU end-to-end benchmarks, calibration, robustness, explanations, both-group audits and mitigation.
+- Freeze final candidates; run and log the final test campaign; make the ship/do-not-ship decision against unchanged budgets.
+- Finish the model card, integrated master, report, slides, environment lock and clean-clone reproduction rehearsal.
+- Record the required 20–25 minute presentation and add the presenter, actual duration and tested Humber OneDrive view link.
+
+The full README is updated at completed milestones and before commits to keep implementation status, measured results, run instructions and remaining work aligned.
 
 ## References and assistance
 
-- Instructor's Blackboard starter: original master notebook, utility code and utility tests, used unchanged at this stage.
-- Instructor feedback dated December 4, 2026: fixed budgets, resolution evidence, uncertainty/group audits, reward/collapse checks and ownership clarification.
-- Single, S., Iranmanesh, S., & Raad, R. (2023). RealWaste. UCI Machine Learning Repository. https://doi.org/10.24432/C5SS4G.
-- Torchvision ResNet-18 IMAGENET1K_V1 is the approved planned adaptation checkpoint; no checkpoint has been used in the preparation code.
-- OpenAI ChatGPT assisted with planning, approval corrections, preparation modules, test cases, the frozen-data handoff loader and development notebook templates. Team members must review, execute and defend the implementation and results.
+- Single, S., Iranmanesh, S., & Raad, R. (2023). *RealWaste*. UCI Machine Learning Repository. https://doi.org/10.24432/C5SS4G.
+- Instructor's Blackboard final-project instructions, starter notebook, utility helpers and tests.
+- Instructor approval and clarifications dated December 4, 2026, preserved in the current brief.
+- Torchvision ResNet-18 with `IMAGENET1K_V1` weights is the approved planned adaptation checkpoint. Preparation pilots use random initialization and no pretrained features.
+- OpenAI ChatGPT assisted with planning, preparation code, test cases, shared-data interfaces, notebook templates, source formatting and documentation. Daniel reviewed and executed notebook 00; each team member remains responsible for reviewing, executing and defending their owned implementation and results.

@@ -1,0 +1,2212 @@
+[
+  {
+    "left_id": "Food Organics/Food Organics_81.jpg",
+    "right_id": "Food Organics/Food Organics_82.jpg",
+    "hamming_distance": 0
+  },
+  {
+    "left_id": "Metal/Metal_215.jpg",
+    "right_id": "Metal/Metal_260.jpg",
+    "hamming_distance": 0
+  },
+  {
+    "left_id": "Plastic/Plastic_360.jpg",
+    "right_id": "Plastic/Plastic_57.jpg",
+    "hamming_distance": 0
+  },
+  {
+    "left_id": "Metal/Metal_215.jpg",
+    "right_id": "Metal/Metal_254.jpg",
+    "hamming_distance": 1
+  },
+  {
+    "left_id": "Metal/Metal_254.jpg",
+    "right_id": "Metal/Metal_260.jpg",
+    "hamming_distance": 1
+  },
+  {
+    "left_id": "Paper/Paper_140.jpg",
+    "right_id": "Plastic/Plastic_339.jpg",
+    "hamming_distance": 1
+  },
+  {
+    "left_id": "Cardboard/Cardboard_24.jpg",
+    "right_id": "Glass/Glass_139.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Cardboard/Cardboard_264.jpg",
+    "right_id": "Glass/Glass_180.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Cardboard/Cardboard_291.jpg",
+    "right_id": "Paper/Paper_140.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Cardboard/Cardboard_320.jpg",
+    "right_id": "Plastic/Plastic_341.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Cardboard/Cardboard_421.jpg",
+    "right_id": "Glass/Glass_353.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Food Organics/Food Organics_162.jpg",
+    "right_id": "Food Organics/Food Organics_75.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Food Organics/Food Organics_71.jpg",
+    "right_id": "Food Organics/Food Organics_75.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Food Organics/Food Organics_71.jpg",
+    "right_id": "Metal/Metal_409.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Food Organics/Food Organics_75.jpg",
+    "right_id": "Metal/Metal_409.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Glass/Glass_116.jpg",
+    "right_id": "Glass/Glass_144.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Glass/Glass_121.jpg",
+    "right_id": "Glass/Glass_330.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Metal/Metal_164.jpg",
+    "right_id": "Metal/Metal_444.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Metal/Metal_214.jpg",
+    "right_id": "Metal/Metal_215.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Metal/Metal_214.jpg",
+    "right_id": "Metal/Metal_260.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Metal/Metal_215.jpg",
+    "right_id": "Metal/Metal_616.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Metal/Metal_215.jpg",
+    "right_id": "Plastic/Plastic_339.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Metal/Metal_216.jpg",
+    "right_id": "Metal/Metal_217.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Metal/Metal_216.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_281.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Metal/Metal_230.jpg",
+    "right_id": "Metal/Metal_30.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Metal/Metal_254.jpg",
+    "right_id": "Metal/Metal_259.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Metal/Metal_258.jpg",
+    "right_id": "Paper/Paper_140.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Metal/Metal_260.jpg",
+    "right_id": "Metal/Metal_616.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Metal/Metal_260.jpg",
+    "right_id": "Plastic/Plastic_339.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Metal/Metal_359.jpg",
+    "right_id": "Metal/Metal_440.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Metal/Metal_396.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_281.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Metal/Metal_439.jpg",
+    "right_id": "Metal/Metal_630.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Metal/Metal_442.jpg",
+    "right_id": "Paper/Paper_262.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Metal/Metal_616.jpg",
+    "right_id": "Plastic/Plastic_339.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Metal/Metal_787.jpg",
+    "right_id": "Paper/Paper_489.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Metal/Metal_788.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_486.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Miscellaneous Trash/Miscellaneous Trash_281.jpg",
+    "right_id": "Textile Trash/Textile Trash_20.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Paper/Paper_354.jpg",
+    "right_id": "Textile Trash/Textile Trash_75.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Plastic/Plastic_834.jpg",
+    "right_id": "Textile Trash/Textile Trash_82.jpg",
+    "hamming_distance": 2
+  },
+  {
+    "left_id": "Cardboard/Cardboard_18.jpg",
+    "right_id": "Plastic/Plastic_358.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Cardboard/Cardboard_209.jpg",
+    "right_id": "Paper/Paper_354.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Cardboard/Cardboard_211.jpg",
+    "right_id": "Plastic/Plastic_617.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Cardboard/Cardboard_274.jpg",
+    "right_id": "Cardboard/Cardboard_360.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Cardboard/Cardboard_274.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_281.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Cardboard/Cardboard_277.jpg",
+    "right_id": "Cardboard/Cardboard_33.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Cardboard/Cardboard_291.jpg",
+    "right_id": "Metal/Metal_215.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Cardboard/Cardboard_291.jpg",
+    "right_id": "Metal/Metal_260.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Cardboard/Cardboard_291.jpg",
+    "right_id": "Metal/Metal_616.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Cardboard/Cardboard_291.jpg",
+    "right_id": "Plastic/Plastic_339.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Cardboard/Cardboard_320.jpg",
+    "right_id": "Glass/Glass_327.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Cardboard/Cardboard_320.jpg",
+    "right_id": "Plastic/Plastic_319.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Cardboard/Cardboard_320.jpg",
+    "right_id": "Plastic/Plastic_325.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Cardboard/Cardboard_349.jpg",
+    "right_id": "Glass/Glass_143.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Cardboard/Cardboard_360.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_315.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Cardboard/Cardboard_365.jpg",
+    "right_id": "Glass/Glass_361.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Cardboard/Cardboard_420.jpg",
+    "right_id": "Glass/Glass_362.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Cardboard/Cardboard_420.jpg",
+    "right_id": "Paper/Paper_416.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Food Organics/Food Organics_33.jpg",
+    "right_id": "Glass/Glass_219.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Food Organics/Food Organics_396.jpg",
+    "right_id": "Plastic/Plastic_834.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Food Organics/Food Organics_7.jpg",
+    "right_id": "Food Organics/Food Organics_75.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Food Organics/Food Organics_74.jpg",
+    "right_id": "Food Organics/Food Organics_75.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Food Organics/Food Organics_74.jpg",
+    "right_id": "Metal/Metal_409.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Glass/Glass_144.jpg",
+    "right_id": "Glass/Glass_325.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Glass/Glass_153.jpg",
+    "right_id": "Paper/Paper_416.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Glass/Glass_170.jpg",
+    "right_id": "Paper/Paper_140.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Glass/Glass_190.jpg",
+    "right_id": "Glass/Glass_247.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Glass/Glass_232.jpg",
+    "right_id": "Metal/Metal_215.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Glass/Glass_232.jpg",
+    "right_id": "Metal/Metal_260.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Glass/Glass_294.jpg",
+    "right_id": "Plastic/Plastic_812.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Glass/Glass_313.jpg",
+    "right_id": "Glass/Glass_324.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Glass/Glass_376.jpg",
+    "right_id": "Metal/Metal_251.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Glass/Glass_393.jpg",
+    "right_id": "Glass/Glass_415.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Glass/Glass_402.jpg",
+    "right_id": "Metal/Metal_29.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Glass/Glass_9.jpg",
+    "right_id": "Metal/Metal_17.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_116.jpg",
+    "right_id": "Metal/Metal_420.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_149.jpg",
+    "right_id": "Metal/Metal_788.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_149.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_486.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_150.jpg",
+    "right_id": "Paper/Paper_489.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_17.jpg",
+    "right_id": "Plastic/Plastic_329.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_174.jpg",
+    "right_id": "Paper/Paper_342.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_183.jpg",
+    "right_id": "Metal/Metal_359.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_183.jpg",
+    "right_id": "Metal/Metal_440.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_194.jpg",
+    "right_id": "Paper/Paper_489.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_200.jpg",
+    "right_id": "Plastic/Plastic_328.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_202.jpg",
+    "right_id": "Metal/Metal_37.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_206.jpg",
+    "right_id": "Plastic/Plastic_360.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_206.jpg",
+    "right_id": "Plastic/Plastic_57.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_207.jpg",
+    "right_id": "Metal/Metal_250.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_214.jpg",
+    "right_id": "Metal/Metal_254.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_215.jpg",
+    "right_id": "Metal/Metal_259.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_215.jpg",
+    "right_id": "Paper/Paper_140.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_216.jpg",
+    "right_id": "Metal/Metal_218.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_216.jpg",
+    "right_id": "Paper/Paper_416.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_216.jpg",
+    "right_id": "Textile Trash/Textile Trash_31.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_217.jpg",
+    "right_id": "Metal/Metal_218.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_217.jpg",
+    "right_id": "Paper/Paper_416.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_220.jpg",
+    "right_id": "Plastic/Plastic_330.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_230.jpg",
+    "right_id": "Plastic/Plastic_328.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_250.jpg",
+    "right_id": "Metal/Metal_259.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_250.jpg",
+    "right_id": "Metal/Metal_36.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_251.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_281.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_254.jpg",
+    "right_id": "Metal/Metal_616.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_254.jpg",
+    "right_id": "Plastic/Plastic_339.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_258.jpg",
+    "right_id": "Plastic/Plastic_339.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_259.jpg",
+    "right_id": "Metal/Metal_260.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_260.jpg",
+    "right_id": "Paper/Paper_140.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_283.jpg",
+    "right_id": "Paper/Paper_354.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_29.jpg",
+    "right_id": "Metal/Metal_33.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_29.jpg",
+    "right_id": "Metal/Metal_34.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_30.jpg",
+    "right_id": "Plastic/Plastic_328.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_353.jpg",
+    "right_id": "Paper/Paper_254.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_381.jpg",
+    "right_id": "Metal/Metal_418.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_381.jpg",
+    "right_id": "Metal/Metal_639.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_399.jpg",
+    "right_id": "Metal/Metal_493.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_408.jpg",
+    "right_id": "Paper/Paper_304.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_432.jpg",
+    "right_id": "Metal/Metal_441.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_433.jpg",
+    "right_id": "Metal/Metal_450.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_439.jpg",
+    "right_id": "Metal/Metal_442.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_439.jpg",
+    "right_id": "Metal/Metal_447.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_439.jpg",
+    "right_id": "Metal/Metal_6.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_439.jpg",
+    "right_id": "Paper/Paper_262.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_442.jpg",
+    "right_id": "Metal/Metal_7.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_442.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_15.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_444.jpg",
+    "right_id": "Metal/Metal_638.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_452.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_70.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_459.jpg",
+    "right_id": "Paper/Paper_489.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_486.jpg",
+    "right_id": "Metal/Metal_755.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_500.jpg",
+    "right_id": "Metal/Metal_7.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_559.jpg",
+    "right_id": "Metal/Metal_645.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_616.jpg",
+    "right_id": "Paper/Paper_140.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_619.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_281.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_7.jpg",
+    "right_id": "Paper/Paper_262.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_724.jpg",
+    "right_id": "Vegetation/Vegetation_111.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_771.jpg",
+    "right_id": "Metal/Metal_784.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Metal/Metal_788.jpg",
+    "right_id": "Paper/Paper_489.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Miscellaneous Trash/Miscellaneous Trash_139.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_141.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Miscellaneous Trash/Miscellaneous Trash_281.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_319.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Miscellaneous Trash/Miscellaneous Trash_33.jpg",
+    "right_id": "Textile Trash/Textile Trash_184.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Miscellaneous Trash/Miscellaneous Trash_417.jpg",
+    "right_id": "Plastic/Plastic_358.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Miscellaneous Trash/Miscellaneous Trash_486.jpg",
+    "right_id": "Paper/Paper_489.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Paper/Paper_327.jpg",
+    "right_id": "Paper/Paper_489.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Paper/Paper_340.jpg",
+    "right_id": "Paper/Paper_342.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Paper/Paper_354.jpg",
+    "right_id": "Paper/Paper_355.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Paper/Paper_354.jpg",
+    "right_id": "Textile Trash/Textile Trash_47.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Paper/Paper_489.jpg",
+    "right_id": "Paper/Paper_500.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Plastic/Plastic_331.jpg",
+    "right_id": "Plastic/Plastic_355.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Plastic/Plastic_339.jpg",
+    "right_id": "Plastic/Plastic_359.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Plastic/Plastic_358.jpg",
+    "right_id": "Textile Trash/Textile Trash_63.jpg",
+    "hamming_distance": 3
+  },
+  {
+    "left_id": "Cardboard/Cardboard_124.jpg",
+    "right_id": "Food Organics/Food Organics_396.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_124.jpg",
+    "right_id": "Glass/Glass_98.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_124.jpg",
+    "right_id": "Metal/Metal_277.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_141.jpg",
+    "right_id": "Cardboard/Cardboard_281.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_143.jpg",
+    "right_id": "Paper/Paper_354.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_15.jpg",
+    "right_id": "Metal/Metal_581.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_150.jpg",
+    "right_id": "Metal/Metal_200.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_150.jpg",
+    "right_id": "Metal/Metal_30.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_18.jpg",
+    "right_id": "Textile Trash/Textile Trash_63.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_198.jpg",
+    "right_id": "Plastic/Plastic_33.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_209.jpg",
+    "right_id": "Metal/Metal_283.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_209.jpg",
+    "right_id": "Textile Trash/Textile Trash_47.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_210.jpg",
+    "right_id": "Glass/Glass_120.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_215.jpg",
+    "right_id": "Glass/Glass_28.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_264.jpg",
+    "right_id": "Cardboard/Cardboard_349.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_264.jpg",
+    "right_id": "Metal/Metal_37.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_266.jpg",
+    "right_id": "Cardboard/Cardboard_274.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_266.jpg",
+    "right_id": "Metal/Metal_251.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_266.jpg",
+    "right_id": "Textile Trash/Textile Trash_54.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_274.jpg",
+    "right_id": "Metal/Metal_251.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_274.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_311.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_274.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_315.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_278.jpg",
+    "right_id": "Metal/Metal_207.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_283.jpg",
+    "right_id": "Plastic/Plastic_310.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_288.jpg",
+    "right_id": "Glass/Glass_152.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_291.jpg",
+    "right_id": "Cardboard/Cardboard_320.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_291.jpg",
+    "right_id": "Glass/Glass_346.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_291.jpg",
+    "right_id": "Glass/Glass_362.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_291.jpg",
+    "right_id": "Metal/Metal_254.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_291.jpg",
+    "right_id": "Metal/Metal_258.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_291.jpg",
+    "right_id": "Plastic/Plastic_341.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_309.jpg",
+    "right_id": "Glass/Glass_360.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_309.jpg",
+    "right_id": "Textile Trash/Textile Trash_75.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_320.jpg",
+    "right_id": "Cardboard/Cardboard_34.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_320.jpg",
+    "right_id": "Cardboard/Cardboard_421.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_320.jpg",
+    "right_id": "Glass/Glass_346.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_320.jpg",
+    "right_id": "Glass/Glass_353.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_320.jpg",
+    "right_id": "Metal/Metal_284.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_320.jpg",
+    "right_id": "Metal/Metal_34.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_320.jpg",
+    "right_id": "Paper/Paper_140.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_320.jpg",
+    "right_id": "Plastic/Plastic_354.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_320.jpg",
+    "right_id": "Plastic/Plastic_362.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_321.jpg",
+    "right_id": "Textile Trash/Textile Trash_82.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_33.jpg",
+    "right_id": "Plastic/Plastic_31.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_334.jpg",
+    "right_id": "Metal/Metal_283.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_34.jpg",
+    "right_id": "Metal/Metal_324.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_349.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_436.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_360.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_281.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_364.jpg",
+    "right_id": "Plastic/Plastic_812.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_364.jpg",
+    "right_id": "Textile Trash/Textile Trash_64.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_381.jpg",
+    "right_id": "Metal/Metal_202.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_382.jpg",
+    "right_id": "Paper/Paper_109.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_382.jpg",
+    "right_id": "Plastic/Plastic_278.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_420.jpg",
+    "right_id": "Glass/Glass_361.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_421.jpg",
+    "right_id": "Glass/Glass_346.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Cardboard/Cardboard_421.jpg",
+    "right_id": "Plastic/Plastic_341.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Food Organics/Food Organics_162.jpg",
+    "right_id": "Food Organics/Food Organics_71.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Food Organics/Food Organics_162.jpg",
+    "right_id": "Metal/Metal_409.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Food Organics/Food Organics_396.jpg",
+    "right_id": "Glass/Glass_121.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Food Organics/Food Organics_396.jpg",
+    "right_id": "Glass/Glass_98.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Food Organics/Food Organics_396.jpg",
+    "right_id": "Plastic/Plastic_328.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Food Organics/Food Organics_63.jpg",
+    "right_id": "Glass/Glass_58.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Food Organics/Food Organics_73.jpg",
+    "right_id": "Food Organics/Food Organics_76.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Food Organics/Food Organics_75.jpg",
+    "right_id": "Food Organics/Food Organics_76.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Food Organics/Food Organics_77.jpg",
+    "right_id": "Metal/Metal_409.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_11.jpg",
+    "right_id": "Glass/Glass_401.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_110.jpg",
+    "right_id": "Metal/Metal_250.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_111.jpg",
+    "right_id": "Paper/Paper_416.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_114.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_15.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_121.jpg",
+    "right_id": "Glass/Glass_403.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_139.jpg",
+    "right_id": "Textile Trash/Textile Trash_67.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_153.jpg",
+    "right_id": "Metal/Metal_216.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_153.jpg",
+    "right_id": "Metal/Metal_217.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_153.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_281.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_16.jpg",
+    "right_id": "Plastic/Plastic_331.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_170.jpg",
+    "right_id": "Plastic/Plastic_339.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_176.jpg",
+    "right_id": "Glass/Glass_219.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_190.jpg",
+    "right_id": "Metal/Metal_727.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_226.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_311.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_232.jpg",
+    "right_id": "Metal/Metal_254.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_240.jpg",
+    "right_id": "Metal/Metal_259.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_240.jpg",
+    "right_id": "Plastic/Plastic_307.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_247.jpg",
+    "right_id": "Metal/Metal_259.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_247.jpg",
+    "right_id": "Metal/Metal_284.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_247.jpg",
+    "right_id": "Plastic/Plastic_336.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_261.jpg",
+    "right_id": "Metal/Metal_74.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_280.jpg",
+    "right_id": "Glass/Glass_330.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_307.jpg",
+    "right_id": "Metal/Metal_252.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_307.jpg",
+    "right_id": "Metal/Metal_264.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_309.jpg",
+    "right_id": "Metal/Metal_393.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_313.jpg",
+    "right_id": "Metal/Metal_155.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_327.jpg",
+    "right_id": "Plastic/Plastic_812.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_344.jpg",
+    "right_id": "Paper/Paper_109.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_346.jpg",
+    "right_id": "Paper/Paper_140.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_346.jpg",
+    "right_id": "Plastic/Plastic_341.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_350.jpg",
+    "right_id": "Metal/Metal_283.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_353.jpg",
+    "right_id": "Paper/Paper_140.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_353.jpg",
+    "right_id": "Plastic/Plastic_341.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_355.jpg",
+    "right_id": "Metal/Metal_33.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_357.jpg",
+    "right_id": "Glass/Glass_359.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_357.jpg",
+    "right_id": "Textile Trash/Textile Trash_63.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_359.jpg",
+    "right_id": "Textile Trash/Textile Trash_63.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_360.jpg",
+    "right_id": "Textile Trash/Textile Trash_75.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_362.jpg",
+    "right_id": "Paper/Paper_140.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_362.jpg",
+    "right_id": "Paper/Paper_416.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_375.jpg",
+    "right_id": "Plastic/Plastic_362.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_376.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_281.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_376.jpg",
+    "right_id": "Textile Trash/Textile Trash_47.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_393.jpg",
+    "right_id": "Metal/Metal_38.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_402.jpg",
+    "right_id": "Metal/Metal_324.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_59.jpg",
+    "right_id": "Glass/Glass_8.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_67.jpg",
+    "right_id": "Glass/Glass_75.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_9.jpg",
+    "right_id": "Plastic/Plastic_329.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Glass/Glass_98.jpg",
+    "right_id": "Plastic/Plastic_328.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_113.jpg",
+    "right_id": "Metal/Metal_766.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_116.jpg",
+    "right_id": "Metal/Metal_508.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_116.jpg",
+    "right_id": "Metal/Metal_559.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_116.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_493.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_118.jpg",
+    "right_id": "Metal/Metal_155.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_125.jpg",
+    "right_id": "Metal/Metal_553.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_127.jpg",
+    "right_id": "Metal/Metal_766.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_150.jpg",
+    "right_id": "Metal/Metal_174.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_150.jpg",
+    "right_id": "Metal/Metal_322.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_150.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_115.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_150.jpg",
+    "right_id": "Plastic/Plastic_734.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_164.jpg",
+    "right_id": "Metal/Metal_369.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_164.jpg",
+    "right_id": "Metal/Metal_418.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_164.jpg",
+    "right_id": "Metal/Metal_420.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_165.jpg",
+    "right_id": "Paper/Paper_489.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_17.jpg",
+    "right_id": "Plastic/Plastic_278.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_174.jpg",
+    "right_id": "Metal/Metal_788.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_174.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_486.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_174.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_67.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_174.jpg",
+    "right_id": "Paper/Paper_332.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_182.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_67.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_183.jpg",
+    "right_id": "Metal/Metal_418.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_183.jpg",
+    "right_id": "Metal/Metal_420.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_183.jpg",
+    "right_id": "Metal/Metal_430.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_183.jpg",
+    "right_id": "Metal/Metal_451.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_183.jpg",
+    "right_id": "Metal/Metal_459.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_183.jpg",
+    "right_id": "Metal/Metal_477.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_183.jpg",
+    "right_id": "Metal/Metal_645.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_185.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_494.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_200.jpg",
+    "right_id": "Metal/Metal_230.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_200.jpg",
+    "right_id": "Metal/Metal_30.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_200.jpg",
+    "right_id": "Plastic/Plastic_834.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_200.jpg",
+    "right_id": "Textile Trash/Textile Trash_82.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_206.jpg",
+    "right_id": "Metal/Metal_253.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_207.jpg",
+    "right_id": "Metal/Metal_36.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_207.jpg",
+    "right_id": "Plastic/Plastic_359.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_214.jpg",
+    "right_id": "Metal/Metal_616.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_214.jpg",
+    "right_id": "Plastic/Plastic_339.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_215.jpg",
+    "right_id": "Metal/Metal_250.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_216.jpg",
+    "right_id": "Metal/Metal_396.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_216.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_40.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_216.jpg",
+    "right_id": "Plastic/Plastic_360.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_216.jpg",
+    "right_id": "Plastic/Plastic_57.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_216.jpg",
+    "right_id": "Textile Trash/Textile Trash_20.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_217.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_281.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_218.jpg",
+    "right_id": "Metal/Metal_255.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_218.jpg",
+    "right_id": "Metal/Metal_258.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_218.jpg",
+    "right_id": "Paper/Paper_140.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_218.jpg",
+    "right_id": "Paper/Paper_416.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_245.jpg",
+    "right_id": "Plastic/Plastic_329.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_248.jpg",
+    "right_id": "Plastic/Plastic_360.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_248.jpg",
+    "right_id": "Plastic/Plastic_57.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_250.jpg",
+    "right_id": "Metal/Metal_260.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_251.jpg",
+    "right_id": "Metal/Metal_33.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_251.jpg",
+    "right_id": "Paper/Paper_354.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_251.jpg",
+    "right_id": "Textile Trash/Textile Trash_22.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_254.jpg",
+    "right_id": "Paper/Paper_140.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_254.jpg",
+    "right_id": "Plastic/Plastic_336.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_255.jpg",
+    "right_id": "Metal/Metal_258.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_255.jpg",
+    "right_id": "Paper/Paper_140.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_259.jpg",
+    "right_id": "Metal/Metal_284.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_259.jpg",
+    "right_id": "Plastic/Plastic_336.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_26.jpg",
+    "right_id": "Plastic/Plastic_337.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_277.jpg",
+    "right_id": "Paper/Paper_133.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_278.jpg",
+    "right_id": "Plastic/Plastic_330.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_283.jpg",
+    "right_id": "Textile Trash/Textile Trash_47.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_284.jpg",
+    "right_id": "Plastic/Plastic_354.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_322.jpg",
+    "right_id": "Metal/Metal_418.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_322.jpg",
+    "right_id": "Metal/Metal_420.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_322.jpg",
+    "right_id": "Metal/Metal_459.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_34.jpg",
+    "right_id": "Plastic/Plastic_358.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_347.jpg",
+    "right_id": "Metal/Metal_366.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_347.jpg",
+    "right_id": "Metal/Metal_367.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_349.jpg",
+    "right_id": "Metal/Metal_629.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_349.jpg",
+    "right_id": "Paper/Paper_254.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_359.jpg",
+    "right_id": "Metal/Metal_421.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_369.jpg",
+    "right_id": "Metal/Metal_444.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_370.jpg",
+    "right_id": "Metal/Metal_632.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_38.jpg",
+    "right_id": "Plastic/Plastic_339.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_381.jpg",
+    "right_id": "Metal/Metal_447.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_381.jpg",
+    "right_id": "Metal/Metal_638.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_396.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_280.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_396.jpg",
+    "right_id": "Textile Trash/Textile Trash_20.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_409.jpg",
+    "right_id": "Plastic/Plastic_552.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_418.jpg",
+    "right_id": "Metal/Metal_420.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_418.jpg",
+    "right_id": "Metal/Metal_430.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_418.jpg",
+    "right_id": "Metal/Metal_439.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_418.jpg",
+    "right_id": "Metal/Metal_459.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_418.jpg",
+    "right_id": "Metal/Metal_477.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_418.jpg",
+    "right_id": "Metal/Metal_639.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_418.jpg",
+    "right_id": "Metal/Metal_645.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_418.jpg",
+    "right_id": "Metal/Metal_7.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_418.jpg",
+    "right_id": "Metal/Metal_755.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_420.jpg",
+    "right_id": "Metal/Metal_444.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_420.jpg",
+    "right_id": "Metal/Metal_459.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_420.jpg",
+    "right_id": "Metal/Metal_477.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_420.jpg",
+    "right_id": "Metal/Metal_645.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_432.jpg",
+    "right_id": "Metal/Metal_440.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_436.jpg",
+    "right_id": "Metal/Metal_7.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_437.jpg",
+    "right_id": "Metal/Metal_442.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_437.jpg",
+    "right_id": "Metal/Metal_507.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_437.jpg",
+    "right_id": "Paper/Paper_254.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_439.jpg",
+    "right_id": "Metal/Metal_632.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_439.jpg",
+    "right_id": "Metal/Metal_7.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_442.jpg",
+    "right_id": "Metal/Metal_447.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_442.jpg",
+    "right_id": "Metal/Metal_500.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_442.jpg",
+    "right_id": "Paper/Paper_254.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_447.jpg",
+    "right_id": "Metal/Metal_638.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_447.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_70.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_447.jpg",
+    "right_id": "Paper/Paper_262.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_459.jpg",
+    "right_id": "Metal/Metal_477.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_459.jpg",
+    "right_id": "Metal/Metal_645.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_477.jpg",
+    "right_id": "Metal/Metal_645.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_478.jpg",
+    "right_id": "Metal/Metal_510.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_483.jpg",
+    "right_id": "Metal/Metal_645.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_486.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_70.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_486.jpg",
+    "right_id": "Plastic/Plastic_127.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_486.jpg",
+    "right_id": "Plastic/Plastic_247.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_500.jpg",
+    "right_id": "Metal/Metal_508.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_500.jpg",
+    "right_id": "Paper/Paper_262.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_553.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_66.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_601.jpg",
+    "right_id": "Metal/Metal_783.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_621.jpg",
+    "right_id": "Metal/Metal_632.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_621.jpg",
+    "right_id": "Metal/Metal_645.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_629.jpg",
+    "right_id": "Paper/Paper_254.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_630.jpg",
+    "right_id": "Metal/Metal_632.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_645.jpg",
+    "right_id": "Metal/Metal_788.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_657.jpg",
+    "right_id": "Textile Trash/Textile Trash_205.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_676.jpg",
+    "right_id": "Metal/Metal_737.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_681.jpg",
+    "right_id": "Metal/Metal_682.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_7.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_87.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_702.jpg",
+    "right_id": "Textile Trash/Textile Trash_11.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_734.jpg",
+    "right_id": "Metal/Metal_770.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_737.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_33.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_739.jpg",
+    "right_id": "Paper/Paper_204.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_747.jpg",
+    "right_id": "Plastic/Plastic_148.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_770.jpg",
+    "right_id": "Metal/Metal_771.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_779.jpg",
+    "right_id": "Paper/Paper_500.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_787.jpg",
+    "right_id": "Metal/Metal_95.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_788.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_59.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_788.jpg",
+    "right_id": "Paper/Paper_320.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_788.jpg",
+    "right_id": "Paper/Paper_327.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Metal/Metal_99.jpg",
+    "right_id": "Paper/Paper_206.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Miscellaneous Trash/Miscellaneous Trash_102.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_92.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Miscellaneous Trash/Miscellaneous Trash_104.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_92.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Miscellaneous Trash/Miscellaneous Trash_108.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_109.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Miscellaneous Trash/Miscellaneous Trash_129.jpg",
+    "right_id": "Paper/Paper_304.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Miscellaneous Trash/Miscellaneous Trash_280.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_281.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Miscellaneous Trash/Miscellaneous Trash_280.jpg",
+    "right_id": "Textile Trash/Textile Trash_243.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Miscellaneous Trash/Miscellaneous Trash_311.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_315.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Miscellaneous Trash/Miscellaneous Trash_38.jpg",
+    "right_id": "Miscellaneous Trash/Miscellaneous Trash_493.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Miscellaneous Trash/Miscellaneous Trash_59.jpg",
+    "right_id": "Paper/Paper_282.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Miscellaneous Trash/Miscellaneous Trash_59.jpg",
+    "right_id": "Paper/Paper_327.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Miscellaneous Trash/Miscellaneous Trash_59.jpg",
+    "right_id": "Paper/Paper_500.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Miscellaneous Trash/Miscellaneous Trash_70.jpg",
+    "right_id": "Plastic/Plastic_127.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Miscellaneous Trash/Miscellaneous Trash_89.jpg",
+    "right_id": "Paper/Paper_327.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Paper/Paper_140.jpg",
+    "right_id": "Plastic/Plastic_341.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Paper/Paper_140.jpg",
+    "right_id": "Plastic/Plastic_359.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Paper/Paper_210.jpg",
+    "right_id": "Paper/Paper_355.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Paper/Paper_210.jpg",
+    "right_id": "Textile Trash/Textile Trash_67.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Paper/Paper_251.jpg",
+    "right_id": "Paper/Paper_292.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Paper/Paper_282.jpg",
+    "right_id": "Paper/Paper_500.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Paper/Paper_320.jpg",
+    "right_id": "Paper/Paper_327.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Paper/Paper_327.jpg",
+    "right_id": "Paper/Paper_500.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Paper/Paper_327.jpg",
+    "right_id": "Textile Trash/Textile Trash_253.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Paper/Paper_345.jpg",
+    "right_id": "Textile Trash/Textile Trash_22.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Paper/Paper_354.jpg",
+    "right_id": "Textile Trash/Textile Trash_22.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Paper/Paper_354.jpg",
+    "right_id": "Textile Trash/Textile Trash_26.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Paper/Paper_355.jpg",
+    "right_id": "Paper/Paper_360.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Plastic/Plastic_178.jpg",
+    "right_id": "Plastic/Plastic_893.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Plastic/Plastic_231.jpg",
+    "right_id": "Plastic/Plastic_797.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Plastic/Plastic_331.jpg",
+    "right_id": "Plastic/Plastic_34.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Plastic/Plastic_341.jpg",
+    "right_id": "Plastic/Plastic_354.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Plastic/Plastic_341.jpg",
+    "right_id": "Plastic/Plastic_362.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Plastic/Plastic_382.jpg",
+    "right_id": "Plastic/Plastic_823.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Plastic/Plastic_382.jpg",
+    "right_id": "Plastic/Plastic_845.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Plastic/Plastic_812.jpg",
+    "right_id": "Textile Trash/Textile Trash_64.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Plastic/Plastic_823.jpg",
+    "right_id": "Plastic/Plastic_845.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Textile Trash/Textile Trash_26.jpg",
+    "right_id": "Textile Trash/Textile Trash_75.jpg",
+    "hamming_distance": 4
+  },
+  {
+    "left_id": "Textile Trash/Textile Trash_293.jpg",
+    "right_id": "Textile Trash/Textile Trash_294.jpg",
+    "hamming_distance": 4
+  }
+]

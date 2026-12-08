@@ -1,0 +1,88 @@
+{
+  "epoch": 3,
+  "train_loss": 1.3465201002475253,
+  "train_accuracy": 0.5590352771778258,
+  "val_loss": 1.4104654926649283,
+  "macro_f1": 0.480257888883064,
+  "accuracy": 0.528169014084507,
+  "textile_recall": 0.02127659574468085,
+  "textile_support": 47,
+  "textile_ci95_low": 0.003765768038596788,
+  "textile_ci95_high": 0.11112981041629325,
+  "image_size": 64,
+  "elapsed_seconds": 60.126266700001,
+  "total_pilot_seconds": 78.68037049999839,
+  "normalization": {
+    "mean": [
+      0.5983432974790289,
+      0.6195640586157618,
+      0.6322152285678427
+    ],
+    "std": [
+      0.15222235373359247,
+      0.152190594403616,
+      0.17598109712915908
+    ],
+    "fitted_on": "train",
+    "image_size": 64,
+    "image_count": 2778,
+    "pixel_count_per_channel": 11378688
+  },
+  "device_type": "cuda",
+  "hardware": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "protocol": {
+    "seed": 0,
+    "epochs": 3,
+    "batch_size": 64,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "warmup_epochs": 1,
+    "schedule": "linear_warmup_then_cosine",
+    "gradient_clip": 1.0,
+    "num_workers": 0,
+    "normalization": "retained_train_rgb_population_mean_std",
+    "selection": "macro_f1_then_lower_loss_then_earlier_epoch",
+    "device_type": "cuda",
+    "hardware": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "python": "3.12.10",
+    "torch": "2.9.1+cu128",
+    "numpy": "2.5.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "pillow": "13.0.0",
+    "cuda_runtime": "12.8",
+    "cudnn_version": 91002,
+    "cpu_threads": 14,
+    "source_sha256": {
+      "src/config.py": "2ea3d4a76e24c57a26897e31058ce1911f7edc1981e408605d34d691bec34041",
+      "src/data.py": "5f09e74748de2fc510e1758c8a09ac0168267eb282772300a45cdd67c677e71f",
+      "src/evaluation.py": "9fbfb3eaf65b5c5a0c12fed0901065e066e03ca95cf16dd9aeee040aa4f3485f",
+      "src/prepared_data.py": "3cc9ea35623bf67b28a9da606119abfd45598cc1329f14f85b55ea59f88ecb0f",
+      "src/utils.py": "a2fec7c351f6d138796e470c159a097415a241a7af136f1998ead1f20a925b53",
+      "src/preparation.py": "dc5969337f9d8f297abeebefa46685f0c3383e65df9a03e9a68b64ff25d33932",
+      "src/image_data.py": "78db6c9105a1565fc883bd2ef3d30a80df1fc62381492f95c46cbe4eb452ba10",
+      "src/models.py": "6bea062c1ccd87355ffce28056658d906f3b2e705e980bfe9394f20ab3319544",
+      "src/resolution_pilots.py": "a7298b6286e265b563571997f5e384191a09d08b15eb0af3962f4964cab6f63a"
+    },
+    "input_records_sha256": "3b15fb931de2dcfa03a3b612856373710cf1d63242ad91a4e99528d618a38ee0"
+  },
+  "protocol_sha256": "ab40c29ef66fac3a671d71d429657ab2fab495f6229f1edf9de2103c06642ccb",
+  "provenance": {
+    "git_commit": "1f631905b44591e968b2231e5f9bdf147e3314ee",
+    "git_dirty": true,
+    "source_sha256": {
+      "src/config.py": "2ea3d4a76e24c57a26897e31058ce1911f7edc1981e408605d34d691bec34041",
+      "src/data.py": "5f09e74748de2fc510e1758c8a09ac0168267eb282772300a45cdd67c677e71f",
+      "src/evaluation.py": "9fbfb3eaf65b5c5a0c12fed0901065e066e03ca95cf16dd9aeee040aa4f3485f",
+      "src/prepared_data.py": "3cc9ea35623bf67b28a9da606119abfd45598cc1329f14f85b55ea59f88ecb0f",
+      "src/utils.py": "a2fec7c351f6d138796e470c159a097415a241a7af136f1998ead1f20a925b53",
+      "src/preparation.py": "dc5969337f9d8f297abeebefa46685f0c3383e65df9a03e9a68b64ff25d33932",
+      "src/image_data.py": "78db6c9105a1565fc883bd2ef3d30a80df1fc62381492f95c46cbe4eb452ba10",
+      "src/models.py": "6bea062c1ccd87355ffce28056658d906f3b2e705e980bfe9394f20ab3319544",
+      "src/resolution_pilots.py": "a7298b6286e265b563571997f5e384191a09d08b15eb0af3962f4964cab6f63a"
+    }
+  },
+  "checkpoint_sha256": "7b7a24ce08d883124ad08bb99ed4a9600d6df25791240bcc1b484891f3fc1121",
+  "history_sha256": "48f1a0c89a726eab147a24fd3e6a4bb5f0221464e7e351913d4bf4e40aeea202",
+  "result_payload_sha256": "8949a9edffa33201cfa8d1a1edb5b8894f3a61617302e24839225e68e9b8a1f9"
+}

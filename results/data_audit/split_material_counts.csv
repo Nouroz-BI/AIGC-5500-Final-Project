@@ -1,0 +1,38 @@
+class_name,images,split
+Textile Trash,70,excluded
+Cardboard,46,holdout
+Food Organics,41,holdout
+Glass,42,holdout
+Metal,79,holdout
+Miscellaneous Trash,49,holdout
+Paper,50,holdout
+Plastic,92,holdout
+Textile Trash,31,holdout
+Vegetation,43,holdout
+Cardboard,70,test
+Food Organics,62,test
+Glass,63,test
+Metal,119,test
+Miscellaneous Trash,75,test
+Paper,75,test
+Plastic,139,test
+Textile Trash,50,test
+Vegetation,67,test
+Cardboard,276,train
+Food Organics,246,train
+Glass,252,train
+Metal,474,train
+Miscellaneous Trash,297,train
+Paper,300,train
+Plastic,552,train
+Textile Trash,120,train
+Vegetation,261,train
+Cardboard,69,val
+Food Organics,61,val
+Glass,63,val
+Metal,118,val
+Miscellaneous Trash,74,val
+Paper,75,val
+Plastic,138,val
+Textile Trash,47,val
+Vegetation,65,val

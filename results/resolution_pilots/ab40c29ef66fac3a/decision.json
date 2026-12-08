@@ -1,0 +1,13 @@
+{
+  "selected_size": 64,
+  "rule": "Keep 64 unless all three predeclared promotion conditions hold.",
+  "checks": {
+    "macro_f1_gain_at_least_0_03": false,
+    "textile_recall_not_lower": false,
+    "gpu_epoch_loop_at_most_180_seconds": true
+  },
+  "macro_f1_gain": -0.014578684752469762,
+  "gpu_pilots": true,
+  "protocol_sha256": "ab40c29ef66fac3a671d71d429657ab2fab495f6229f1edf9de2103c06642ccb",
+  "evidence_path": "results/resolution_pilots/ab40c29ef66fac3a/decision.json"
+}

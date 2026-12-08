@@ -1,0 +1,26 @@
+[
+  {
+    "split": "train",
+    "low_contrast_images": 555,
+    "highest_selected_contrast": 23.923436013310667,
+    "lowest_remaining_contrast": 23.927851081144293
+  },
+  {
+    "split": "holdout",
+    "low_contrast_images": 94,
+    "highest_selected_contrast": 24.55922071714929,
+    "lowest_remaining_contrast": 24.581997546507235
+  },
+  {
+    "split": "val",
+    "low_contrast_images": 142,
+    "highest_selected_contrast": 24.23085361941974,
+    "lowest_remaining_contrast": 24.295893660334496
+  },
+  {
+    "split": "test",
+    "low_contrast_images": 144,
+    "highest_selected_contrast": 24.013886504821336,
+    "lowest_remaining_contrast": 24.058835995426506
+  }
+]
