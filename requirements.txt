@@ -9,3 +9,7 @@ psutil
 jupyter
 nbclient
 pytest
+
+# Image inventory and planned pretrained adaptation
+Pillow
+torchvision
