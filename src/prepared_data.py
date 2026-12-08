@@ -59,7 +59,7 @@ def load_prepared_data(folder, allow_test=False):
     digest = hashlib.sha256(manifest_path.read_bytes()).hexdigest()
     if digest != meta.get('manifest_file_sha256'):
         raise ValueError('Manifest checksum mismatch; do not mix different data preparations.')
-    frame = pd.read_csv(manifest_path, float_precision='round_trip')
+    frame = pd.read_csv(manifest_path, dtype={'image_id': str, 'label': int, 'pixel_sha256': str, 'split': str, 'is_rare': bool, 'low_contrast': bool, 'contrast_resolution': int})
     required = {'image_id', 'label', 'pixel_sha256', 'split', 'is_rare', 'low_contrast', 'contrast_resolution'}
     if not required <= set(frame.columns) or frame.empty or frame[list(required)].isna().any().any():
         raise ValueError('Manifest schema is incomplete, empty or contains missing required values.')
