@@ -1,0 +1,22 @@
+[
+  {
+    "image_size": 64,
+    "epoch": 3,
+    "macro_f1": 0.480257888883064,
+    "textile_recall": 0.02127659574468085,
+    "textile_support": 47,
+    "elapsed_seconds": 60.126266700001,
+    "total_pilot_seconds": 78.68037049999839,
+    "hardware": "NVIDIA GeForce RTX 3060 Laptop GPU"
+  },
+  {
+    "image_size": 128,
+    "epoch": 3,
+    "macro_f1": 0.4656792041305942,
+    "textile_recall": 0.0,
+    "textile_support": 47,
+    "elapsed_seconds": 91.49343500000032,
+    "total_pilot_seconds": 105.22480110000106,
+    "hardware": "NVIDIA GeForce RTX 3060 Laptop GPU"
+  }
+]

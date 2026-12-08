@@ -1,0 +1,10 @@
+[
+  {
+    "image_id": "Food Organics/Food Organics_82.jpg",
+    "retained_image_id": "Food Organics/Food Organics_81.jpg",
+    "class_name": "Food Organics",
+    "pixel_sha256": "f3fa748d23cedd417a89fd51e32e53a643ffd22efbf220011722813a407d4fa1",
+    "retained_pixel_sha256": "a6ce0fbaf43cc1833adf2c8cf48591806bae6f16da07803dae6c0f616de1757f",
+    "reason": "Confirmed duplicate component; retain smallest image ID."
+  }
+]

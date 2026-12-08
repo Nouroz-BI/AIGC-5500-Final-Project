@@ -1,0 +1,2 @@
+class_name,image_id,pixel_sha256,reason,retained_image_id,retained_pixel_sha256
+Food Organics,Food Organics/Food Organics_82.jpg,f3fa748d23cedd417a89fd51e32e53a643ffd22efbf220011722813a407d4fa1,Confirmed duplicate component; retain smallest image ID.,Food Organics/Food Organics_81.jpg,a6ce0fbaf43cc1833adf2c8cf48591806bae6f16da07803dae6c0f616de1757f

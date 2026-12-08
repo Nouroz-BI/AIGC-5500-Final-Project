@@ -75,3 +75,28 @@ The instructor approved this scope and its budgets, including the deliberate tex
 - **Sign correction:** the error reward is minus two (−2). The PDF and Markdown must be read consistently; only BRIEF.md needs updating under the instructor's reply.
 
 Resolution evidence will be added as required above before comparison runs; after that correction is complete, freeze the brief except for final results. No model results have been generated yet.
+
+<!-- preparation-evidence:start -->
+## Preparation evidence recorded before main comparisons
+
+The proposed counts above are retained as historical planning values. The observed counts below follow the same split proportions and textile cap after documented duplicate exclusions; budgets and rewards are unchanged.
+
+| Split | Observed images |
+|---|---:|
+| train | 2778 |
+| holdout | 473 |
+| val | 710 |
+| test | 720 |
+
+Selected resolution: **64 × 64**.
+Manifest SHA-256: `ad533ed0c4e54cd31789b13ce265cbe0db9ca4b95600198397e30331c9cf3213`.
+Source archive SHA-256: `1ede08b32358ee62065bcc1c8cb47a2ece04e8dff5b1fb53342bb8750895b2f3`.
+
+| Pilot size | Best validation macro F1 | Textile recall | Epoch-loop seconds |
+|---|---:|---:|---:|
+| 64 | 0.480258 | 0.021277 | 60.126 |
+| 128 | 0.465679 | 0.000000 | 91.493 |
+
+Resolution rule and evidence: `results/resolution_pilots/ab40c29ef66fac3a/decision.json`.
+Duplicate audit coverage: 6 reviewed pairs; 442 dHash candidates. Unreviewed candidates are unknown. Exact pixel groups were checked across the inventory; no exhaustive claim about visual duplicates is made.
+<!-- preparation-evidence:end -->

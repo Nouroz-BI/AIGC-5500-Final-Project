@@ -1,0 +1,6 @@
+images,low_contrast,split,textiles
+70,0,excluded,70
+473,94,holdout,31
+720,144,test,50
+2778,555,train,120
+710,142,val,47

@@ -1,0 +1,38 @@
+[
+  {
+    "class_name": "Cardboard",
+    "images": 461
+  },
+  {
+    "class_name": "Food Organics",
+    "images": 411
+  },
+  {
+    "class_name": "Glass",
+    "images": 420
+  },
+  {
+    "class_name": "Metal",
+    "images": 790
+  },
+  {
+    "class_name": "Miscellaneous Trash",
+    "images": 495
+  },
+  {
+    "class_name": "Paper",
+    "images": 500
+  },
+  {
+    "class_name": "Plastic",
+    "images": 921
+  },
+  {
+    "class_name": "Textile Trash",
+    "images": 318
+  },
+  {
+    "class_name": "Vegetation",
+    "images": 436
+  }
+]

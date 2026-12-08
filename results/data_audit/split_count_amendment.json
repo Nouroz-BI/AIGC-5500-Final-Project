@@ -1,0 +1,34 @@
+[
+  {
+    "split": "train",
+    "images": 2778,
+    "textiles": 120,
+    "low_contrast": 555,
+    "proposed_images": 2778,
+    "count_change": 0
+  },
+  {
+    "split": "holdout",
+    "images": 473,
+    "textiles": 31,
+    "low_contrast": 94,
+    "proposed_images": 473,
+    "count_change": 0
+  },
+  {
+    "split": "val",
+    "images": 710,
+    "textiles": 47,
+    "low_contrast": 142,
+    "proposed_images": 710,
+    "count_change": 0
+  },
+  {
+    "split": "test",
+    "images": 720,
+    "textiles": 50,
+    "low_contrast": 144,
+    "proposed_images": 721,
+    "count_change": -1
+  }
+]

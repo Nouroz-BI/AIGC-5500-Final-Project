@@ -1,0 +1,38 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 1.9004523289812993,
+    "train_accuracy": 0.32253419726421884,
+    "val_loss": 1.692078316379601,
+    "macro_f1": 0.3568427211654534,
+    "accuracy": 0.4183098591549296,
+    "textile_recall": 0.0,
+    "textile_support": 47,
+    "textile_ci95_low": 6.938893903907228e-18,
+    "textile_ci95_high": 0.07555760416399626
+  },
+  {
+    "epoch": 2,
+    "train_loss": 1.5001153457585301,
+    "train_accuracy": 0.4946004319654428,
+    "val_loss": 1.4705767242001815,
+    "macro_f1": 0.45820381706411933,
+    "accuracy": 0.49859154929577465,
+    "textile_recall": 0.0,
+    "textile_support": 47,
+    "textile_ci95_low": 6.938893903907228e-18,
+    "textile_ci95_high": 0.07555760416399626
+  },
+  {
+    "epoch": 3,
+    "train_loss": 1.362257860305929,
+    "train_accuracy": 0.5532757379409647,
+    "val_loss": 1.4227697164240019,
+    "macro_f1": 0.4656792041305942,
+    "accuracy": 0.5126760563380282,
+    "textile_recall": 0.0,
+    "textile_support": 47,
+    "textile_ci95_low": 6.938893903907228e-18,
+    "textile_ci95_high": 0.07555760416399626
+  }
+]

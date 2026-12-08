@@ -1,6 +1,6 @@
 # Notebook and shared-data contract
 
-Daniel prepares data once. Every owner imports it; nobody imports/runs another notebook or recreates splits. The working code lives in src modules. Development templates are not completed experiments. No real artifacts, selected resolution or model results are created by this template change.
+Daniel prepares data once. Every owner imports it; nobody imports/runs another notebook or recreates splits. The working code lives in src modules. Notebook 00 completed its real-data CUDA run and validated the frozen 64 × 64 handoff. The README records the measured pilot results, observed counts and manifest hash. The remaining development templates are not completed experiments.
 
 ## Layout and ownership
 
@@ -15,22 +15,34 @@ Daniel prepares data once. Every owner imports it; nobody imports/runs another n
 | 06_trust | Daniel with owner support: calibration, audits, mitigation and recommendation |
 | final_project | Daniel: mandatory final reproduction entry point calling the same src functions |
 
-Each experiment notebook follows setup → prepared-data import → frozen protocol → correctness check → equal tuning/three-seed experiments → saved outputs → interpretation/limitations. Preparation has its own audit workflow.
+Each experiment notebook (01–06) uses the same seven numbered sections:
+
+1. Setup and environment
+2. Load the shared prepared data
+3. Freeze the experiment protocol
+4. Run a small correctness check
+5. Tuning and three-seed runs
+6. Export results and hand off
+7. Interpretation and limitations
+
+Use `**Owner:** Name` in the opening cell and state the actual implementation status. Keep experiment-specific instructions within the matching section, use the shared setup/import interface and preserve seeds and artifact names from configuration. A template or toy metric example is not an experimental result.
+
+Preparation (00) follows the same numbered presentation with its own inventory, duplicate review, partition checks and resolution/freeze workflow. It produces the artifacts rather than loading them. The master has an explicit setup section and retains the instructor's component numbering (0–7), while consuming the same prepared artifacts and preserving the final test gate.
 
 ## Frozen artifact format
 
-The default folder is `data/processed/realwaste/` (ignored by Git). It will be produced after the actual audit and resolution pilots, not by manually marking provisional files frozen. It contains:
+The default folder is `data/processed/realwaste/` (ignored by Git). The reviewed run produced it through the actual audit, resolution pilots and validated export. Teammates receive these exact files outside Git; they do not manually mark provisional files frozen. It contains:
 
 - `manifest.csv`: image_id, integer label, pixel_sha256, split, is_rare, low_contrast, contrast_resolution, plus audited inventory columns. Paths are relative to the documented raw image root. Keep excluded rows traceable; do not load them for model/generator training.
-- `metadata.json`: schema_version 1; frozen true; class_names in src.config order; split_seed 2026; selected image_size; duplicate_review_complete true; resolution_decision with selected_size and evidence_path; normalization with RGB mean/std and fitted_on='train'; split_sizes for train/holdout/val/test; manifest_file_sha256.
+- `metadata.json`: schema_version 2; frozen true; class_names in src.config order; split_seed 2026; selected image_size; duplicate_audit with the applied policy and explicit partial visual-review coverage; resolution_decision with selected_size and evidence_path; normalization with RGB mean/std, fitted_on='train', image_count and image_size; split_sizes for train/holdout/val/test; manifest_file_sha256. The shared loader also accepts the earlier schema-1 contract for compatibility.
 
 Also record source URL/license/archive checksum, image transform details, audit decisions, code/config versions and actual pilot evidence. The loader validates consistency, not the honesty of manually supplied evidence: audit files and the final freeze still require review. `manifest_file_sha256` hashes the CSV bytes. It differs deliberately from the canonical-record hash used in initial preparation; record both under unambiguous names if both are retained.
 
-Use `from src.prepared_data import load_prepared_data`, then `prepared = load_prepared_data(PREPARED_DIR)`. Read `prepared.metadata` and `prepared.split('train')`, `prepared.split('holdout')`, `prepared.split('val')`. Frames are records, NOT image tensors/DataLoaders: the shared image Dataset/transform adapter will be implemented after resolution selection. No image root is hardcoded to Daniel's computer.
+Use `from src.prepared_data import load_prepared_data`, then `prepared = load_prepared_data(PREPARED_DIR)`. Read `prepared.metadata` and `prepared.split('train')`, `prepared.split('holdout')`, `prepared.split('val')`. Frames are records. Wrap an individual split with `RealWasteDataset` from `src.image_data`, supplying the frozen size and normalization. That adapter is shared by the pilots and foundations. No image root is hardcoded to Daniel's computer.
 
 Test is not returned by default. `allow_test=True` is reserved for the final team freeze, with a candidate registry and once-only evaluation log. It is an access safeguard, not proof of a single test evaluation. Audit-only image identity/group counts can be inspected during data preparation without computing test model performance.
 
-If the loader fails because artifacts are absent, that is expected now. Do not copy the provisional CSV into the final folder or fabricate metadata to bypass the gate. Owner implementation work can proceed against the documented interfaces while Daniel completes the audit/pilots.
+If the loader fails because artifacts are absent, run notebook 00 through its real-data CUDA pilots and final export. Do not copy the provisional CSV into the final folder or fabricate metadata to bypass the gate. See `docs/preparation_handoff.md` for the complete run order, decision rationale, validation and commit instructions.
 
 ## Output contract
 
