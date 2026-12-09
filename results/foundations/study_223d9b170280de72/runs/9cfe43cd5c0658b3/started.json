@@ -1,0 +1,14 @@
+{
+  "signature": "9cfe43cd5c0658b302dcfc88444cdf55f6d3a83313f47b1dc54dccb9aa0096be",
+  "config": {
+    "method": "scratch_cnn",
+    "architecture": "scratch_cnn",
+    "seed": 0,
+    "learning_rate": 0.001,
+    "epochs": 10,
+    "batch_size": 64,
+    "weight_decay": 0.01,
+    "gradient_clip": 1.0,
+    "warmup": true
+  }
+}

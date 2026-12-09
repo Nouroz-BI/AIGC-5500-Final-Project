@@ -1,0 +1,105 @@
+{
+  "signature": "223d9b170280de723ff5adf0b63bb142305009863cf9496031abdcd7b426f6ac",
+  "signature_data": {
+    "protocol": {
+      "version": "foundations_v1",
+      "purpose": "official_foundations",
+      "epochs": 10,
+      "batch_size": 64,
+      "learning_rates": [
+        0.001,
+        0.0003
+      ],
+      "weight_decay": 0.01,
+      "gradient_clip": 1.0,
+      "training_seeds": [
+        0,
+        1,
+        2
+      ],
+      "tuning_seed": 0,
+      "optimizer": "AdamW",
+      "loss": "cross_entropy",
+      "augmentation": "none",
+      "class_weighting": "none",
+      "num_workers": 0,
+      "selection": "macro_f1_then_lower_loss_then_earlier_epoch_then_lower_lr",
+      "schedule": "first_epoch_warmup_then_cosine",
+      "ablation": "constant_base_lr_in_epoch_1_then_identical_cosine"
+    },
+    "data_identity": {
+      "manifest_file_sha256": "ad533ed0c4e54cd31789b13ce265cbe0db9ca4b95600198397e30331c9cf3213",
+      "image_size": 64,
+      "class_names": [
+        "Cardboard",
+        "Food Organics",
+        "Glass",
+        "Metal",
+        "Miscellaneous Trash",
+        "Paper",
+        "Plastic",
+        "Textile Trash",
+        "Vegetation"
+      ],
+      "normalization": {
+        "mean": [
+          0.5983432974790289,
+          0.6195640586157618,
+          0.6322152285678427
+        ],
+        "std": [
+          0.15222235373359247,
+          0.152190594403616,
+          0.17598109712915908
+        ],
+        "fitted_on": "train",
+        "image_size": 64,
+        "image_count": 2778,
+        "pixel_count_per_channel": 11378688
+      },
+      "split_seed": 2026,
+      "config_sha256": "30fac1379615c037e7ba45fd317babb0c2917b797958d0e48fbe3b5f2fb5bc5d",
+      "source": {
+        "url": "https://archive.ics.uci.edu/dataset/908/realwaste",
+        "doi": "10.24432/C5SS4G",
+        "license": "CC BY 4.0",
+        "archive_sha256": "1ede08b32358ee62065bcc1c8cb47a2ece04e8dff5b1fb53342bb8750895b2f3"
+      }
+    },
+    "raw_inputs_sha256": "79fd17032e419d686fa5c07b4ce06c8b6ec62516662ffa60c26e7c5825713845",
+    "source_sha256": {
+      "src/config.py": "de4b0aa4c1521201c219baf56065ec71579b118ac0119ca58cd7052035644a7a",
+      "src/data.py": "fcdaf0a645f0b7749478dff1a590fbd8250a8d8861e2a9aa84e49f5457d527d4",
+      "src/evaluation.py": "9029caffff34674f54af093c19672ac79633ccf8cbd0e36e868f418cccf6c19d",
+      "src/prepared_data.py": "d0a61ff4e8b42496fb09d2232ab5993022b1481af3ed5671e95f228f1b1c2196",
+      "src/experiment_data.py": "deac384e604b9c9680d45584494734c0b7bca4b01f50e9279ca3fc4b75e68801",
+      "src/image_data.py": "230b81b6e2a9d9388d2697ce36ed24430993ab964ffe94cf801123f5355e1253",
+      "src/models.py": "77aa91ebca1d77adb4ec840f50d309f20ca52f7130abbac9d439b0521ca163c1",
+      "src/foundations_models.py": "edab7620804123a4f8c7cb8ece90d16a88cb77ec2b50c0d5bcc4f0ce519470b1",
+      "src/training.py": "9ef83387beefce6f73c64c9ee9a0fdaed395b6d0e5621e9660cc68c977caeb19",
+      "src/artifacts.py": "869377907e046e0da453a2b0730a564d2712429b08476e9e8c4721e65fa9f651",
+      "src/foundations.py": "8abf28ecf18a7ad33cd38936c9d0ff697911bc9f42fa0e171fa29116b9022838",
+      "src/utils.py": "59b913774221f2ed7a03b2b4789c8fe3d23b2ed419987900f916ea725dc983b9"
+    },
+    "environment": {
+      "device": "cuda",
+      "hardware": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "python": "3.12.10",
+      "torch": "2.9.1+cu128",
+      "torchvision": "0.24.1+cu128",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "pillow": "13.0.0",
+      "cuda_runtime": "12.8",
+      "driver": "617.42",
+      "cudnn": 91002,
+      "cpu_threads": 14
+    }
+  },
+  "created_utc": "2026-12-08T23:11:06.360318+00:00",
+  "git": {
+    "commit": "176ec999f631fd2f84de206288d7815d008abb63",
+    "dirty": true
+  }
+}

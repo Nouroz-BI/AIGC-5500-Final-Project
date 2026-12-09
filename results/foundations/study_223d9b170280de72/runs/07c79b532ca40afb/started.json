@@ -1,0 +1,14 @@
+{
+  "signature": "07c79b532ca40afbbd4afc929bce127b1c58cde8d463f1cf35abafd5e585aeef",
+  "config": {
+    "method": "baseline_mlp",
+    "architecture": "pooled_mlp",
+    "seed": 1,
+    "learning_rate": 0.001,
+    "epochs": 10,
+    "batch_size": 64,
+    "weight_decay": 0.01,
+    "gradient_clip": 1.0,
+    "warmup": true
+  }
+}

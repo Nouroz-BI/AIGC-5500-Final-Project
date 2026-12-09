@@ -1,6 +1,12 @@
 # Notebook and shared-data contract
 
-Daniel prepares data once. Every owner imports it; nobody imports/runs another notebook or recreates splits. The working code lives in src modules. Notebook 00 completed its real-data CUDA run and validated the frozen 64 × 64 handoff. The README records the measured pilot results, observed counts and manifest hash. Notebooks 01–06 now share executable input/seed/readiness setup; their method experiments remain pending.
+Daniel prepares data once. Every owner imports it; nobody imports/runs another notebook or recreates splits. The working code lives in src modules. Notebook 00 completed its real-data CUDA run and validated the frozen 64 × 64 handoff. The README records the measured pilot results, observed counts and manifest hash. Notebooks 01–06 share executable input/seed/readiness setup. Notebook 01 has completed its real-data method experiments; the other sections retain their owner implementation tasks.
+
+Notebook 01 completed its foundations methods, CUDA training and exports in study
+`223d9b170280de72`. The README records the reviewed three-seed validation results
+and the unmet textile-recall requirement. Notebooks 02–06 retain their shared
+ready setup and owner method tasks. See `docs/foundations_run_guide.md` for the full
+foundations run and transferable checkpoint/prediction interfaces.
 
 ## Layout and ownership
 
@@ -42,9 +48,11 @@ Call it before creating each run's model/optimizer. `make_loaders` creates indep
 seeded generators, shuffles train only, uses zero workers and retains final batches.
 Create fresh loaders for every independent trial/seed. The initial batch size is 64.
 
-Run All validates the existing inputs and exports readiness evidence under the owner's
-result folder. It checks every development image path and samples one pixel hash per
-material per development split, plus tensor shape, finiteness and identity alignment.
+The common setup validates existing inputs and exports readiness evidence under the
+owner's result folder. In notebook 01 it occurs in Section 4.1, before method work;
+Run All additionally runs/verifies the full foundations study. The common setup checks
+every development image path and samples one pixel hash per material per development
+split, plus tensor shape, finiteness and identity alignment.
 These 27 content checks do not repeat the full audit. Readiness reports are distinct
 from model-performance results. See `docs/team_notebook_quickstart.md`.
 

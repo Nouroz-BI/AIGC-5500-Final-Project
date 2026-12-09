@@ -1,0 +1,11 @@
+{
+  "study_signature": "223d9b170280de723ff5adf0b63bb142305009863cf9496031abdcd7b426f6ac",
+  "status": "foundations_validation_complete_test_not_evaluated",
+  "purpose": "official_foundations",
+  "final_runs": 9,
+  "validation_images_per_seed": 710,
+  "holdout_images_per_seed": 473,
+  "test_predictions": false,
+  "report_source_sha256": "c720e8530e06435bb7ea82bdff2d656744c33464183c5e49a58217ab8b4351bf",
+  "uncertainty": "Wilson intervals per seed; sample SD across three seeds; no pooled n"
+}
