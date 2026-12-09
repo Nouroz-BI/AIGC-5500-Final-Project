@@ -1,0 +1,53 @@
+[
+  {
+    "split": "train",
+    "images": 2778,
+    "textiles": 120,
+    "low_contrast": 555,
+    "sampled_images": 9,
+    "tensor_shape": [
+      9,
+      3,
+      64,
+      64
+    ],
+    "tensor_dtype": "torch.float32",
+    "sample_tensor_sha256": "9570b2807484cbcc4b4d9576b005051f948f7eb8f41722cf3547221701093fd7",
+    "raw_hashes_match": true,
+    "finite_tensors": true
+  },
+  {
+    "split": "holdout",
+    "images": 473,
+    "textiles": 31,
+    "low_contrast": 94,
+    "sampled_images": 9,
+    "tensor_shape": [
+      9,
+      3,
+      64,
+      64
+    ],
+    "tensor_dtype": "torch.float32",
+    "sample_tensor_sha256": "c6063214af85364053d3626e634eb217222de9636c0eba053feef730db6e3188",
+    "raw_hashes_match": true,
+    "finite_tensors": true
+  },
+  {
+    "split": "val",
+    "images": 710,
+    "textiles": 47,
+    "low_contrast": 142,
+    "sampled_images": 9,
+    "tensor_shape": [
+      9,
+      3,
+      64,
+      64
+    ],
+    "tensor_dtype": "torch.float32",
+    "sample_tensor_sha256": "4e0aba3ab5ad6aeede7aaf7c703dc2d70779981dc5278f1210734843a7eca52c",
+    "raw_hashes_match": true,
+    "finite_tensors": true
+  }
+]

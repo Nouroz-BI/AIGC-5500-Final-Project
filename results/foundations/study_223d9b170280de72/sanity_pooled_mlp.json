@@ -1,0 +1,21 @@
+{
+  "images": 9,
+  "steps": 200,
+  "final_loss": 7.947278959363757e-07,
+  "training_batch_accuracy": 1.0,
+  "parameters_updated": true,
+  "passed": true,
+  "image_ids": [
+    "Cardboard/Cardboard_1.jpg",
+    "Food Organics/Food Organics_100.jpg",
+    "Glass/Glass_10.jpg",
+    "Metal/Metal_10.jpg",
+    "Miscellaneous Trash/Miscellaneous Trash_10.jpg",
+    "Paper/Paper_1.jpg",
+    "Plastic/Plastic_1.jpg",
+    "Textile Trash/Textile Trash_10.jpg",
+    "Vegetation/Vegetation_10.jpg"
+  ],
+  "scope": "diagnostic_train_only_not_a_comparison_run",
+  "architecture": "pooled_mlp"
+}

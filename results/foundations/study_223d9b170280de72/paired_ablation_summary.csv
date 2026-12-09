@@ -1,0 +1,5 @@
+comparison,defined_seeds,mean,metric,sample_sd,seeds
+no_warmup_minus_full,3,0.005269351993856253,delta_macro_f1,0.006362222595230176,3
+no_warmup_minus_full,3,0.0,delta_textile_recall,0.0,3
+no_warmup_minus_full,3,1.4456028966473392e-19,delta_textile_fpr,0.002612444656966633,3
+no_warmup_minus_full,3,17.00028573333111,delta_training_seconds,15.41562258781901,3

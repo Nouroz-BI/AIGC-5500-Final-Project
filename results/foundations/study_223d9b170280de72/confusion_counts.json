@@ -1,0 +1,6563 @@
+[
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Cardboard",
+    "count": 33,
+    "true_support": 69,
+    "fraction_of_true_class": 0.4782608695652174
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Food Organics",
+    "count": 5,
+    "true_support": 69,
+    "fraction_of_true_class": 0.07246376811594203
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Glass",
+    "count": 5,
+    "true_support": 69,
+    "fraction_of_true_class": 0.07246376811594203
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Metal",
+    "count": 1,
+    "true_support": 69,
+    "fraction_of_true_class": 0.014492753623188406
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 1,
+    "true_support": 69,
+    "fraction_of_true_class": 0.014492753623188406
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Paper",
+    "count": 7,
+    "true_support": 69,
+    "fraction_of_true_class": 0.10144927536231885
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Plastic",
+    "count": 11,
+    "true_support": 69,
+    "fraction_of_true_class": 0.15942028985507245
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Textile Trash",
+    "count": 3,
+    "true_support": 69,
+    "fraction_of_true_class": 0.043478260869565216
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Vegetation",
+    "count": 3,
+    "true_support": 69,
+    "fraction_of_true_class": 0.043478260869565216
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Cardboard",
+    "count": 3,
+    "true_support": 61,
+    "fraction_of_true_class": 0.04918032786885246
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Food Organics",
+    "count": 42,
+    "true_support": 61,
+    "fraction_of_true_class": 0.6885245901639344
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Glass",
+    "count": 4,
+    "true_support": 61,
+    "fraction_of_true_class": 0.06557377049180328
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Metal",
+    "count": 1,
+    "true_support": 61,
+    "fraction_of_true_class": 0.01639344262295082
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Plastic",
+    "count": 7,
+    "true_support": 61,
+    "fraction_of_true_class": 0.11475409836065574
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Vegetation",
+    "count": 4,
+    "true_support": 61,
+    "fraction_of_true_class": 0.06557377049180328
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Cardboard",
+    "count": 4,
+    "true_support": 63,
+    "fraction_of_true_class": 0.06349206349206349
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Food Organics",
+    "count": 1,
+    "true_support": 63,
+    "fraction_of_true_class": 0.015873015873015872
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Glass",
+    "count": 37,
+    "true_support": 63,
+    "fraction_of_true_class": 0.5873015873015873
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Metal",
+    "count": 7,
+    "true_support": 63,
+    "fraction_of_true_class": 0.1111111111111111
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 2,
+    "true_support": 63,
+    "fraction_of_true_class": 0.031746031746031744
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Paper",
+    "count": 2,
+    "true_support": 63,
+    "fraction_of_true_class": 0.031746031746031744
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Plastic",
+    "count": 6,
+    "true_support": 63,
+    "fraction_of_true_class": 0.09523809523809523
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Vegetation",
+    "count": 4,
+    "true_support": 63,
+    "fraction_of_true_class": 0.06349206349206349
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Cardboard",
+    "count": 3,
+    "true_support": 118,
+    "fraction_of_true_class": 0.025423728813559324
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Food Organics",
+    "count": 5,
+    "true_support": 118,
+    "fraction_of_true_class": 0.0423728813559322
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Glass",
+    "count": 7,
+    "true_support": 118,
+    "fraction_of_true_class": 0.059322033898305086
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Metal",
+    "count": 62,
+    "true_support": 118,
+    "fraction_of_true_class": 0.5254237288135594
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 8,
+    "true_support": 118,
+    "fraction_of_true_class": 0.06779661016949153
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Paper",
+    "count": 4,
+    "true_support": 118,
+    "fraction_of_true_class": 0.03389830508474576
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Plastic",
+    "count": 25,
+    "true_support": 118,
+    "fraction_of_true_class": 0.211864406779661
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Textile Trash",
+    "count": 1,
+    "true_support": 118,
+    "fraction_of_true_class": 0.00847457627118644
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Vegetation",
+    "count": 3,
+    "true_support": 118,
+    "fraction_of_true_class": 0.025423728813559324
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Cardboard",
+    "count": 2,
+    "true_support": 74,
+    "fraction_of_true_class": 0.02702702702702703
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Food Organics",
+    "count": 8,
+    "true_support": 74,
+    "fraction_of_true_class": 0.10810810810810811
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Glass",
+    "count": 1,
+    "true_support": 74,
+    "fraction_of_true_class": 0.013513513513513514
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Metal",
+    "count": 7,
+    "true_support": 74,
+    "fraction_of_true_class": 0.0945945945945946
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 23,
+    "true_support": 74,
+    "fraction_of_true_class": 0.3108108108108108
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Paper",
+    "count": 4,
+    "true_support": 74,
+    "fraction_of_true_class": 0.05405405405405406
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Plastic",
+    "count": 18,
+    "true_support": 74,
+    "fraction_of_true_class": 0.24324324324324326
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Textile Trash",
+    "count": 2,
+    "true_support": 74,
+    "fraction_of_true_class": 0.02702702702702703
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Vegetation",
+    "count": 9,
+    "true_support": 74,
+    "fraction_of_true_class": 0.12162162162162163
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Cardboard",
+    "count": 6,
+    "true_support": 75,
+    "fraction_of_true_class": 0.08
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Food Organics",
+    "count": 1,
+    "true_support": 75,
+    "fraction_of_true_class": 0.013333333333333334
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Glass",
+    "count": 1,
+    "true_support": 75,
+    "fraction_of_true_class": 0.013333333333333334
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Metal",
+    "count": 10,
+    "true_support": 75,
+    "fraction_of_true_class": 0.13333333333333333
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 0,
+    "true_support": 75,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Paper",
+    "count": 48,
+    "true_support": 75,
+    "fraction_of_true_class": 0.64
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Plastic",
+    "count": 7,
+    "true_support": 75,
+    "fraction_of_true_class": 0.09333333333333334
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 75,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Vegetation",
+    "count": 2,
+    "true_support": 75,
+    "fraction_of_true_class": 0.02666666666666667
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Cardboard",
+    "count": 2,
+    "true_support": 138,
+    "fraction_of_true_class": 0.014492753623188406
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Food Organics",
+    "count": 10,
+    "true_support": 138,
+    "fraction_of_true_class": 0.07246376811594203
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Glass",
+    "count": 6,
+    "true_support": 138,
+    "fraction_of_true_class": 0.043478260869565216
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Metal",
+    "count": 13,
+    "true_support": 138,
+    "fraction_of_true_class": 0.09420289855072464
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 8,
+    "true_support": 138,
+    "fraction_of_true_class": 0.057971014492753624
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Paper",
+    "count": 5,
+    "true_support": 138,
+    "fraction_of_true_class": 0.036231884057971016
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Plastic",
+    "count": 85,
+    "true_support": 138,
+    "fraction_of_true_class": 0.6159420289855072
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 138,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Vegetation",
+    "count": 9,
+    "true_support": 138,
+    "fraction_of_true_class": 0.06521739130434782
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Cardboard",
+    "count": 1,
+    "true_support": 47,
+    "fraction_of_true_class": 0.02127659574468085
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Glass",
+    "count": 2,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0425531914893617
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Metal",
+    "count": 8,
+    "true_support": 47,
+    "fraction_of_true_class": 0.1702127659574468
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 6,
+    "true_support": 47,
+    "fraction_of_true_class": 0.1276595744680851
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Paper",
+    "count": 4,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0851063829787234
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Plastic",
+    "count": 14,
+    "true_support": 47,
+    "fraction_of_true_class": 0.2978723404255319
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Textile Trash",
+    "count": 8,
+    "true_support": 47,
+    "fraction_of_true_class": 0.1702127659574468
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Vegetation",
+    "count": 4,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0851063829787234
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Cardboard",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Food Organics",
+    "count": 5,
+    "true_support": 65,
+    "fraction_of_true_class": 0.07692307692307693
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Glass",
+    "count": 1,
+    "true_support": 65,
+    "fraction_of_true_class": 0.015384615384615385
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Metal",
+    "count": 5,
+    "true_support": 65,
+    "fraction_of_true_class": 0.07692307692307693
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 8,
+    "true_support": 65,
+    "fraction_of_true_class": 0.12307692307692308
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Plastic",
+    "count": 3,
+    "true_support": 65,
+    "fraction_of_true_class": 0.046153846153846156
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Vegetation",
+    "count": 43,
+    "true_support": 65,
+    "fraction_of_true_class": 0.6615384615384615
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Cardboard",
+    "count": 31,
+    "true_support": 69,
+    "fraction_of_true_class": 0.4492753623188406
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Food Organics",
+    "count": 7,
+    "true_support": 69,
+    "fraction_of_true_class": 0.10144927536231885
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Glass",
+    "count": 5,
+    "true_support": 69,
+    "fraction_of_true_class": 0.07246376811594203
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Metal",
+    "count": 2,
+    "true_support": 69,
+    "fraction_of_true_class": 0.028985507246376812
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 1,
+    "true_support": 69,
+    "fraction_of_true_class": 0.014492753623188406
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Paper",
+    "count": 8,
+    "true_support": 69,
+    "fraction_of_true_class": 0.11594202898550725
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Plastic",
+    "count": 13,
+    "true_support": 69,
+    "fraction_of_true_class": 0.18840579710144928
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 69,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Vegetation",
+    "count": 2,
+    "true_support": 69,
+    "fraction_of_true_class": 0.028985507246376812
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Cardboard",
+    "count": 2,
+    "true_support": 61,
+    "fraction_of_true_class": 0.03278688524590164
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Food Organics",
+    "count": 42,
+    "true_support": 61,
+    "fraction_of_true_class": 0.6885245901639344
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Glass",
+    "count": 4,
+    "true_support": 61,
+    "fraction_of_true_class": 0.06557377049180328
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Metal",
+    "count": 1,
+    "true_support": 61,
+    "fraction_of_true_class": 0.01639344262295082
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Plastic",
+    "count": 7,
+    "true_support": 61,
+    "fraction_of_true_class": 0.11475409836065574
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Vegetation",
+    "count": 5,
+    "true_support": 61,
+    "fraction_of_true_class": 0.08196721311475409
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Cardboard",
+    "count": 4,
+    "true_support": 63,
+    "fraction_of_true_class": 0.06349206349206349
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Food Organics",
+    "count": 1,
+    "true_support": 63,
+    "fraction_of_true_class": 0.015873015873015872
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Glass",
+    "count": 37,
+    "true_support": 63,
+    "fraction_of_true_class": 0.5873015873015873
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Metal",
+    "count": 7,
+    "true_support": 63,
+    "fraction_of_true_class": 0.1111111111111111
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 1,
+    "true_support": 63,
+    "fraction_of_true_class": 0.015873015873015872
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Paper",
+    "count": 2,
+    "true_support": 63,
+    "fraction_of_true_class": 0.031746031746031744
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Plastic",
+    "count": 7,
+    "true_support": 63,
+    "fraction_of_true_class": 0.1111111111111111
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Vegetation",
+    "count": 4,
+    "true_support": 63,
+    "fraction_of_true_class": 0.06349206349206349
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Cardboard",
+    "count": 2,
+    "true_support": 118,
+    "fraction_of_true_class": 0.01694915254237288
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Food Organics",
+    "count": 5,
+    "true_support": 118,
+    "fraction_of_true_class": 0.0423728813559322
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Glass",
+    "count": 4,
+    "true_support": 118,
+    "fraction_of_true_class": 0.03389830508474576
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Metal",
+    "count": 67,
+    "true_support": 118,
+    "fraction_of_true_class": 0.5677966101694916
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 9,
+    "true_support": 118,
+    "fraction_of_true_class": 0.07627118644067797
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Paper",
+    "count": 4,
+    "true_support": 118,
+    "fraction_of_true_class": 0.03389830508474576
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Plastic",
+    "count": 22,
+    "true_support": 118,
+    "fraction_of_true_class": 0.1864406779661017
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Textile Trash",
+    "count": 1,
+    "true_support": 118,
+    "fraction_of_true_class": 0.00847457627118644
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Vegetation",
+    "count": 4,
+    "true_support": 118,
+    "fraction_of_true_class": 0.03389830508474576
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Cardboard",
+    "count": 2,
+    "true_support": 74,
+    "fraction_of_true_class": 0.02702702702702703
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Food Organics",
+    "count": 6,
+    "true_support": 74,
+    "fraction_of_true_class": 0.08108108108108109
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Glass",
+    "count": 1,
+    "true_support": 74,
+    "fraction_of_true_class": 0.013513513513513514
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Metal",
+    "count": 8,
+    "true_support": 74,
+    "fraction_of_true_class": 0.10810810810810811
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 25,
+    "true_support": 74,
+    "fraction_of_true_class": 0.33783783783783783
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Paper",
+    "count": 1,
+    "true_support": 74,
+    "fraction_of_true_class": 0.013513513513513514
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Plastic",
+    "count": 20,
+    "true_support": 74,
+    "fraction_of_true_class": 0.2702702702702703
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Textile Trash",
+    "count": 2,
+    "true_support": 74,
+    "fraction_of_true_class": 0.02702702702702703
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Vegetation",
+    "count": 9,
+    "true_support": 74,
+    "fraction_of_true_class": 0.12162162162162163
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Cardboard",
+    "count": 5,
+    "true_support": 75,
+    "fraction_of_true_class": 0.06666666666666667
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Food Organics",
+    "count": 1,
+    "true_support": 75,
+    "fraction_of_true_class": 0.013333333333333334
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Glass",
+    "count": 2,
+    "true_support": 75,
+    "fraction_of_true_class": 0.02666666666666667
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Metal",
+    "count": 10,
+    "true_support": 75,
+    "fraction_of_true_class": 0.13333333333333333
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 1,
+    "true_support": 75,
+    "fraction_of_true_class": 0.013333333333333334
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Paper",
+    "count": 46,
+    "true_support": 75,
+    "fraction_of_true_class": 0.6133333333333333
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Plastic",
+    "count": 7,
+    "true_support": 75,
+    "fraction_of_true_class": 0.09333333333333334
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Textile Trash",
+    "count": 1,
+    "true_support": 75,
+    "fraction_of_true_class": 0.013333333333333334
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Vegetation",
+    "count": 2,
+    "true_support": 75,
+    "fraction_of_true_class": 0.02666666666666667
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Cardboard",
+    "count": 2,
+    "true_support": 138,
+    "fraction_of_true_class": 0.014492753623188406
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Food Organics",
+    "count": 13,
+    "true_support": 138,
+    "fraction_of_true_class": 0.09420289855072464
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Glass",
+    "count": 6,
+    "true_support": 138,
+    "fraction_of_true_class": 0.043478260869565216
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Metal",
+    "count": 11,
+    "true_support": 138,
+    "fraction_of_true_class": 0.07971014492753623
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 5,
+    "true_support": 138,
+    "fraction_of_true_class": 0.036231884057971016
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Paper",
+    "count": 6,
+    "true_support": 138,
+    "fraction_of_true_class": 0.043478260869565216
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Plastic",
+    "count": 89,
+    "true_support": 138,
+    "fraction_of_true_class": 0.644927536231884
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 138,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Vegetation",
+    "count": 6,
+    "true_support": 138,
+    "fraction_of_true_class": 0.043478260869565216
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Cardboard",
+    "count": 1,
+    "true_support": 47,
+    "fraction_of_true_class": 0.02127659574468085
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Glass",
+    "count": 1,
+    "true_support": 47,
+    "fraction_of_true_class": 0.02127659574468085
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Metal",
+    "count": 10,
+    "true_support": 47,
+    "fraction_of_true_class": 0.2127659574468085
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 7,
+    "true_support": 47,
+    "fraction_of_true_class": 0.14893617021276595
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Paper",
+    "count": 4,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0851063829787234
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Plastic",
+    "count": 15,
+    "true_support": 47,
+    "fraction_of_true_class": 0.3191489361702128
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Textile Trash",
+    "count": 6,
+    "true_support": 47,
+    "fraction_of_true_class": 0.1276595744680851
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Vegetation",
+    "count": 3,
+    "true_support": 47,
+    "fraction_of_true_class": 0.06382978723404255
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Cardboard",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Food Organics",
+    "count": 3,
+    "true_support": 65,
+    "fraction_of_true_class": 0.046153846153846156
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Glass",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Metal",
+    "count": 6,
+    "true_support": 65,
+    "fraction_of_true_class": 0.09230769230769231
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 8,
+    "true_support": 65,
+    "fraction_of_true_class": 0.12307692307692308
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Plastic",
+    "count": 4,
+    "true_support": 65,
+    "fraction_of_true_class": 0.06153846153846154
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Vegetation",
+    "count": 44,
+    "true_support": 65,
+    "fraction_of_true_class": 0.676923076923077
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Cardboard",
+    "count": 32,
+    "true_support": 69,
+    "fraction_of_true_class": 0.463768115942029
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Food Organics",
+    "count": 6,
+    "true_support": 69,
+    "fraction_of_true_class": 0.08695652173913043
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Glass",
+    "count": 6,
+    "true_support": 69,
+    "fraction_of_true_class": 0.08695652173913043
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Metal",
+    "count": 2,
+    "true_support": 69,
+    "fraction_of_true_class": 0.028985507246376812
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 0,
+    "true_support": 69,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Paper",
+    "count": 8,
+    "true_support": 69,
+    "fraction_of_true_class": 0.11594202898550725
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Plastic",
+    "count": 12,
+    "true_support": 69,
+    "fraction_of_true_class": 0.17391304347826086
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 69,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Vegetation",
+    "count": 3,
+    "true_support": 69,
+    "fraction_of_true_class": 0.043478260869565216
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Cardboard",
+    "count": 3,
+    "true_support": 61,
+    "fraction_of_true_class": 0.04918032786885246
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Food Organics",
+    "count": 41,
+    "true_support": 61,
+    "fraction_of_true_class": 0.6721311475409836
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Glass",
+    "count": 4,
+    "true_support": 61,
+    "fraction_of_true_class": 0.06557377049180328
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Metal",
+    "count": 1,
+    "true_support": 61,
+    "fraction_of_true_class": 0.01639344262295082
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Plastic",
+    "count": 7,
+    "true_support": 61,
+    "fraction_of_true_class": 0.11475409836065574
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Vegetation",
+    "count": 5,
+    "true_support": 61,
+    "fraction_of_true_class": 0.08196721311475409
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Cardboard",
+    "count": 4,
+    "true_support": 63,
+    "fraction_of_true_class": 0.06349206349206349
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Food Organics",
+    "count": 1,
+    "true_support": 63,
+    "fraction_of_true_class": 0.015873015873015872
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Glass",
+    "count": 35,
+    "true_support": 63,
+    "fraction_of_true_class": 0.5555555555555556
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Metal",
+    "count": 7,
+    "true_support": 63,
+    "fraction_of_true_class": 0.1111111111111111
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 1,
+    "true_support": 63,
+    "fraction_of_true_class": 0.015873015873015872
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Paper",
+    "count": 2,
+    "true_support": 63,
+    "fraction_of_true_class": 0.031746031746031744
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Plastic",
+    "count": 9,
+    "true_support": 63,
+    "fraction_of_true_class": 0.14285714285714285
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Vegetation",
+    "count": 4,
+    "true_support": 63,
+    "fraction_of_true_class": 0.06349206349206349
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Cardboard",
+    "count": 2,
+    "true_support": 118,
+    "fraction_of_true_class": 0.01694915254237288
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Food Organics",
+    "count": 6,
+    "true_support": 118,
+    "fraction_of_true_class": 0.05084745762711865
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Glass",
+    "count": 2,
+    "true_support": 118,
+    "fraction_of_true_class": 0.01694915254237288
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Metal",
+    "count": 67,
+    "true_support": 118,
+    "fraction_of_true_class": 0.5677966101694916
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 9,
+    "true_support": 118,
+    "fraction_of_true_class": 0.07627118644067797
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Paper",
+    "count": 5,
+    "true_support": 118,
+    "fraction_of_true_class": 0.0423728813559322
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Plastic",
+    "count": 22,
+    "true_support": 118,
+    "fraction_of_true_class": 0.1864406779661017
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Textile Trash",
+    "count": 2,
+    "true_support": 118,
+    "fraction_of_true_class": 0.01694915254237288
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Vegetation",
+    "count": 3,
+    "true_support": 118,
+    "fraction_of_true_class": 0.025423728813559324
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Cardboard",
+    "count": 3,
+    "true_support": 74,
+    "fraction_of_true_class": 0.04054054054054054
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Food Organics",
+    "count": 7,
+    "true_support": 74,
+    "fraction_of_true_class": 0.0945945945945946
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Glass",
+    "count": 1,
+    "true_support": 74,
+    "fraction_of_true_class": 0.013513513513513514
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Metal",
+    "count": 6,
+    "true_support": 74,
+    "fraction_of_true_class": 0.08108108108108109
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 29,
+    "true_support": 74,
+    "fraction_of_true_class": 0.3918918918918919
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Paper",
+    "count": 2,
+    "true_support": 74,
+    "fraction_of_true_class": 0.02702702702702703
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Plastic",
+    "count": 17,
+    "true_support": 74,
+    "fraction_of_true_class": 0.22972972972972974
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Textile Trash",
+    "count": 2,
+    "true_support": 74,
+    "fraction_of_true_class": 0.02702702702702703
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Vegetation",
+    "count": 7,
+    "true_support": 74,
+    "fraction_of_true_class": 0.0945945945945946
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Cardboard",
+    "count": 5,
+    "true_support": 75,
+    "fraction_of_true_class": 0.06666666666666667
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 75,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Glass",
+    "count": 2,
+    "true_support": 75,
+    "fraction_of_true_class": 0.02666666666666667
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Metal",
+    "count": 11,
+    "true_support": 75,
+    "fraction_of_true_class": 0.14666666666666667
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 0,
+    "true_support": 75,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Paper",
+    "count": 47,
+    "true_support": 75,
+    "fraction_of_true_class": 0.6266666666666667
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Plastic",
+    "count": 6,
+    "true_support": 75,
+    "fraction_of_true_class": 0.08
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Textile Trash",
+    "count": 1,
+    "true_support": 75,
+    "fraction_of_true_class": 0.013333333333333334
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Vegetation",
+    "count": 3,
+    "true_support": 75,
+    "fraction_of_true_class": 0.04
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Cardboard",
+    "count": 2,
+    "true_support": 138,
+    "fraction_of_true_class": 0.014492753623188406
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Food Organics",
+    "count": 9,
+    "true_support": 138,
+    "fraction_of_true_class": 0.06521739130434782
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Glass",
+    "count": 3,
+    "true_support": 138,
+    "fraction_of_true_class": 0.021739130434782608
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Metal",
+    "count": 13,
+    "true_support": 138,
+    "fraction_of_true_class": 0.09420289855072464
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 8,
+    "true_support": 138,
+    "fraction_of_true_class": 0.057971014492753624
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Paper",
+    "count": 5,
+    "true_support": 138,
+    "fraction_of_true_class": 0.036231884057971016
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Plastic",
+    "count": 87,
+    "true_support": 138,
+    "fraction_of_true_class": 0.6304347826086957
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Textile Trash",
+    "count": 2,
+    "true_support": 138,
+    "fraction_of_true_class": 0.014492753623188406
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Vegetation",
+    "count": 9,
+    "true_support": 138,
+    "fraction_of_true_class": 0.06521739130434782
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Cardboard",
+    "count": 0,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Glass",
+    "count": 1,
+    "true_support": 47,
+    "fraction_of_true_class": 0.02127659574468085
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Metal",
+    "count": 7,
+    "true_support": 47,
+    "fraction_of_true_class": 0.14893617021276595
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 15,
+    "true_support": 47,
+    "fraction_of_true_class": 0.3191489361702128
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Paper",
+    "count": 3,
+    "true_support": 47,
+    "fraction_of_true_class": 0.06382978723404255
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Plastic",
+    "count": 12,
+    "true_support": 47,
+    "fraction_of_true_class": 0.2553191489361702
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Textile Trash",
+    "count": 7,
+    "true_support": 47,
+    "fraction_of_true_class": 0.14893617021276595
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Vegetation",
+    "count": 2,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0425531914893617
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Cardboard",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Food Organics",
+    "count": 6,
+    "true_support": 65,
+    "fraction_of_true_class": 0.09230769230769231
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Glass",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Metal",
+    "count": 4,
+    "true_support": 65,
+    "fraction_of_true_class": 0.06153846153846154
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 9,
+    "true_support": 65,
+    "fraction_of_true_class": 0.13846153846153847
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Plastic",
+    "count": 3,
+    "true_support": 65,
+    "fraction_of_true_class": 0.046153846153846156
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "baseline_mlp",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Vegetation",
+    "count": 43,
+    "true_support": 65,
+    "fraction_of_true_class": 0.6615384615384615
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Cardboard",
+    "count": 40,
+    "true_support": 69,
+    "fraction_of_true_class": 0.5797101449275363
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Food Organics",
+    "count": 5,
+    "true_support": 69,
+    "fraction_of_true_class": 0.07246376811594203
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Glass",
+    "count": 3,
+    "true_support": 69,
+    "fraction_of_true_class": 0.043478260869565216
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Metal",
+    "count": 3,
+    "true_support": 69,
+    "fraction_of_true_class": 0.043478260869565216
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 0,
+    "true_support": 69,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Paper",
+    "count": 3,
+    "true_support": 69,
+    "fraction_of_true_class": 0.043478260869565216
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Plastic",
+    "count": 15,
+    "true_support": 69,
+    "fraction_of_true_class": 0.21739130434782608
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 69,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Vegetation",
+    "count": 0,
+    "true_support": 69,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Cardboard",
+    "count": 1,
+    "true_support": 61,
+    "fraction_of_true_class": 0.01639344262295082
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Food Organics",
+    "count": 50,
+    "true_support": 61,
+    "fraction_of_true_class": 0.819672131147541
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Glass",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Metal",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Plastic",
+    "count": 8,
+    "true_support": 61,
+    "fraction_of_true_class": 0.13114754098360656
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Vegetation",
+    "count": 2,
+    "true_support": 61,
+    "fraction_of_true_class": 0.03278688524590164
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Cardboard",
+    "count": 3,
+    "true_support": 63,
+    "fraction_of_true_class": 0.047619047619047616
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Glass",
+    "count": 36,
+    "true_support": 63,
+    "fraction_of_true_class": 0.5714285714285714
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Metal",
+    "count": 18,
+    "true_support": 63,
+    "fraction_of_true_class": 0.2857142857142857
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Plastic",
+    "count": 6,
+    "true_support": 63,
+    "fraction_of_true_class": 0.09523809523809523
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Vegetation",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Cardboard",
+    "count": 4,
+    "true_support": 118,
+    "fraction_of_true_class": 0.03389830508474576
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Food Organics",
+    "count": 1,
+    "true_support": 118,
+    "fraction_of_true_class": 0.00847457627118644
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Glass",
+    "count": 7,
+    "true_support": 118,
+    "fraction_of_true_class": 0.059322033898305086
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Metal",
+    "count": 70,
+    "true_support": 118,
+    "fraction_of_true_class": 0.5932203389830508
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 5,
+    "true_support": 118,
+    "fraction_of_true_class": 0.0423728813559322
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Paper",
+    "count": 5,
+    "true_support": 118,
+    "fraction_of_true_class": 0.0423728813559322
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Plastic",
+    "count": 26,
+    "true_support": 118,
+    "fraction_of_true_class": 0.22033898305084745
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 118,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Vegetation",
+    "count": 0,
+    "true_support": 118,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Cardboard",
+    "count": 4,
+    "true_support": 74,
+    "fraction_of_true_class": 0.05405405405405406
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Food Organics",
+    "count": 5,
+    "true_support": 74,
+    "fraction_of_true_class": 0.06756756756756757
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Glass",
+    "count": 2,
+    "true_support": 74,
+    "fraction_of_true_class": 0.02702702702702703
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Metal",
+    "count": 20,
+    "true_support": 74,
+    "fraction_of_true_class": 0.2702702702702703
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 9,
+    "true_support": 74,
+    "fraction_of_true_class": 0.12162162162162163
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Paper",
+    "count": 3,
+    "true_support": 74,
+    "fraction_of_true_class": 0.04054054054054054
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Plastic",
+    "count": 23,
+    "true_support": 74,
+    "fraction_of_true_class": 0.3108108108108108
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 74,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Vegetation",
+    "count": 8,
+    "true_support": 74,
+    "fraction_of_true_class": 0.10810810810810811
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Cardboard",
+    "count": 9,
+    "true_support": 75,
+    "fraction_of_true_class": 0.12
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 75,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Glass",
+    "count": 2,
+    "true_support": 75,
+    "fraction_of_true_class": 0.02666666666666667
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Metal",
+    "count": 10,
+    "true_support": 75,
+    "fraction_of_true_class": 0.13333333333333333
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 0,
+    "true_support": 75,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Paper",
+    "count": 46,
+    "true_support": 75,
+    "fraction_of_true_class": 0.6133333333333333
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Plastic",
+    "count": 5,
+    "true_support": 75,
+    "fraction_of_true_class": 0.06666666666666667
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Textile Trash",
+    "count": 1,
+    "true_support": 75,
+    "fraction_of_true_class": 0.013333333333333334
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Vegetation",
+    "count": 2,
+    "true_support": 75,
+    "fraction_of_true_class": 0.02666666666666667
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Cardboard",
+    "count": 4,
+    "true_support": 138,
+    "fraction_of_true_class": 0.028985507246376812
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Food Organics",
+    "count": 2,
+    "true_support": 138,
+    "fraction_of_true_class": 0.014492753623188406
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Glass",
+    "count": 5,
+    "true_support": 138,
+    "fraction_of_true_class": 0.036231884057971016
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Metal",
+    "count": 12,
+    "true_support": 138,
+    "fraction_of_true_class": 0.08695652173913043
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 8,
+    "true_support": 138,
+    "fraction_of_true_class": 0.057971014492753624
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Paper",
+    "count": 2,
+    "true_support": 138,
+    "fraction_of_true_class": 0.014492753623188406
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Plastic",
+    "count": 104,
+    "true_support": 138,
+    "fraction_of_true_class": 0.7536231884057971
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Textile Trash",
+    "count": 1,
+    "true_support": 138,
+    "fraction_of_true_class": 0.007246376811594203
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Vegetation",
+    "count": 0,
+    "true_support": 138,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Cardboard",
+    "count": 0,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Glass",
+    "count": 1,
+    "true_support": 47,
+    "fraction_of_true_class": 0.02127659574468085
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Metal",
+    "count": 13,
+    "true_support": 47,
+    "fraction_of_true_class": 0.2765957446808511
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 8,
+    "true_support": 47,
+    "fraction_of_true_class": 0.1702127659574468
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Paper",
+    "count": 6,
+    "true_support": 47,
+    "fraction_of_true_class": 0.1276595744680851
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Plastic",
+    "count": 10,
+    "true_support": 47,
+    "fraction_of_true_class": 0.2127659574468085
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Textile Trash",
+    "count": 7,
+    "true_support": 47,
+    "fraction_of_true_class": 0.14893617021276595
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Vegetation",
+    "count": 2,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0425531914893617
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Cardboard",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Food Organics",
+    "count": 3,
+    "true_support": 65,
+    "fraction_of_true_class": 0.046153846153846156
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Glass",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Metal",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 3,
+    "true_support": 65,
+    "fraction_of_true_class": 0.046153846153846156
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Plastic",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Vegetation",
+    "count": 59,
+    "true_support": 65,
+    "fraction_of_true_class": 0.9076923076923077
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Cardboard",
+    "count": 39,
+    "true_support": 69,
+    "fraction_of_true_class": 0.5652173913043478
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Food Organics",
+    "count": 4,
+    "true_support": 69,
+    "fraction_of_true_class": 0.057971014492753624
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Glass",
+    "count": 3,
+    "true_support": 69,
+    "fraction_of_true_class": 0.043478260869565216
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Metal",
+    "count": 1,
+    "true_support": 69,
+    "fraction_of_true_class": 0.014492753623188406
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 1,
+    "true_support": 69,
+    "fraction_of_true_class": 0.014492753623188406
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Paper",
+    "count": 4,
+    "true_support": 69,
+    "fraction_of_true_class": 0.057971014492753624
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Plastic",
+    "count": 17,
+    "true_support": 69,
+    "fraction_of_true_class": 0.2463768115942029
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 69,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Vegetation",
+    "count": 0,
+    "true_support": 69,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Cardboard",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Food Organics",
+    "count": 44,
+    "true_support": 61,
+    "fraction_of_true_class": 0.7213114754098361
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Glass",
+    "count": 1,
+    "true_support": 61,
+    "fraction_of_true_class": 0.01639344262295082
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Metal",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 1,
+    "true_support": 61,
+    "fraction_of_true_class": 0.01639344262295082
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Plastic",
+    "count": 9,
+    "true_support": 61,
+    "fraction_of_true_class": 0.14754098360655737
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Vegetation",
+    "count": 6,
+    "true_support": 61,
+    "fraction_of_true_class": 0.09836065573770492
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Cardboard",
+    "count": 3,
+    "true_support": 63,
+    "fraction_of_true_class": 0.047619047619047616
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Glass",
+    "count": 35,
+    "true_support": 63,
+    "fraction_of_true_class": 0.5555555555555556
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Metal",
+    "count": 14,
+    "true_support": 63,
+    "fraction_of_true_class": 0.2222222222222222
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 3,
+    "true_support": 63,
+    "fraction_of_true_class": 0.047619047619047616
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Plastic",
+    "count": 8,
+    "true_support": 63,
+    "fraction_of_true_class": 0.12698412698412698
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Vegetation",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Cardboard",
+    "count": 3,
+    "true_support": 118,
+    "fraction_of_true_class": 0.025423728813559324
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 118,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Glass",
+    "count": 6,
+    "true_support": 118,
+    "fraction_of_true_class": 0.05084745762711865
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Metal",
+    "count": 67,
+    "true_support": 118,
+    "fraction_of_true_class": 0.5677966101694916
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 10,
+    "true_support": 118,
+    "fraction_of_true_class": 0.0847457627118644
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Paper",
+    "count": 1,
+    "true_support": 118,
+    "fraction_of_true_class": 0.00847457627118644
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Plastic",
+    "count": 30,
+    "true_support": 118,
+    "fraction_of_true_class": 0.2542372881355932
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 118,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Vegetation",
+    "count": 1,
+    "true_support": 118,
+    "fraction_of_true_class": 0.00847457627118644
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Cardboard",
+    "count": 4,
+    "true_support": 74,
+    "fraction_of_true_class": 0.05405405405405406
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Food Organics",
+    "count": 5,
+    "true_support": 74,
+    "fraction_of_true_class": 0.06756756756756757
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Glass",
+    "count": 1,
+    "true_support": 74,
+    "fraction_of_true_class": 0.013513513513513514
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Metal",
+    "count": 17,
+    "true_support": 74,
+    "fraction_of_true_class": 0.22972972972972974
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 12,
+    "true_support": 74,
+    "fraction_of_true_class": 0.16216216216216217
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Paper",
+    "count": 3,
+    "true_support": 74,
+    "fraction_of_true_class": 0.04054054054054054
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Plastic",
+    "count": 23,
+    "true_support": 74,
+    "fraction_of_true_class": 0.3108108108108108
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 74,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Vegetation",
+    "count": 9,
+    "true_support": 74,
+    "fraction_of_true_class": 0.12162162162162163
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Cardboard",
+    "count": 8,
+    "true_support": 75,
+    "fraction_of_true_class": 0.10666666666666667
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 75,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Glass",
+    "count": 3,
+    "true_support": 75,
+    "fraction_of_true_class": 0.04
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Metal",
+    "count": 10,
+    "true_support": 75,
+    "fraction_of_true_class": 0.13333333333333333
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 2,
+    "true_support": 75,
+    "fraction_of_true_class": 0.02666666666666667
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Paper",
+    "count": 43,
+    "true_support": 75,
+    "fraction_of_true_class": 0.5733333333333334
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Plastic",
+    "count": 6,
+    "true_support": 75,
+    "fraction_of_true_class": 0.08
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Textile Trash",
+    "count": 1,
+    "true_support": 75,
+    "fraction_of_true_class": 0.013333333333333334
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Vegetation",
+    "count": 2,
+    "true_support": 75,
+    "fraction_of_true_class": 0.02666666666666667
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Cardboard",
+    "count": 3,
+    "true_support": 138,
+    "fraction_of_true_class": 0.021739130434782608
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Food Organics",
+    "count": 2,
+    "true_support": 138,
+    "fraction_of_true_class": 0.014492753623188406
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Glass",
+    "count": 4,
+    "true_support": 138,
+    "fraction_of_true_class": 0.028985507246376812
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Metal",
+    "count": 9,
+    "true_support": 138,
+    "fraction_of_true_class": 0.06521739130434782
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 9,
+    "true_support": 138,
+    "fraction_of_true_class": 0.06521739130434782
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Paper",
+    "count": 2,
+    "true_support": 138,
+    "fraction_of_true_class": 0.014492753623188406
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Plastic",
+    "count": 104,
+    "true_support": 138,
+    "fraction_of_true_class": 0.7536231884057971
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Textile Trash",
+    "count": 3,
+    "true_support": 138,
+    "fraction_of_true_class": 0.021739130434782608
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Vegetation",
+    "count": 2,
+    "true_support": 138,
+    "fraction_of_true_class": 0.014492753623188406
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Cardboard",
+    "count": 0,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Glass",
+    "count": 1,
+    "true_support": 47,
+    "fraction_of_true_class": 0.02127659574468085
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Metal",
+    "count": 11,
+    "true_support": 47,
+    "fraction_of_true_class": 0.23404255319148937
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 6,
+    "true_support": 47,
+    "fraction_of_true_class": 0.1276595744680851
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Paper",
+    "count": 6,
+    "true_support": 47,
+    "fraction_of_true_class": 0.1276595744680851
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Plastic",
+    "count": 13,
+    "true_support": 47,
+    "fraction_of_true_class": 0.2765957446808511
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Textile Trash",
+    "count": 7,
+    "true_support": 47,
+    "fraction_of_true_class": 0.14893617021276595
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Vegetation",
+    "count": 3,
+    "true_support": 47,
+    "fraction_of_true_class": 0.06382978723404255
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Cardboard",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Food Organics",
+    "count": 2,
+    "true_support": 65,
+    "fraction_of_true_class": 0.03076923076923077
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Glass",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Metal",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 2,
+    "true_support": 65,
+    "fraction_of_true_class": 0.03076923076923077
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Plastic",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Vegetation",
+    "count": 61,
+    "true_support": 65,
+    "fraction_of_true_class": 0.9384615384615385
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Cardboard",
+    "count": 40,
+    "true_support": 69,
+    "fraction_of_true_class": 0.5797101449275363
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Food Organics",
+    "count": 5,
+    "true_support": 69,
+    "fraction_of_true_class": 0.07246376811594203
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Glass",
+    "count": 3,
+    "true_support": 69,
+    "fraction_of_true_class": 0.043478260869565216
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Metal",
+    "count": 3,
+    "true_support": 69,
+    "fraction_of_true_class": 0.043478260869565216
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 0,
+    "true_support": 69,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Paper",
+    "count": 3,
+    "true_support": 69,
+    "fraction_of_true_class": 0.043478260869565216
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Plastic",
+    "count": 15,
+    "true_support": 69,
+    "fraction_of_true_class": 0.21739130434782608
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 69,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Vegetation",
+    "count": 0,
+    "true_support": 69,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Cardboard",
+    "count": 1,
+    "true_support": 61,
+    "fraction_of_true_class": 0.01639344262295082
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Food Organics",
+    "count": 48,
+    "true_support": 61,
+    "fraction_of_true_class": 0.7868852459016393
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Glass",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Metal",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Plastic",
+    "count": 7,
+    "true_support": 61,
+    "fraction_of_true_class": 0.11475409836065574
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Vegetation",
+    "count": 5,
+    "true_support": 61,
+    "fraction_of_true_class": 0.08196721311475409
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Cardboard",
+    "count": 2,
+    "true_support": 63,
+    "fraction_of_true_class": 0.031746031746031744
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Glass",
+    "count": 38,
+    "true_support": 63,
+    "fraction_of_true_class": 0.6031746031746031
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Metal",
+    "count": 17,
+    "true_support": 63,
+    "fraction_of_true_class": 0.2698412698412698
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 1,
+    "true_support": 63,
+    "fraction_of_true_class": 0.015873015873015872
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Plastic",
+    "count": 5,
+    "true_support": 63,
+    "fraction_of_true_class": 0.07936507936507936
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Vegetation",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Cardboard",
+    "count": 3,
+    "true_support": 118,
+    "fraction_of_true_class": 0.025423728813559324
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 118,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Glass",
+    "count": 7,
+    "true_support": 118,
+    "fraction_of_true_class": 0.059322033898305086
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Metal",
+    "count": 72,
+    "true_support": 118,
+    "fraction_of_true_class": 0.6101694915254238
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 7,
+    "true_support": 118,
+    "fraction_of_true_class": 0.059322033898305086
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Paper",
+    "count": 2,
+    "true_support": 118,
+    "fraction_of_true_class": 0.01694915254237288
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Plastic",
+    "count": 27,
+    "true_support": 118,
+    "fraction_of_true_class": 0.2288135593220339
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 118,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Vegetation",
+    "count": 0,
+    "true_support": 118,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Cardboard",
+    "count": 4,
+    "true_support": 74,
+    "fraction_of_true_class": 0.05405405405405406
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Food Organics",
+    "count": 5,
+    "true_support": 74,
+    "fraction_of_true_class": 0.06756756756756757
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Glass",
+    "count": 1,
+    "true_support": 74,
+    "fraction_of_true_class": 0.013513513513513514
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Metal",
+    "count": 16,
+    "true_support": 74,
+    "fraction_of_true_class": 0.21621621621621623
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 10,
+    "true_support": 74,
+    "fraction_of_true_class": 0.13513513513513514
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Paper",
+    "count": 2,
+    "true_support": 74,
+    "fraction_of_true_class": 0.02702702702702703
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Plastic",
+    "count": 25,
+    "true_support": 74,
+    "fraction_of_true_class": 0.33783783783783783
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 74,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Vegetation",
+    "count": 11,
+    "true_support": 74,
+    "fraction_of_true_class": 0.14864864864864866
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Cardboard",
+    "count": 6,
+    "true_support": 75,
+    "fraction_of_true_class": 0.08
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 75,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Glass",
+    "count": 3,
+    "true_support": 75,
+    "fraction_of_true_class": 0.04
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Metal",
+    "count": 13,
+    "true_support": 75,
+    "fraction_of_true_class": 0.17333333333333334
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 2,
+    "true_support": 75,
+    "fraction_of_true_class": 0.02666666666666667
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Paper",
+    "count": 43,
+    "true_support": 75,
+    "fraction_of_true_class": 0.5733333333333334
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Plastic",
+    "count": 7,
+    "true_support": 75,
+    "fraction_of_true_class": 0.09333333333333334
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 75,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Vegetation",
+    "count": 1,
+    "true_support": 75,
+    "fraction_of_true_class": 0.013333333333333334
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Cardboard",
+    "count": 4,
+    "true_support": 138,
+    "fraction_of_true_class": 0.028985507246376812
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Food Organics",
+    "count": 2,
+    "true_support": 138,
+    "fraction_of_true_class": 0.014492753623188406
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Glass",
+    "count": 5,
+    "true_support": 138,
+    "fraction_of_true_class": 0.036231884057971016
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Metal",
+    "count": 11,
+    "true_support": 138,
+    "fraction_of_true_class": 0.07971014492753623
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 10,
+    "true_support": 138,
+    "fraction_of_true_class": 0.07246376811594203
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Paper",
+    "count": 1,
+    "true_support": 138,
+    "fraction_of_true_class": 0.007246376811594203
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Plastic",
+    "count": 105,
+    "true_support": 138,
+    "fraction_of_true_class": 0.7608695652173914
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 138,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Vegetation",
+    "count": 0,
+    "true_support": 138,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Cardboard",
+    "count": 0,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Glass",
+    "count": 1,
+    "true_support": 47,
+    "fraction_of_true_class": 0.02127659574468085
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Metal",
+    "count": 11,
+    "true_support": 47,
+    "fraction_of_true_class": 0.23404255319148937
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 8,
+    "true_support": 47,
+    "fraction_of_true_class": 0.1702127659574468
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Paper",
+    "count": 7,
+    "true_support": 47,
+    "fraction_of_true_class": 0.14893617021276595
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Plastic",
+    "count": 12,
+    "true_support": 47,
+    "fraction_of_true_class": 0.2553191489361702
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Textile Trash",
+    "count": 4,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0851063829787234
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Vegetation",
+    "count": 4,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0851063829787234
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Cardboard",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Food Organics",
+    "count": 1,
+    "true_support": 65,
+    "fraction_of_true_class": 0.015384615384615385
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Glass",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Metal",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 2,
+    "true_support": 65,
+    "fraction_of_true_class": 0.03076923076923077
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Plastic",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Vegetation",
+    "count": 62,
+    "true_support": 65,
+    "fraction_of_true_class": 0.9538461538461539
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Cardboard",
+    "count": 40,
+    "true_support": 69,
+    "fraction_of_true_class": 0.5797101449275363
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Food Organics",
+    "count": 6,
+    "true_support": 69,
+    "fraction_of_true_class": 0.08695652173913043
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Glass",
+    "count": 3,
+    "true_support": 69,
+    "fraction_of_true_class": 0.043478260869565216
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Metal",
+    "count": 2,
+    "true_support": 69,
+    "fraction_of_true_class": 0.028985507246376812
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 0,
+    "true_support": 69,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Paper",
+    "count": 3,
+    "true_support": 69,
+    "fraction_of_true_class": 0.043478260869565216
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Plastic",
+    "count": 15,
+    "true_support": 69,
+    "fraction_of_true_class": 0.21739130434782608
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 69,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Cardboard",
+    "predicted_class": "Vegetation",
+    "count": 0,
+    "true_support": 69,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Cardboard",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Food Organics",
+    "count": 49,
+    "true_support": 61,
+    "fraction_of_true_class": 0.8032786885245902
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Glass",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Metal",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 1,
+    "true_support": 61,
+    "fraction_of_true_class": 0.01639344262295082
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Plastic",
+    "count": 7,
+    "true_support": 61,
+    "fraction_of_true_class": 0.11475409836065574
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Food Organics",
+    "predicted_class": "Vegetation",
+    "count": 4,
+    "true_support": 61,
+    "fraction_of_true_class": 0.06557377049180328
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Cardboard",
+    "count": 2,
+    "true_support": 63,
+    "fraction_of_true_class": 0.031746031746031744
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Glass",
+    "count": 35,
+    "true_support": 63,
+    "fraction_of_true_class": 0.5555555555555556
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Metal",
+    "count": 21,
+    "true_support": 63,
+    "fraction_of_true_class": 0.3333333333333333
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Plastic",
+    "count": 5,
+    "true_support": 63,
+    "fraction_of_true_class": 0.07936507936507936
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Glass",
+    "predicted_class": "Vegetation",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Cardboard",
+    "count": 2,
+    "true_support": 118,
+    "fraction_of_true_class": 0.01694915254237288
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Food Organics",
+    "count": 1,
+    "true_support": 118,
+    "fraction_of_true_class": 0.00847457627118644
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Glass",
+    "count": 4,
+    "true_support": 118,
+    "fraction_of_true_class": 0.03389830508474576
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Metal",
+    "count": 78,
+    "true_support": 118,
+    "fraction_of_true_class": 0.6610169491525424
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 6,
+    "true_support": 118,
+    "fraction_of_true_class": 0.05084745762711865
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Paper",
+    "count": 4,
+    "true_support": 118,
+    "fraction_of_true_class": 0.03389830508474576
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Plastic",
+    "count": 23,
+    "true_support": 118,
+    "fraction_of_true_class": 0.19491525423728814
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 118,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Metal",
+    "predicted_class": "Vegetation",
+    "count": 0,
+    "true_support": 118,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Cardboard",
+    "count": 5,
+    "true_support": 74,
+    "fraction_of_true_class": 0.06756756756756757
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Food Organics",
+    "count": 5,
+    "true_support": 74,
+    "fraction_of_true_class": 0.06756756756756757
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Glass",
+    "count": 1,
+    "true_support": 74,
+    "fraction_of_true_class": 0.013513513513513514
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Metal",
+    "count": 20,
+    "true_support": 74,
+    "fraction_of_true_class": 0.2702702702702703
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 12,
+    "true_support": 74,
+    "fraction_of_true_class": 0.16216216216216217
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Paper",
+    "count": 2,
+    "true_support": 74,
+    "fraction_of_true_class": 0.02702702702702703
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Plastic",
+    "count": 21,
+    "true_support": 74,
+    "fraction_of_true_class": 0.28378378378378377
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 74,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Vegetation",
+    "count": 8,
+    "true_support": 74,
+    "fraction_of_true_class": 0.10810810810810811
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Cardboard",
+    "count": 11,
+    "true_support": 75,
+    "fraction_of_true_class": 0.14666666666666667
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 75,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Glass",
+    "count": 2,
+    "true_support": 75,
+    "fraction_of_true_class": 0.02666666666666667
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Metal",
+    "count": 11,
+    "true_support": 75,
+    "fraction_of_true_class": 0.14666666666666667
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 1,
+    "true_support": 75,
+    "fraction_of_true_class": 0.013333333333333334
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Paper",
+    "count": 45,
+    "true_support": 75,
+    "fraction_of_true_class": 0.6
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Plastic",
+    "count": 3,
+    "true_support": 75,
+    "fraction_of_true_class": 0.04
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 75,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Paper",
+    "predicted_class": "Vegetation",
+    "count": 2,
+    "true_support": 75,
+    "fraction_of_true_class": 0.02666666666666667
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Cardboard",
+    "count": 4,
+    "true_support": 138,
+    "fraction_of_true_class": 0.028985507246376812
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Food Organics",
+    "count": 6,
+    "true_support": 138,
+    "fraction_of_true_class": 0.043478260869565216
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Glass",
+    "count": 6,
+    "true_support": 138,
+    "fraction_of_true_class": 0.043478260869565216
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Metal",
+    "count": 12,
+    "true_support": 138,
+    "fraction_of_true_class": 0.08695652173913043
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 7,
+    "true_support": 138,
+    "fraction_of_true_class": 0.050724637681159424
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Paper",
+    "count": 2,
+    "true_support": 138,
+    "fraction_of_true_class": 0.014492753623188406
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Plastic",
+    "count": 100,
+    "true_support": 138,
+    "fraction_of_true_class": 0.7246376811594203
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Textile Trash",
+    "count": 1,
+    "true_support": 138,
+    "fraction_of_true_class": 0.007246376811594203
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Plastic",
+    "predicted_class": "Vegetation",
+    "count": 0,
+    "true_support": 138,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Cardboard",
+    "count": 0,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Glass",
+    "count": 1,
+    "true_support": 47,
+    "fraction_of_true_class": 0.02127659574468085
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Metal",
+    "count": 13,
+    "true_support": 47,
+    "fraction_of_true_class": 0.2765957446808511
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 7,
+    "true_support": 47,
+    "fraction_of_true_class": 0.14893617021276595
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Paper",
+    "count": 5,
+    "true_support": 47,
+    "fraction_of_true_class": 0.10638297872340426
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Plastic",
+    "count": 11,
+    "true_support": 47,
+    "fraction_of_true_class": 0.23404255319148937
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Textile Trash",
+    "count": 7,
+    "true_support": 47,
+    "fraction_of_true_class": 0.14893617021276595
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Textile Trash",
+    "predicted_class": "Vegetation",
+    "count": 3,
+    "true_support": 47,
+    "fraction_of_true_class": 0.06382978723404255
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Cardboard",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Food Organics",
+    "count": 1,
+    "true_support": 65,
+    "fraction_of_true_class": 0.015384615384615385
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Glass",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Metal",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 2,
+    "true_support": 65,
+    "fraction_of_true_class": 0.03076923076923077
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Plastic",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 0,
+    "true_class": "Vegetation",
+    "predicted_class": "Vegetation",
+    "count": 62,
+    "true_support": 65,
+    "fraction_of_true_class": 0.9538461538461539
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Cardboard",
+    "count": 40,
+    "true_support": 69,
+    "fraction_of_true_class": 0.5797101449275363
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Food Organics",
+    "count": 5,
+    "true_support": 69,
+    "fraction_of_true_class": 0.07246376811594203
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Glass",
+    "count": 3,
+    "true_support": 69,
+    "fraction_of_true_class": 0.043478260869565216
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Metal",
+    "count": 1,
+    "true_support": 69,
+    "fraction_of_true_class": 0.014492753623188406
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 0,
+    "true_support": 69,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Paper",
+    "count": 3,
+    "true_support": 69,
+    "fraction_of_true_class": 0.043478260869565216
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Plastic",
+    "count": 17,
+    "true_support": 69,
+    "fraction_of_true_class": 0.2463768115942029
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 69,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Cardboard",
+    "predicted_class": "Vegetation",
+    "count": 0,
+    "true_support": 69,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Cardboard",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Food Organics",
+    "count": 46,
+    "true_support": 61,
+    "fraction_of_true_class": 0.7540983606557377
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Glass",
+    "count": 1,
+    "true_support": 61,
+    "fraction_of_true_class": 0.01639344262295082
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Metal",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 1,
+    "true_support": 61,
+    "fraction_of_true_class": 0.01639344262295082
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Plastic",
+    "count": 9,
+    "true_support": 61,
+    "fraction_of_true_class": 0.14754098360655737
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Food Organics",
+    "predicted_class": "Vegetation",
+    "count": 4,
+    "true_support": 61,
+    "fraction_of_true_class": 0.06557377049180328
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Cardboard",
+    "count": 3,
+    "true_support": 63,
+    "fraction_of_true_class": 0.047619047619047616
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Glass",
+    "count": 36,
+    "true_support": 63,
+    "fraction_of_true_class": 0.5714285714285714
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Metal",
+    "count": 18,
+    "true_support": 63,
+    "fraction_of_true_class": 0.2857142857142857
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 1,
+    "true_support": 63,
+    "fraction_of_true_class": 0.015873015873015872
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Plastic",
+    "count": 5,
+    "true_support": 63,
+    "fraction_of_true_class": 0.07936507936507936
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Glass",
+    "predicted_class": "Vegetation",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Cardboard",
+    "count": 1,
+    "true_support": 118,
+    "fraction_of_true_class": 0.00847457627118644
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 118,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Glass",
+    "count": 6,
+    "true_support": 118,
+    "fraction_of_true_class": 0.05084745762711865
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Metal",
+    "count": 73,
+    "true_support": 118,
+    "fraction_of_true_class": 0.6186440677966102
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 8,
+    "true_support": 118,
+    "fraction_of_true_class": 0.06779661016949153
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Paper",
+    "count": 1,
+    "true_support": 118,
+    "fraction_of_true_class": 0.00847457627118644
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Plastic",
+    "count": 29,
+    "true_support": 118,
+    "fraction_of_true_class": 0.2457627118644068
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 118,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Metal",
+    "predicted_class": "Vegetation",
+    "count": 0,
+    "true_support": 118,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Cardboard",
+    "count": 4,
+    "true_support": 74,
+    "fraction_of_true_class": 0.05405405405405406
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Food Organics",
+    "count": 6,
+    "true_support": 74,
+    "fraction_of_true_class": 0.08108108108108109
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Glass",
+    "count": 1,
+    "true_support": 74,
+    "fraction_of_true_class": 0.013513513513513514
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Metal",
+    "count": 18,
+    "true_support": 74,
+    "fraction_of_true_class": 0.24324324324324326
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 11,
+    "true_support": 74,
+    "fraction_of_true_class": 0.14864864864864866
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Paper",
+    "count": 3,
+    "true_support": 74,
+    "fraction_of_true_class": 0.04054054054054054
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Plastic",
+    "count": 22,
+    "true_support": 74,
+    "fraction_of_true_class": 0.2972972972972973
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 74,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Vegetation",
+    "count": 9,
+    "true_support": 74,
+    "fraction_of_true_class": 0.12162162162162163
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Cardboard",
+    "count": 7,
+    "true_support": 75,
+    "fraction_of_true_class": 0.09333333333333334
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 75,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Glass",
+    "count": 3,
+    "true_support": 75,
+    "fraction_of_true_class": 0.04
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Metal",
+    "count": 13,
+    "true_support": 75,
+    "fraction_of_true_class": 0.17333333333333334
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 1,
+    "true_support": 75,
+    "fraction_of_true_class": 0.013333333333333334
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Paper",
+    "count": 42,
+    "true_support": 75,
+    "fraction_of_true_class": 0.56
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Plastic",
+    "count": 6,
+    "true_support": 75,
+    "fraction_of_true_class": 0.08
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Textile Trash",
+    "count": 1,
+    "true_support": 75,
+    "fraction_of_true_class": 0.013333333333333334
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Paper",
+    "predicted_class": "Vegetation",
+    "count": 2,
+    "true_support": 75,
+    "fraction_of_true_class": 0.02666666666666667
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Cardboard",
+    "count": 3,
+    "true_support": 138,
+    "fraction_of_true_class": 0.021739130434782608
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Food Organics",
+    "count": 3,
+    "true_support": 138,
+    "fraction_of_true_class": 0.021739130434782608
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Glass",
+    "count": 4,
+    "true_support": 138,
+    "fraction_of_true_class": 0.028985507246376812
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Metal",
+    "count": 10,
+    "true_support": 138,
+    "fraction_of_true_class": 0.07246376811594203
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 8,
+    "true_support": 138,
+    "fraction_of_true_class": 0.057971014492753624
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Paper",
+    "count": 2,
+    "true_support": 138,
+    "fraction_of_true_class": 0.014492753623188406
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Plastic",
+    "count": 106,
+    "true_support": 138,
+    "fraction_of_true_class": 0.7681159420289855
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Textile Trash",
+    "count": 2,
+    "true_support": 138,
+    "fraction_of_true_class": 0.014492753623188406
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Plastic",
+    "predicted_class": "Vegetation",
+    "count": 0,
+    "true_support": 138,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Cardboard",
+    "count": 0,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Food Organics",
+    "count": 1,
+    "true_support": 47,
+    "fraction_of_true_class": 0.02127659574468085
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Glass",
+    "count": 1,
+    "true_support": 47,
+    "fraction_of_true_class": 0.02127659574468085
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Metal",
+    "count": 12,
+    "true_support": 47,
+    "fraction_of_true_class": 0.2553191489361702
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 7,
+    "true_support": 47,
+    "fraction_of_true_class": 0.14893617021276595
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Paper",
+    "count": 6,
+    "true_support": 47,
+    "fraction_of_true_class": 0.1276595744680851
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Plastic",
+    "count": 11,
+    "true_support": 47,
+    "fraction_of_true_class": 0.23404255319148937
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Textile Trash",
+    "count": 7,
+    "true_support": 47,
+    "fraction_of_true_class": 0.14893617021276595
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Textile Trash",
+    "predicted_class": "Vegetation",
+    "count": 2,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0425531914893617
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Cardboard",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Food Organics",
+    "count": 3,
+    "true_support": 65,
+    "fraction_of_true_class": 0.046153846153846156
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Glass",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Metal",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 1,
+    "true_support": 65,
+    "fraction_of_true_class": 0.015384615384615385
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Plastic",
+    "count": 1,
+    "true_support": 65,
+    "fraction_of_true_class": 0.015384615384615385
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 1,
+    "true_class": "Vegetation",
+    "predicted_class": "Vegetation",
+    "count": 60,
+    "true_support": 65,
+    "fraction_of_true_class": 0.9230769230769231
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Cardboard",
+    "count": 39,
+    "true_support": 69,
+    "fraction_of_true_class": 0.5652173913043478
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Food Organics",
+    "count": 5,
+    "true_support": 69,
+    "fraction_of_true_class": 0.07246376811594203
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Glass",
+    "count": 3,
+    "true_support": 69,
+    "fraction_of_true_class": 0.043478260869565216
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Metal",
+    "count": 2,
+    "true_support": 69,
+    "fraction_of_true_class": 0.028985507246376812
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 0,
+    "true_support": 69,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Paper",
+    "count": 4,
+    "true_support": 69,
+    "fraction_of_true_class": 0.057971014492753624
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Plastic",
+    "count": 16,
+    "true_support": 69,
+    "fraction_of_true_class": 0.2318840579710145
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 69,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Cardboard",
+    "predicted_class": "Vegetation",
+    "count": 0,
+    "true_support": 69,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Cardboard",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Food Organics",
+    "count": 48,
+    "true_support": 61,
+    "fraction_of_true_class": 0.7868852459016393
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Glass",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Metal",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 1,
+    "true_support": 61,
+    "fraction_of_true_class": 0.01639344262295082
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Plastic",
+    "count": 8,
+    "true_support": 61,
+    "fraction_of_true_class": 0.13114754098360656
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 61,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Food Organics",
+    "predicted_class": "Vegetation",
+    "count": 4,
+    "true_support": 61,
+    "fraction_of_true_class": 0.06557377049180328
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Cardboard",
+    "count": 2,
+    "true_support": 63,
+    "fraction_of_true_class": 0.031746031746031744
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Glass",
+    "count": 39,
+    "true_support": 63,
+    "fraction_of_true_class": 0.6190476190476191
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Metal",
+    "count": 15,
+    "true_support": 63,
+    "fraction_of_true_class": 0.23809523809523808
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 2,
+    "true_support": 63,
+    "fraction_of_true_class": 0.031746031746031744
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Plastic",
+    "count": 5,
+    "true_support": 63,
+    "fraction_of_true_class": 0.07936507936507936
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Glass",
+    "predicted_class": "Vegetation",
+    "count": 0,
+    "true_support": 63,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Cardboard",
+    "count": 1,
+    "true_support": 118,
+    "fraction_of_true_class": 0.00847457627118644
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 118,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Glass",
+    "count": 7,
+    "true_support": 118,
+    "fraction_of_true_class": 0.059322033898305086
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Metal",
+    "count": 68,
+    "true_support": 118,
+    "fraction_of_true_class": 0.576271186440678
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 9,
+    "true_support": 118,
+    "fraction_of_true_class": 0.07627118644067797
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Paper",
+    "count": 2,
+    "true_support": 118,
+    "fraction_of_true_class": 0.01694915254237288
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Plastic",
+    "count": 30,
+    "true_support": 118,
+    "fraction_of_true_class": 0.2542372881355932
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 118,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Metal",
+    "predicted_class": "Vegetation",
+    "count": 1,
+    "true_support": 118,
+    "fraction_of_true_class": 0.00847457627118644
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Cardboard",
+    "count": 5,
+    "true_support": 74,
+    "fraction_of_true_class": 0.06756756756756757
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Food Organics",
+    "count": 5,
+    "true_support": 74,
+    "fraction_of_true_class": 0.06756756756756757
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Glass",
+    "count": 0,
+    "true_support": 74,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Metal",
+    "count": 16,
+    "true_support": 74,
+    "fraction_of_true_class": 0.21621621621621623
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 11,
+    "true_support": 74,
+    "fraction_of_true_class": 0.14864864864864866
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Paper",
+    "count": 2,
+    "true_support": 74,
+    "fraction_of_true_class": 0.02702702702702703
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Plastic",
+    "count": 24,
+    "true_support": 74,
+    "fraction_of_true_class": 0.32432432432432434
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Textile Trash",
+    "count": 1,
+    "true_support": 74,
+    "fraction_of_true_class": 0.013513513513513514
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Miscellaneous Trash",
+    "predicted_class": "Vegetation",
+    "count": 10,
+    "true_support": 74,
+    "fraction_of_true_class": 0.13513513513513514
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Cardboard",
+    "count": 6,
+    "true_support": 75,
+    "fraction_of_true_class": 0.08
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Food Organics",
+    "count": 0,
+    "true_support": 75,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Glass",
+    "count": 3,
+    "true_support": 75,
+    "fraction_of_true_class": 0.04
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Metal",
+    "count": 10,
+    "true_support": 75,
+    "fraction_of_true_class": 0.13333333333333333
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 4,
+    "true_support": 75,
+    "fraction_of_true_class": 0.05333333333333334
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Paper",
+    "count": 43,
+    "true_support": 75,
+    "fraction_of_true_class": 0.5733333333333334
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Plastic",
+    "count": 7,
+    "true_support": 75,
+    "fraction_of_true_class": 0.09333333333333334
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Textile Trash",
+    "count": 1,
+    "true_support": 75,
+    "fraction_of_true_class": 0.013333333333333334
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Paper",
+    "predicted_class": "Vegetation",
+    "count": 1,
+    "true_support": 75,
+    "fraction_of_true_class": 0.013333333333333334
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Cardboard",
+    "count": 4,
+    "true_support": 138,
+    "fraction_of_true_class": 0.028985507246376812
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Food Organics",
+    "count": 2,
+    "true_support": 138,
+    "fraction_of_true_class": 0.014492753623188406
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Glass",
+    "count": 5,
+    "true_support": 138,
+    "fraction_of_true_class": 0.036231884057971016
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Metal",
+    "count": 10,
+    "true_support": 138,
+    "fraction_of_true_class": 0.07246376811594203
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 9,
+    "true_support": 138,
+    "fraction_of_true_class": 0.06521739130434782
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Paper",
+    "count": 1,
+    "true_support": 138,
+    "fraction_of_true_class": 0.007246376811594203
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Plastic",
+    "count": 107,
+    "true_support": 138,
+    "fraction_of_true_class": 0.7753623188405797
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 138,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Plastic",
+    "predicted_class": "Vegetation",
+    "count": 0,
+    "true_support": 138,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Cardboard",
+    "count": 0,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Food Organics",
+    "count": 1,
+    "true_support": 47,
+    "fraction_of_true_class": 0.02127659574468085
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Glass",
+    "count": 1,
+    "true_support": 47,
+    "fraction_of_true_class": 0.02127659574468085
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Metal",
+    "count": 12,
+    "true_support": 47,
+    "fraction_of_true_class": 0.2553191489361702
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 9,
+    "true_support": 47,
+    "fraction_of_true_class": 0.19148936170212766
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Paper",
+    "count": 6,
+    "true_support": 47,
+    "fraction_of_true_class": 0.1276595744680851
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Plastic",
+    "count": 10,
+    "true_support": 47,
+    "fraction_of_true_class": 0.2127659574468085
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Textile Trash",
+    "count": 4,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0851063829787234
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Textile Trash",
+    "predicted_class": "Vegetation",
+    "count": 4,
+    "true_support": 47,
+    "fraction_of_true_class": 0.0851063829787234
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Cardboard",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Food Organics",
+    "count": 3,
+    "true_support": 65,
+    "fraction_of_true_class": 0.046153846153846156
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Glass",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Metal",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Miscellaneous Trash",
+    "count": 2,
+    "true_support": 65,
+    "fraction_of_true_class": 0.03076923076923077
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Paper",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Plastic",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Textile Trash",
+    "count": 0,
+    "true_support": 65,
+    "fraction_of_true_class": 0.0
+  },
+  {
+    "method": "scratch_cnn_no_warmup",
+    "seed": 2,
+    "true_class": "Vegetation",
+    "predicted_class": "Vegetation",
+    "count": 60,
+    "true_support": 65,
+    "fraction_of_true_class": 0.9230769230769231
+  }
+]

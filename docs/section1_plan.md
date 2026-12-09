@@ -1,6 +1,15 @@
 # Section 1: data, baseline and training foundations
 
-Status: notebook 00 completed its RealWaste CUDA run, including evidenced duplicate handling, proportional splits, both resolution pilots, train-only normalization and validated exports. The selected resolution is 64 × 64. Observed train/holdout/validation/test counts are 2,778/473/710/720, plus 70 excluded training textiles. The README records measured pilot results and the frozen manifest hash. Main foundations comparisons remain pending; no test predictions have been produced.
+Status: notebook 00 completed its RealWaste CUDA run, including evidenced duplicate handling, proportional splits, both resolution pilots, train-only normalization and validated exports. The selected resolution is 64 × 64. Observed train/holdout/validation/test counts are 2,778/473/710/720, plus 70 excluded training textiles. The README records measured pilot results and the frozen manifest hash. Notebook 01 has also completed its real-data CUDA tuning, three-seed comparisons, paired warm-up ablation and exports. No test predictions have been produced.
+
+Notebook 01 now implements the full baseline/CNN/ablation study, with a frozen
+protocol, real training, verified cache/checkpoint handling and complete exports.
+Constructed-data checks include full notebook execution and a cached rerun. Actual
+RealWaste foundations measurements are recorded in the README and reviewed under
+`docs/foundations_precommit_review.md`; study `223d9b170280de72` completed all
+11 ten-epoch fits. Mean validation macro F1 is 0.520345 for the MLP, 0.558571
+for the CNN and 0.563841 for the no-warm-up condition. None meets the 70% textile
+recall requirement. See `docs/foundations_run_guide.md` for reuse and transfer.
 
 ## Responsibility and dependencies
 
@@ -32,15 +41,15 @@ The master calls the same functions; it must not independently re-split, re-toke
 
 Suggested schedule: December 7 approval/setup/data; December 8 pilots and artifact handoff; December 9 foundations tuning/runs; December 10 integration and audits; December 11 comparison freeze; December 12 final test and clean-clone rehearsal/report/video; December 13 buffer and submission. Coordinate other owners in parallel after data/protocol freeze. The final test campaign starts only when ALL team choices are frozen, not when Section 1 finishes.
 
-## Proposed common classifier protocol (freeze before trials)
+## Frozen foundations classifier protocol (December 8, before trials)
 
 - Inputs: the chosen RGB resolution; shared split IDs. Pixel mean/SD estimated on training only; ImageNet pretrained normalization, if used for adaptation, is explicitly documented as checkpoint preprocessing.
 - Baseline: adaptive average pooling to 16 × 16, flatten, a 128-unit ReLU MLP and nine logits. This preserves a tuned, learnable simple baseline trained with the same optimizer family.
 - Scratch CNN: three Conv–BatchNorm–ReLU–MaxPool stages (32/64/128 channels), global average pooling, dropout 0.2 and nine logits. Random weights; no pretrained features. Report actual parameter counts rather than guessing them.
-- Optimizer: AdamW; candidate learning rates 0.001 and 0.0003; weight decay 0.01; batch 64; 10 epochs; gradient clipping at 1.0. These are proposed shared settings, not inherited midterm results. Ask every owner to use the shared classifier budget/tuning effort; method-specific generator/router objectives must be distinguished and documented.
+- Optimizer: AdamW; candidate learning rates 0.001 and 0.0003; weight decay 0.01; batch 64; 10 epochs; gradient clipping at 1.0. These settings are frozen for foundations before trials and available in `src.foundations.default_protocol`. Every owner uses matched classifier budget/tuning effort; method-specific generator/router objectives remain distinct and documented.
 - Recipe: one epoch of linear warm-up followed by cosine decay; cross-entropy; shuffle seeded per run; preserve deterministic settings and generator state. If small-data BatchNorm causes instability, address it in pilots, not after comparison results.
 - Selection: validation macro F1, tie broken by lower validation loss then earlier epoch. Tuning seed 0; run selected configs with seeds 0, 1, 2. If seed-0 tuning trial exactly matches the frozen config, reuse its checkpoint rather than retraining. Record reuse explicitly.
-- Ablation: remove ONLY warm-up from the selected scratch CNN recipe. Keep initial weights, data order, epochs, selected LR and every other setting matched by seed. Three seeds. Do not retune the ablation.
+- Ablation: replace only the epoch-1 warm-up ramp with constant base LR; retain the exact same cosine phase from epoch 2 onward. Keep initial weights, data order, epochs, selected LR and every other setting matched by seed. Three seeds; no ablation retuning. Initial-state and per-epoch order hashes must match each CNN pair. Across LR trials use validation macro F1, lower loss, earlier selected epoch, then lower LR for a final tie.
 - Never use holdout to train classifier weights, fit normalization on holdout/val/test, or use test to choose LR, epochs, resolution or mitigation.
 
 ## Output contract shared with teammates

@@ -1,0 +1,10 @@
+{
+  "baseline_mlp": {
+    "run_signature": "fa72e9a6485860cbe9744fa953bafb78dff7995809a82fc7b9b036329cb5a576",
+    "learning_rate": 0.001
+  },
+  "scratch_cnn": {
+    "run_signature": "9cfe43cd5c0658b302dcfc88444cdf55f6d3a83313f47b1dc54dccb9aa0096be",
+    "learning_rate": 0.001
+  }
+}

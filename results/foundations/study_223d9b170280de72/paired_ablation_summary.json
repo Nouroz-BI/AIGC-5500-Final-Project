@@ -1,0 +1,34 @@
+[
+  {
+    "comparison": "no_warmup_minus_full",
+    "metric": "delta_macro_f1",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": 0.005269351993856253,
+    "sample_sd": 0.006362222595230176
+  },
+  {
+    "comparison": "no_warmup_minus_full",
+    "metric": "delta_textile_recall",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": 0.0,
+    "sample_sd": 0.0
+  },
+  {
+    "comparison": "no_warmup_minus_full",
+    "metric": "delta_textile_fpr",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": 1.4456028966473392e-19,
+    "sample_sd": 0.002612444656966633
+  },
+  {
+    "comparison": "no_warmup_minus_full",
+    "metric": "delta_training_seconds",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": 17.00028573333111,
+    "sample_sd": 15.41562258781901
+  }
+]

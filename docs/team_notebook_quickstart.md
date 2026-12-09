@@ -2,24 +2,33 @@
 
 The owner starters are based on merged preparation commit
 `ffb9f1fba04db43d542b1de5ffb02737ab793213`. Their common setup is implemented;
-method training, tuning and comparisons remain each owner's work.
+method training, tuning and comparisons remain each owner's work. Notebook 01 has
+subsequently completed its real-data foundations study; see the README and
+foundations run guide for reviewed results and checkpoint transfer.
 
-## Install the update
+**Notebook 01 exception:** Run All now performs the complete foundations study,
+including training. To check its inputs only, run through Section 4.1 and stop before
+the study/diagnostic cells. Notebooks 02–06 still run shared readiness only until
+their owners add their method implementations.
 
-Extract the complete starter ZIP into the repository root, preserving its paths.
-It contains six notebooks, `src/experiment_data.py`, its tests, the updated notebook
-contract, this guide and the full updated README. The existing preparation modules
-and completed notebook 00 are reused.
+## Receive the merged update
+
+From a clean checkout, receive the merged source and documentation through Git:
 
 ```powershell
-Expand-Archive -LiteralPath "$env:USERPROFILE\Downloads\Team_Notebook_Starters_01_06.zip" -DestinationPath . -Force
+git switch main
+git pull --ff-only
 python -m unittest discover -s tests -p "test_*.py" -v
 python tests/test_utils.py
 ```
 
-Expected checks: 39 unit tests and four original utility checks. Merge the checked
-shared setup as a team handoff so every owner receives the same helper and notebooks.
-Each owner works on their own branch and owned component afterward.
+Commit existing local work before switching branches. Then continue on your own
+component branch, incorporating main through the team's normal merge workflow.
+Expected checks after the foundations update: 54 unit tests and four utility checks.
+
+The original starter ZIP is historical; extracting it again would replace later
+notebook work with templates. The repository is the source of the current notebooks.
+Receive ignored data/checkpoints separately, as described below.
 
 ## Required local data
 
@@ -92,13 +101,16 @@ path exists. Section 4 checks one original image per material per development sp
 against its recorded decoded-pixel hash: 27 images total. It also checks normalized
 tensor shapes, float32 dtype, finite values and manifest identity alignment.
 
-Section 6 exports:
+The readiness cells export these files (notebook 01 in Section 4.1; the other
+starters in Section 6):
 
 - `shared_data_checks.csv`
 - `shared_data_checks.json`
 - `data_readiness.json`
 
-The report status is `shared_data_checked_method_experiments_pending`. It includes
+The readiness snapshot status is `shared_data_checked_method_experiments_pending`.
+This describes setup before method training; notebook 01 records final completion
+separately in the study's `completion.json`. The readiness report includes
 data identities, exact normalization, seed/loader settings, sampled tensor
 fingerprints, environment versions and shared-loader source hashes. Owners can
 compare these reports to confirm they use the same handoff and sampled pipeline.
@@ -114,8 +126,9 @@ requires the original team handoff.
 Keep the shared setup cells, tagged `shared_setup`, as the common interface. Add
 method-specific code through shared `src` functions under the relevant sections.
 The integration tests select the tagged setup cells, so future training cells are
-not automatically executed by the smoke tests. Every delivered code cell is currently
-part of shared readiness; owner method implementations remain pending.
+not automatically executed by the shared smoke tests. Notebook 01 now includes its
+complete method cells and has a separate full-execution test. The other owner
+starters retain shared readiness and method implementation tasks.
 
 For every independent run:
 
@@ -127,7 +140,8 @@ For every independent run:
 5. Save the exact `DATA_IDENTITY`, method config, seed, checkpoint hash and aligned
    outputs. The `data_readiness` filenames are reserved for setup evidence.
 
-The displayed classifier plan remains a proposal until confirmed before trials.
+The foundations classifier plan is now frozen in `src.foundations.default_protocol`.
+Other owners confirm their method configuration and matched tuning effort before trials.
 Generator and router objectives have separate method-specific settings. Pretrained
 normalization or VAE pixel-space targets require explicit representation handling,
 as explained in notebooks 02 and 03. Preserve the frozen resolution and split IDs.
@@ -139,13 +153,14 @@ still uses the designated reference CPU and its approved benchmark conditions.
 
 ## Verification performed for this delivery
 
-The 39-test unittest suite and four utility checks pass on constructed inputs.
+The current 54-test unittest suite and four utility checks pass on constructed inputs.
 All six starters' shared code cells were executed directly in notebook order with
 independent namespaces against an isolated constructed image dataset on CPU.
 Only the constructed fixture's identity pins and CPU availability were substituted.
 The six notebooks produced equal data identities, normalization and sample tensor
 fingerprints. Notebook schema, Python parsing and formatting checks also pass.
 
-The distributed notebooks retain the actual RealWaste pins and have empty outputs.
-The team runs each owner's real-data readiness check locally. No new real-data
-training result is claimed by this starter delivery.
+The original templates retained the actual RealWaste pins and had empty outputs.
+Notebook 01 now has a reviewed real-data CUDA run and registered model handoff.
+The team runs each other owner's readiness and method work locally; the README
+distinguishes their implementation status from the completed foundations results.
