@@ -1,0 +1,10 @@
+comparison,defined_seeds,mean,metric,sample_sd,seeds
+equal_count_real_repeat minus no_additions,3,0.02354789849098497,delta_macro_f1,0.006510622959961196,3
+equal_count_real_repeat minus no_additions,3,0.24113475177304966,delta_textile_recall,0.06500107368731688,3
+equal_count_real_repeat minus no_additions,3,0.01860231271995978,delta_textile_fpr,0.003795794085103443,3
+conditional_vae_generated minus no_additions,3,0.007571801697305906,delta_macro_f1,0.011258313547207488,3
+conditional_vae_generated minus no_additions,3,0.08510638297872342,delta_textile_recall,0.05629258108648064,3
+conditional_vae_generated minus no_additions,3,0.006535947712418301,delta_textile_fpr,0.002303959625417717,3
+conditional_vae_generated minus equal_count_real_repeat,3,-0.015976096793679062,delta_macro_f1,0.005045023973938481,3
+conditional_vae_generated minus equal_count_real_repeat,3,-0.15602836879432624,delta_textile_recall,0.032500536843658445,3
+conditional_vae_generated minus equal_count_real_repeat,3,-0.012066365007541477,delta_textile_fpr,0.003990575129810846,3

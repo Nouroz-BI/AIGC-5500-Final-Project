@@ -1,0 +1,23 @@
+[
+  {
+    "split": "train",
+    "images": 2778,
+    "bitwise_equal": 2778,
+    "all_equal": true,
+    "max_inversion_error": 5.960464477539063e-08
+  },
+  {
+    "split": "holdout",
+    "images": 473,
+    "bitwise_equal": 473,
+    "all_equal": true,
+    "max_inversion_error": 5.960464477539063e-08
+  },
+  {
+    "split": "val",
+    "images": 710,
+    "bitwise_equal": 710,
+    "all_equal": true,
+    "max_inversion_error": 5.960464477539063e-08
+  }
+]

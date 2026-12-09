@@ -1,0 +1,141 @@
+{
+  "signature": "493a7b9b36b1754c1d1850ede296758bc18473ea3542db2da9a307adc6ec7fcb",
+  "signature_data": {
+    "protocol": {
+      "version": "generated_data_v1",
+      "purpose": "official_generated_data",
+      "conditions": [
+        "no_additions",
+        "equal_count_real_repeat",
+        "conditional_vae_generated"
+      ],
+      "added_textiles": 120,
+      "added_rule": "train only; the real repeat copies each of the 120 retained training textiles once; the generated condition adds 120 prior samples conditioned on Textile Trash",
+      "generator": {
+        "model": "conditional_vae",
+        "latent_dim": 64,
+        "channels": [
+          32,
+          64,
+          128,
+          256
+        ],
+        "conditioning": "one-hot material concatenated to encoder features and to z",
+        "likelihood": "bernoulli_on_intensity",
+        "target": "shared [0, 1] RGB before the frozen standardization",
+        "training_images": "all retained train images of the nine materials",
+        "optimizer": "Adam",
+        "learning_rate": 0.001,
+        "batch_size": 64,
+        "epochs": 40,
+        "beta": 1.0,
+        "kl_warmup_epochs": 10,
+        "selection": "final epoch; validation ELBO monitored only",
+        "sampling": "z ~ N(0, I), sigmoid decoder mean, rounded to 8-bit",
+        "seed_rule": "generator seed equals classifier seed"
+      },
+      "classifier": {
+        "version": "generated_data_v1",
+        "purpose": "generated_data_downstream",
+        "epochs": 10,
+        "batch_size": 64,
+        "learning_rates": [
+          0.001,
+          0.0003
+        ],
+        "weight_decay": 0.01,
+        "gradient_clip": 1.0,
+        "training_seeds": [
+          0,
+          1,
+          2
+        ],
+        "tuning_seed": 0,
+        "optimizer": "AdamW",
+        "loss": "cross_entropy",
+        "augmentation": "none",
+        "class_weighting": "none",
+        "num_workers": 0,
+        "selection": "macro_f1_then_lower_loss_then_earlier_epoch_then_lower_lr",
+        "schedule": "first_epoch_warmup_then_cosine",
+        "ablation": "constant_base_lr_in_epoch_1_then_identical_cosine"
+      },
+      "tuning": "per condition, both learning rates with seed 0; select validation macro F1, then lower loss, earlier epoch, lower learning rate",
+      "cpu_threads": 4
+    },
+    "data_identity": {
+      "manifest_file_sha256": "ad533ed0c4e54cd31789b13ce265cbe0db9ca4b95600198397e30331c9cf3213",
+      "image_size": 64,
+      "class_names": [
+        "Cardboard",
+        "Food Organics",
+        "Glass",
+        "Metal",
+        "Miscellaneous Trash",
+        "Paper",
+        "Plastic",
+        "Textile Trash",
+        "Vegetation"
+      ],
+      "normalization": {
+        "mean": [
+          0.5983432974790289,
+          0.6195640586157618,
+          0.6322152285678427
+        ],
+        "std": [
+          0.15222235373359247,
+          0.152190594403616,
+          0.17598109712915908
+        ],
+        "fitted_on": "train",
+        "image_size": 64,
+        "image_count": 2778,
+        "pixel_count_per_channel": 11378688
+      },
+      "split_seed": 2026,
+      "config_sha256": "30fac1379615c037e7ba45fd317babb0c2917b797958d0e48fbe3b5f2fb5bc5d",
+      "source": {
+        "url": "https://archive.ics.uci.edu/dataset/908/realwaste",
+        "doi": "10.24432/C5SS4G",
+        "license": "CC BY 4.0",
+        "archive_sha256": "1ede08b32358ee62065bcc1c8cb47a2ece04e8dff5b1fb53342bb8750895b2f3"
+      }
+    },
+    "decoded_pixels_sha256": "ec4e4014c1c4888862580c394af523a6f782e6d7adfb1dc05950c8b8bca933b5",
+    "source_sha256": {
+      "src/config.py": "de4b0aa4c1521201c219baf56065ec71579b118ac0119ca58cd7052035644a7a",
+      "src/experiment_data.py": "deac384e604b9c9680d45584494734c0b7bca4b01f50e9279ca3fc4b75e68801",
+      "src/image_data.py": "230b81b6e2a9d9388d2697ce36ed24430993ab964ffe94cf801123f5355e1253",
+      "src/prepared_data.py": "d0a61ff4e8b42496fb09d2232ab5993022b1481af3ed5671e95f228f1b1c2196",
+      "src/models.py": "77aa91ebca1d77adb4ec840f50d309f20ca52f7130abbac9d439b0521ca163c1",
+      "src/foundations_models.py": "f754c6bdc734de6f9df32938fdc91d597e3cb3c5da7adb1a3d6dbfce15060db4",
+      "src/training.py": "b8c570433551503b4c3ef90bb1b852f1378a63176db878ca546c902af0b695e9",
+      "src/evaluation.py": "9029caffff34674f54af093c19672ac79633ccf8cbd0e36e868f418cccf6c19d",
+      "src/artifacts.py": "dab9adcfe7f26829ed485cd891a9938554c578c14eb1b6727721ff084dfb4bc8",
+      "src/preparation.py": "2242effa42ac3781d4748a61e954659e6e7863214ae5f31fa39c7fcef7ee3dba",
+      "src/utils.py": "59b913774221f2ed7a03b2b4789c8fe3d23b2ed419987900f916ea725dc983b9",
+      "src/generated_data.py": "f24804d45e5f3715ff7a87087867938253943104c070f1958c5e188a932bc89f"
+    },
+    "environment": {
+      "device": "cpu",
+      "hardware": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.12.1",
+      "torch": "2.9.1+cpu",
+      "torchvision": "0.24.1+cpu",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "pillow": "13.0.0",
+      "cuda_runtime": null,
+      "driver": null,
+      "cudnn": null,
+      "cpu_threads": 4
+    }
+  },
+  "created_utc": "2026-12-09T09:12:21.314035+00:00",
+  "git": {
+    "commit": "942694264dd46491e218fc2ca42f793813c134e2",
+    "dirty": true
+  }
+}

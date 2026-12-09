@@ -1,0 +1,17 @@
+[
+  {
+    "splits": "train vs holdout",
+    "shared_ids": 0,
+    "shared_pixel_hashes": 0
+  },
+  {
+    "splits": "train vs val",
+    "shared_ids": 0,
+    "shared_pixel_hashes": 0
+  },
+  {
+    "splits": "holdout vs val",
+    "shared_ids": 0,
+    "shared_pixel_hashes": 0
+  }
+]

@@ -1,0 +1,722 @@
+[
+  {
+    "image_id": "generated/cvae_seed2/textile_000",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_001",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_002",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_003",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_004",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_005",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_006",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_007",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_008",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_009",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_010",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_011",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_012",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_013",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_014",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_015",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_016",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_017",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_018",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_019",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_020",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_021",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_022",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_023",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_024",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_025",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_026",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_027",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_028",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_029",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_030",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_031",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_032",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_033",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_034",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_035",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_036",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_037",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_038",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_039",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_040",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_041",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_042",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_043",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_044",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_045",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_046",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_047",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_048",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_049",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_050",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_051",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_052",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_053",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_054",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_055",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_056",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_057",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_058",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_059",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_060",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_061",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_062",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_063",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_064",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_065",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_066",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_067",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_068",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_069",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_070",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_071",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_072",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_073",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_074",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_075",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_076",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_077",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_078",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_079",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_080",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_081",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_082",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_083",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_084",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_085",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_086",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_087",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_088",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_089",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_090",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_091",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_092",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_093",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_094",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_095",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_096",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_097",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_098",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_099",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_100",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_101",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_102",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_103",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_104",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_105",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_106",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_107",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_108",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_109",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_110",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_111",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_112",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_113",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_114",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_115",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_116",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_117",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_118",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  },
+  {
+    "image_id": "generated/cvae_seed2/textile_119",
+    "label": 7,
+    "source": "cvae 48d04e1043bd7669",
+    "copy": 1
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "logits_shape": [
+    9,
+    3,
+    64,
+    64
+  ],
+  "latent_shape": [
+    9,
+    64
+  ],
+  "logvar_shape": [
+    9,
+    64
+  ],
+  "sample_dtype": "torch.uint8",
+  "sample_shape": [
+    4,
+    3,
+    64,
+    64
+  ],
+  "sample_min": 128,
+  "sample_max": 139,
+  "min_label_effect_same_z": 0.0010887980461120605,
+  "parameters": 2208707,
+  "passed": true
+}

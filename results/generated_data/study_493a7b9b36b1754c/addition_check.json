@@ -1,0 +1,12 @@
+[
+  {
+    "condition": "equal_count_real_repeat",
+    "train_images": 2898,
+    "textiles": 240,
+    "added_rows": 120,
+    "distinct_sources": 120,
+    "max_copies_per_source": 1,
+    "added_ids_in_holdout_or_val": 0,
+    "validation_unchanged": true
+  }
+]
