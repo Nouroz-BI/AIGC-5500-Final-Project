@@ -1,0 +1,74 @@
+[
+  {
+    "comparison": "equal_count_real_repeat minus no_additions",
+    "metric": "delta_macro_f1",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": 0.02354789849098497,
+    "sample_sd": 0.006510622959961196
+  },
+  {
+    "comparison": "equal_count_real_repeat minus no_additions",
+    "metric": "delta_textile_recall",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": 0.24113475177304966,
+    "sample_sd": 0.06500107368731688
+  },
+  {
+    "comparison": "equal_count_real_repeat minus no_additions",
+    "metric": "delta_textile_fpr",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": 0.01860231271995978,
+    "sample_sd": 0.003795794085103443
+  },
+  {
+    "comparison": "conditional_vae_generated minus no_additions",
+    "metric": "delta_macro_f1",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": 0.007571801697305906,
+    "sample_sd": 0.011258313547207488
+  },
+  {
+    "comparison": "conditional_vae_generated minus no_additions",
+    "metric": "delta_textile_recall",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": 0.08510638297872342,
+    "sample_sd": 0.05629258108648064
+  },
+  {
+    "comparison": "conditional_vae_generated minus no_additions",
+    "metric": "delta_textile_fpr",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": 0.006535947712418301,
+    "sample_sd": 0.002303959625417717
+  },
+  {
+    "comparison": "conditional_vae_generated minus equal_count_real_repeat",
+    "metric": "delta_macro_f1",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": -0.015976096793679062,
+    "sample_sd": 0.005045023973938481
+  },
+  {
+    "comparison": "conditional_vae_generated minus equal_count_real_repeat",
+    "metric": "delta_textile_recall",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": -0.15602836879432624,
+    "sample_sd": 0.032500536843658445
+  },
+  {
+    "comparison": "conditional_vae_generated minus equal_count_real_repeat",
+    "metric": "delta_textile_fpr",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": -0.012066365007541477,
+    "sample_sd": 0.003990575129810846
+  }
+]

@@ -46,11 +46,13 @@ def plot_generator_history(generators):
 
     for seed, run in sorted(generators.items()):
         history = pd.read_csv(run.folder / 'history.csv')
-        axis.plot(history['epoch'], history['train_negative_elbo'], color = COLORS['no_additions'],
-                  linewidth = 2, alpha = 0.8, label = 'Train' if seed == 0 else None)
-        axis.plot(history['epoch'], history['val_negative_elbo'],
-                  color = COLORS['equal_count_real_repeat'], linewidth = 2, alpha = 0.8,
-                  linestyle = '--', label = 'Validation (monitored only)' if seed == 0 else None)
+        # Generator color for train; neutral gray for validation (blue and orange mean conditions)
+        axis.plot(history['epoch'], history['train_negative_elbo'],
+                  color = COLORS['conditional_vae_generated'], linewidth = 2, alpha = 0.8,
+                  label = 'Train' if seed == 0 else None)
+        axis.plot(history['epoch'], history['val_negative_elbo'], color = MUTED, linewidth = 2,
+                  alpha = 0.8, linestyle = '--',
+                  label = 'Validation (monitored only)' if seed == 0 else None)
 
     axis.set(xlabel = 'Epoch', ylabel = 'Negative ELBO per image (nats)',
              title = 'Conditional VAE training, seeds 0, 1 and 2 (one line per seed)')
@@ -211,8 +213,9 @@ def plot_textile_recall(table):
                       capsize = 4, markersize = 7, label = LABELS[condition])
 
     axis.axhline(0.70, color = TEXT, linestyle = '--', linewidth = 1.2)
-    axis.text(len(CONDITIONS) - 0.5, 0.71, 'fixed 70% recall requirement', ha = 'right',
-              va = 'bottom', fontsize = 8, color = TEXT)
+    # x in axes units keeps the label inside the plot at its right edge
+    axis.text(0.99, 0.71, 'fixed 70% recall requirement', transform = axis.get_yaxis_transform(),
+              ha = 'right', va = 'bottom', fontsize = 8, color = TEXT)
     axis.set_xticks(range(len(CONDITIONS)), [LABELS[condition] for condition in CONDITIONS])
     axis.set(ylim = (-0.02, 1.02), ylabel = 'Validation textile recall (47 textiles)',
              title = 'Textile recall per seed (0, 1, 2 left to right) with 95% Wilson intervals')
@@ -243,7 +246,9 @@ def plot_conditioning(table):
     axis.invert_yaxis()
     axis.set(xlim = (-0.02, 1.02), xlabel = 'Share classified as the requested material',
              title = 'Conditioning check with the same-seed no-addition CNN')
-    axis.legend(frameon = False, loc = 'lower right', fontsize = 8)
+    # Below the axis, so it never covers a marker
+    axis.legend(frameon = False, loc = 'upper center', bbox_to_anchor = (0.5, -0.12), ncol = 2,
+                fontsize = 8)
     axis.grid(axis = 'x', color = GRID, linewidth = 0.8)
     axis.set_axisbelow(True)
     for side in ('top', 'right'):

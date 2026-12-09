@@ -1,0 +1,63 @@
+{
+  "signature": "48d04e1043bd76697d52633d9ed827bb697d0dbe8bde940216bbb5dde696215d",
+  "study_signature": "493a7b9b36b1754c1d1850ede296758bc18473ea3542db2da9a307adc6ec7fcb",
+  "config": {
+    "model": "conditional_vae",
+    "latent_dim": 64,
+    "channels": [
+      32,
+      64,
+      128,
+      256
+    ],
+    "conditioning": "one-hot material concatenated to encoder features and to z",
+    "likelihood": "bernoulli_on_intensity",
+    "target": "shared [0, 1] RGB before the frozen standardization",
+    "training_images": "all retained train images of the nine materials",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "epochs": 40,
+    "beta": 1.0,
+    "kl_warmup_epochs": 10,
+    "selection": "final epoch; validation ELBO monitored only",
+    "sampling": "z ~ N(0, I), sigmoid decoder mean, rounded to 8-bit",
+    "seed_rule": "generator seed equals classifier seed",
+    "seed": 2,
+    "added_textiles": 120,
+    "image_size": 64
+  },
+  "initial_state_sha256": "44822fdd14e36d37b30e8b368782b93389372a7d8dcee3a1262ecdc4261c001b",
+  "final_state_sha256": "f8443d547e60193bd8b2ec92f419e7162b61a963e43456371b55a357be00698b",
+  "final_epoch": {
+    "epoch": 40,
+    "beta": 1.0,
+    "train_reconstruction": 7631.968313042769,
+    "train_kl": 39.416270240250896,
+    "train_negative_elbo": 7671.38458328302,
+    "val_reconstruction": 7651.52392578125,
+    "val_kl": 40.4211540222168,
+    "val_negative_elbo": 7691.9443359375,
+    "val_textile_negative_elbo": 7476.77880859375,
+    "elapsed_seconds": 769.8185763000511
+  },
+  "training_loop_seconds": 769.8200442001689,
+  "run_wall_seconds": 770.1685172999278,
+  "parameters": 2208707,
+  "serialized_state_mb": 8.841377,
+  "trained_on": "train",
+  "train_images": 2778,
+  "checkpoint_path": "checkpoints/generated_data/cvae_48d04e1043bd7669/final.pt",
+  "checkpoint_sha256": "c9dd4d37d95df31deb678ba942d14f9e203497b1f49fdfb9f711ede4019717b1",
+  "samples_path": "checkpoints/generated_data/cvae_48d04e1043bd7669/textile_samples.pt",
+  "samples_sha256": "04ebdd40ddccb3231d4a8321d1ed211162aa16f4b720f45d15f6dd980c222d9c",
+  "artifact_sha256": {
+    "checkpoints/generated_data/cvae_48d04e1043bd7669/final.pt": "c9dd4d37d95df31deb678ba942d14f9e203497b1f49fdfb9f711ede4019717b1",
+    "checkpoints/generated_data/cvae_48d04e1043bd7669/textile_samples.pt": "04ebdd40ddccb3231d4a8321d1ed211162aa16f4b720f45d15f6dd980c222d9c",
+    "results/generated_data/study_493a7b9b36b1754c/generators/48d04e1043bd7669/history.csv": "de38249c50002c8eff2afc83207e6c06a5f993a91a8c9337b1ae7ff71375ec22",
+    "results/generated_data/study_493a7b9b36b1754c/generators/48d04e1043bd7669/history.json": "a04ca23dcbbe285d5eee8f25d965ec28fa07e8d5d70a774423d9261b3c7a9c12",
+    "results/generated_data/study_493a7b9b36b1754c/generators/48d04e1043bd7669/textile_samples.csv": "b32a8b2031a11f5cf9963721d8322a490017de6923e37d146f4ca96fe977924c",
+    "results/generated_data/study_493a7b9b36b1754c/generators/48d04e1043bd7669/textile_samples.json": "968b72093a6f28fa3f6afee650557184de8b711ec276e81a8d30916c6b9d29fe"
+  },
+  "payload_sha256": "5e8e924871c17147cabd440e09b594bd4ca707ee62a4a297916b00ca69f8dee9"
+}

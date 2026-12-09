@@ -1,0 +1,14 @@
+{
+  "no_additions": {
+    "run_signature": "3df626a6cd73e4a56f59e614f2cad83a7878624e91d7f08a69306482ecdd688c",
+    "learning_rate": 0.001
+  },
+  "equal_count_real_repeat": {
+    "run_signature": "f5109c73284c8933b74e58432788a90af470c68eb640ede2419009aec3c1a971",
+    "learning_rate": 0.001
+  },
+  "conditional_vae_generated": {
+    "run_signature": "662e5ea7613c3d5c923f897947524429105a55223ede64f13bd1345c75735587",
+    "learning_rate": 0.001
+  }
+}

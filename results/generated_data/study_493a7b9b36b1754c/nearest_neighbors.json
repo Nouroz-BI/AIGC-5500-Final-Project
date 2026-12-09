@@ -1,0 +1,4745 @@
+[
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_110.jpg",
+    "nearest_train_distance": 16.861047744750977,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_12.jpg",
+    "nearest_train_distance": 8.07414436340332,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_127.jpg",
+    "nearest_train_distance": 11.394145011901855,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_130.jpg",
+    "nearest_train_distance": 18.559892654418945,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_137.jpg",
+    "nearest_train_distance": 13.154670715332031,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_153.jpg",
+    "nearest_train_distance": 18.13869857788086,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_165.jpg",
+    "nearest_train_distance": 15.888245582580566,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_17.jpg",
+    "nearest_train_distance": 15.398862838745117,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_179.jpg",
+    "nearest_train_distance": 15.792350769042969,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_180.jpg",
+    "nearest_train_distance": 11.540140151977539,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_185.jpg",
+    "nearest_train_distance": 16.583742141723633,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_186.jpg",
+    "nearest_train_distance": 17.129426956176758,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_191.jpg",
+    "nearest_train_distance": 11.92306900024414,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_198.jpg",
+    "nearest_train_distance": 14.539958000183105,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_21.jpg",
+    "nearest_train_distance": 14.464667320251465,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_215.jpg",
+    "nearest_train_distance": 13.3486909866333,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_219.jpg",
+    "nearest_train_distance": 13.879591941833496,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_220.jpg",
+    "nearest_train_distance": 16.94801902770996,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_229.jpg",
+    "nearest_train_distance": 17.22565460205078,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_230.jpg",
+    "nearest_train_distance": 15.637109756469727,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_234.jpg",
+    "nearest_train_distance": 16.750438690185547,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_244.jpg",
+    "nearest_train_distance": 11.634997367858887,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_254.jpg",
+    "nearest_train_distance": 14.810931205749512,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_256.jpg",
+    "nearest_train_distance": 9.767228126525879,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_258.jpg",
+    "nearest_train_distance": 10.77228832244873,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_263.jpg",
+    "nearest_train_distance": 8.4624662399292,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_264.jpg",
+    "nearest_train_distance": 11.26300048828125,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_274.jpg",
+    "nearest_train_distance": 12.95374584197998,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_281.jpg",
+    "nearest_train_distance": 11.466014862060547,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_302.jpg",
+    "nearest_train_distance": 14.523015022277832,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_307.jpg",
+    "nearest_train_distance": 18.28866195678711,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_31.jpg",
+    "nearest_train_distance": 14.82093620300293,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_312.jpg",
+    "nearest_train_distance": 15.468927383422852,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_316.jpg",
+    "nearest_train_distance": 10.440781593322754,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_317.jpg",
+    "nearest_train_distance": 5.807110786437988,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_35.jpg",
+    "nearest_train_distance": 11.487454414367676,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_39.jpg",
+    "nearest_train_distance": 8.372703552246094,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_49.jpg",
+    "nearest_train_distance": 13.3030366897583,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_55.jpg",
+    "nearest_train_distance": 9.22679615020752,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_6.jpg",
+    "nearest_train_distance": 14.95565128326416,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_60.jpg",
+    "nearest_train_distance": 14.71628189086914,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_61.jpg",
+    "nearest_train_distance": 15.448436737060547,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_66.jpg",
+    "nearest_train_distance": 10.661090850830078,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_8.jpg",
+    "nearest_train_distance": 13.95212459564209,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_83.jpg",
+    "nearest_train_distance": 18.41439437866211,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_93.jpg",
+    "nearest_train_distance": 18.472335815429688,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "validation textile (unseen real)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_94.jpg",
+    "nearest_train_distance": 16.820552825927734,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_10.jpg",
+    "nearest_train_distance": 13.855649948120117,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_100.jpg",
+    "nearest_train_distance": 13.054795265197754,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_104.jpg",
+    "nearest_train_distance": 7.145394325256348,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_106.jpg",
+    "nearest_train_distance": 14.298158645629883,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_107.jpg",
+    "nearest_train_distance": 19.91844940185547,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_11.jpg",
+    "nearest_train_distance": 15.86572265625,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_113.jpg",
+    "nearest_train_distance": 15.581452369689941,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_116.jpg",
+    "nearest_train_distance": 12.03075885772705,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_118.jpg",
+    "nearest_train_distance": 12.465054512023926,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_119.jpg",
+    "nearest_train_distance": 10.815887451171875,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_121.jpg",
+    "nearest_train_distance": 21.108675003051758,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_124.jpg",
+    "nearest_train_distance": 14.837646484375,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_125.jpg",
+    "nearest_train_distance": 12.90178394317627,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_128.jpg",
+    "nearest_train_distance": 17.69762420654297,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_133.jpg",
+    "nearest_train_distance": 17.36371612548828,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_136.jpg",
+    "nearest_train_distance": 20.60692596435547,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_141.jpg",
+    "nearest_train_distance": 17.03101348876953,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_146.jpg",
+    "nearest_train_distance": 26.02852439880371,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_151.jpg",
+    "nearest_train_distance": 23.015167236328125,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_154.jpg",
+    "nearest_train_distance": 26.455184936523438,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_158.jpg",
+    "nearest_train_distance": 10.815887451171875,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_16.jpg",
+    "nearest_train_distance": 20.72539710998535,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_162.jpg",
+    "nearest_train_distance": 15.214181900024414,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_163.jpg",
+    "nearest_train_distance": 12.481087684631348,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_164.jpg",
+    "nearest_train_distance": 9.109550476074219,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_169.jpg",
+    "nearest_train_distance": 12.01357650756836,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_170.jpg",
+    "nearest_train_distance": 18.744869232177734,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_172.jpg",
+    "nearest_train_distance": 17.024276733398438,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_173.jpg",
+    "nearest_train_distance": 15.50596809387207,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_175.jpg",
+    "nearest_train_distance": 16.120601654052734,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_178.jpg",
+    "nearest_train_distance": 13.857590675354004,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_187.jpg",
+    "nearest_train_distance": 14.495795249938965,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_188.jpg",
+    "nearest_train_distance": 11.583460807800293,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_189.jpg",
+    "nearest_train_distance": 14.072356224060059,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_192.jpg",
+    "nearest_train_distance": 14.421065330505371,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_193.jpg",
+    "nearest_train_distance": 14.151105880737305,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_197.jpg",
+    "nearest_train_distance": 7.863728046417236,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_2.jpg",
+    "nearest_train_distance": 18.428712844848633,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_200.jpg",
+    "nearest_train_distance": 14.11396598815918,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_203.jpg",
+    "nearest_train_distance": 13.445660591125488,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_205.jpg",
+    "nearest_train_distance": 12.01357650756836,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_208.jpg",
+    "nearest_train_distance": 17.731645584106445,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_212.jpg",
+    "nearest_train_distance": 19.708223342895508,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_213.jpg",
+    "nearest_train_distance": 12.780228614807129,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_221.jpg",
+    "nearest_train_distance": 16.07782554626465,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_222.jpg",
+    "nearest_train_distance": 12.83790111541748,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_223.jpg",
+    "nearest_train_distance": 10.400181770324707,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_224.jpg",
+    "nearest_train_distance": 13.135758399963379,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_227.jpg",
+    "nearest_train_distance": 16.310075759887695,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_23.jpg",
+    "nearest_train_distance": 10.131624221801758,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_233.jpg",
+    "nearest_train_distance": 19.41597557067871,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_235.jpg",
+    "nearest_train_distance": 10.642760276794434,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_238.jpg",
+    "nearest_train_distance": 18.221059799194336,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_240.jpg",
+    "nearest_train_distance": 20.3068904876709,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_241.jpg",
+    "nearest_train_distance": 17.05845069885254,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_243.jpg",
+    "nearest_train_distance": 9.539658546447754,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_245.jpg",
+    "nearest_train_distance": 11.124261856079102,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_247.jpg",
+    "nearest_train_distance": 12.75084114074707,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_25.jpg",
+    "nearest_train_distance": 10.579257011413574,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_252.jpg",
+    "nearest_train_distance": 13.929892539978027,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_255.jpg",
+    "nearest_train_distance": 15.052206993103027,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_259.jpg",
+    "nearest_train_distance": 7.149491786956787,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_26.jpg",
+    "nearest_train_distance": 8.833889961242676,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_265.jpg",
+    "nearest_train_distance": 18.775175094604492,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_267.jpg",
+    "nearest_train_distance": 15.746681213378906,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_268.jpg",
+    "nearest_train_distance": 27.07276153564453,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_270.jpg",
+    "nearest_train_distance": 23.395191192626953,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_271.jpg",
+    "nearest_train_distance": 18.180625915527344,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_275.jpg",
+    "nearest_train_distance": 10.567474365234375,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_277.jpg",
+    "nearest_train_distance": 13.25025463104248,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_278.jpg",
+    "nearest_train_distance": 9.935249328613281,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_280.jpg",
+    "nearest_train_distance": 11.896727561950684,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_282.jpg",
+    "nearest_train_distance": 9.009756088256836,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_284.jpg",
+    "nearest_train_distance": 10.057522773742676,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_285.jpg",
+    "nearest_train_distance": 12.482000350952148,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_287.jpg",
+    "nearest_train_distance": 10.105463027954102,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_288.jpg",
+    "nearest_train_distance": 13.733976364135742,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_291.jpg",
+    "nearest_train_distance": 15.08790397644043,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_293.jpg",
+    "nearest_train_distance": 16.587188720703125,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_294.jpg",
+    "nearest_train_distance": 16.869892120361328,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_298.jpg",
+    "nearest_train_distance": 15.73591136932373,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_301.jpg",
+    "nearest_train_distance": 15.816686630249023,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_303.jpg",
+    "nearest_train_distance": 15.816686630249023,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_304.jpg",
+    "nearest_train_distance": 13.562251091003418,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_306.jpg",
+    "nearest_train_distance": 8.97662353515625,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_309.jpg",
+    "nearest_train_distance": 13.086650848388672,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_311.jpg",
+    "nearest_train_distance": 14.31584358215332,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_314.jpg",
+    "nearest_train_distance": 10.561084747314453,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_318.jpg",
+    "nearest_train_distance": 5.260979652404785,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_32.jpg",
+    "nearest_train_distance": 14.839280128479004,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_33.jpg",
+    "nearest_train_distance": 13.922417640686035,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_36.jpg",
+    "nearest_train_distance": 7.081318378448486,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_38.jpg",
+    "nearest_train_distance": 7.194641590118408,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_4.jpg",
+    "nearest_train_distance": 7.507481098175049,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_43.jpg",
+    "nearest_train_distance": 15.511591911315918,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_44.jpg",
+    "nearest_train_distance": 16.207950592041016,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_45.jpg",
+    "nearest_train_distance": 19.977848052978516,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_47.jpg",
+    "nearest_train_distance": 8.901899337768555,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_5.jpg",
+    "nearest_train_distance": 15.652322769165039,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_50.jpg",
+    "nearest_train_distance": 14.687363624572754,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_52.jpg",
+    "nearest_train_distance": 23.05300521850586,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_53.jpg",
+    "nearest_train_distance": 22.398178100585938,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_56.jpg",
+    "nearest_train_distance": 20.261381149291992,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_63.jpg",
+    "nearest_train_distance": 10.706531524658203,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_64.jpg",
+    "nearest_train_distance": 14.694781303405762,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_65.jpg",
+    "nearest_train_distance": 11.27302074432373,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_70.jpg",
+    "nearest_train_distance": 11.948631286621094,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_73.jpg",
+    "nearest_train_distance": 11.38691234588623,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_75.jpg",
+    "nearest_train_distance": 8.750977516174316,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_76.jpg",
+    "nearest_train_distance": 18.1405029296875,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_77.jpg",
+    "nearest_train_distance": 19.29401969909668,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_79.jpg",
+    "nearest_train_distance": 13.303171157836914,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_84.jpg",
+    "nearest_train_distance": 16.110660552978516,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_86.jpg",
+    "nearest_train_distance": 11.797738075256348,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_89.jpg",
+    "nearest_train_distance": 7.495436668395996,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_90.jpg",
+    "nearest_train_distance": 11.978113174438477,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_92.jpg",
+    "nearest_train_distance": 17.962568283081055,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_95.jpg",
+    "nearest_train_distance": 14.11396598815918,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_97.jpg",
+    "nearest_train_distance": 14.180407524108887,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "train textile (leave-one-out)",
+    "seed": null,
+    "image_id": "Textile Trash/Textile Trash_98.jpg",
+    "nearest_train_distance": 14.151105880737305,
+    "nearest_train_id": null,
+    "nearest_train_class": null,
+    "near_copy": null
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_000",
+    "nearest_train_distance": 9.341907501220703,
+    "nearest_train_id": "Glass/Glass_97.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_001",
+    "nearest_train_distance": 7.814569473266602,
+    "nearest_train_id": "Plastic/Plastic_857.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_002",
+    "nearest_train_distance": 13.062625885009766,
+    "nearest_train_id": "Metal/Metal_633.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_003",
+    "nearest_train_distance": 9.965460777282715,
+    "nearest_train_id": "Plastic/Plastic_481.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_004",
+    "nearest_train_distance": 12.45439624786377,
+    "nearest_train_id": "Cardboard/Cardboard_113.jpg",
+    "nearest_train_class": "Cardboard",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_005",
+    "nearest_train_distance": 11.00244426727295,
+    "nearest_train_id": "Plastic/Plastic_640.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_006",
+    "nearest_train_distance": 9.533183097839355,
+    "nearest_train_id": "Glass/Glass_222.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_007",
+    "nearest_train_distance": 10.760711669921875,
+    "nearest_train_id": "Glass/Glass_329.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_008",
+    "nearest_train_distance": 10.177733421325684,
+    "nearest_train_id": "Metal/Metal_419.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_009",
+    "nearest_train_distance": 12.761832237243652,
+    "nearest_train_id": "Metal/Metal_430.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_010",
+    "nearest_train_distance": 10.14494800567627,
+    "nearest_train_id": "Glass/Glass_96.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_011",
+    "nearest_train_distance": 10.033185958862305,
+    "nearest_train_id": "Plastic/Plastic_897.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_012",
+    "nearest_train_distance": 8.783464431762695,
+    "nearest_train_id": "Plastic/Plastic_875.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_013",
+    "nearest_train_distance": 10.11862564086914,
+    "nearest_train_id": "Glass/Glass_390.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_014",
+    "nearest_train_distance": 12.539994239807129,
+    "nearest_train_id": "Metal/Metal_371.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_015",
+    "nearest_train_distance": 9.037967681884766,
+    "nearest_train_id": "Plastic/Plastic_424.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_016",
+    "nearest_train_distance": 10.02170467376709,
+    "nearest_train_id": "Metal/Metal_447.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_017",
+    "nearest_train_distance": 10.93338394165039,
+    "nearest_train_id": "Vegetation/Vegetation_186.jpg",
+    "nearest_train_class": "Vegetation",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_018",
+    "nearest_train_distance": 7.042065620422363,
+    "nearest_train_id": "Glass/Glass_147.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_019",
+    "nearest_train_distance": 7.531892776489258,
+    "nearest_train_id": "Miscellaneous Trash/Miscellaneous Trash_84.jpg",
+    "nearest_train_class": "Miscellaneous Trash",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_020",
+    "nearest_train_distance": 11.089000701904297,
+    "nearest_train_id": "Glass/Glass_17.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_021",
+    "nearest_train_distance": 9.525846481323242,
+    "nearest_train_id": "Glass/Glass_329.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_022",
+    "nearest_train_distance": 10.445350646972656,
+    "nearest_train_id": "Metal/Metal_447.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_023",
+    "nearest_train_distance": 9.018539428710938,
+    "nearest_train_id": "Glass/Glass_96.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_024",
+    "nearest_train_distance": 10.409963607788086,
+    "nearest_train_id": "Miscellaneous Trash/Miscellaneous Trash_373.jpg",
+    "nearest_train_class": "Miscellaneous Trash",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_025",
+    "nearest_train_distance": 10.044770240783691,
+    "nearest_train_id": "Glass/Glass_326.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_026",
+    "nearest_train_distance": 7.3345537185668945,
+    "nearest_train_id": "Plastic/Plastic_783.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_027",
+    "nearest_train_distance": 6.333762168884277,
+    "nearest_train_id": "Plastic/Plastic_461.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_028",
+    "nearest_train_distance": 11.50830364227295,
+    "nearest_train_id": "Metal/Metal_473.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_029",
+    "nearest_train_distance": 10.329275131225586,
+    "nearest_train_id": "Metal/Metal_498.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_030",
+    "nearest_train_distance": 10.508790016174316,
+    "nearest_train_id": "Glass/Glass_35.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_031",
+    "nearest_train_distance": 6.432314395904541,
+    "nearest_train_id": "Glass/Glass_144.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_032",
+    "nearest_train_distance": 16.758676528930664,
+    "nearest_train_id": "Metal/Metal_607.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_033",
+    "nearest_train_distance": 7.051433086395264,
+    "nearest_train_id": "Glass/Glass_142.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_034",
+    "nearest_train_distance": 7.792203426361084,
+    "nearest_train_id": "Glass/Glass_329.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_035",
+    "nearest_train_distance": 9.297897338867188,
+    "nearest_train_id": "Glass/Glass_96.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_036",
+    "nearest_train_distance": 11.391304016113281,
+    "nearest_train_id": "Paper/Paper_163.jpg",
+    "nearest_train_class": "Paper",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_037",
+    "nearest_train_distance": 9.291600227355957,
+    "nearest_train_id": "Glass/Glass_330.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_038",
+    "nearest_train_distance": 9.644401550292969,
+    "nearest_train_id": "Metal/Metal_584.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_039",
+    "nearest_train_distance": 11.598736763000488,
+    "nearest_train_id": "Metal/Metal_430.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_040",
+    "nearest_train_distance": 7.388460636138916,
+    "nearest_train_id": "Plastic/Plastic_807.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_041",
+    "nearest_train_distance": 10.5472412109375,
+    "nearest_train_id": "Metal/Metal_29.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_042",
+    "nearest_train_distance": 8.381669998168945,
+    "nearest_train_id": "Glass/Glass_147.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_043",
+    "nearest_train_distance": 8.505231857299805,
+    "nearest_train_id": "Plastic/Plastic_831.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_044",
+    "nearest_train_distance": 15.331902503967285,
+    "nearest_train_id": "Miscellaneous Trash/Miscellaneous Trash_345.jpg",
+    "nearest_train_class": "Miscellaneous Trash",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_045",
+    "nearest_train_distance": 10.613191604614258,
+    "nearest_train_id": "Paper/Paper_426.jpg",
+    "nearest_train_class": "Paper",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_046",
+    "nearest_train_distance": 9.401122093200684,
+    "nearest_train_id": "Vegetation/Vegetation_185.jpg",
+    "nearest_train_class": "Vegetation",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_047",
+    "nearest_train_distance": 12.430517196655273,
+    "nearest_train_id": "Metal/Metal_631.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_048",
+    "nearest_train_distance": 11.470965385437012,
+    "nearest_train_id": "Glass/Glass_73.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_049",
+    "nearest_train_distance": 9.475727081298828,
+    "nearest_train_id": "Plastic/Plastic_492.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_050",
+    "nearest_train_distance": 11.843480110168457,
+    "nearest_train_id": "Cardboard/Cardboard_153.jpg",
+    "nearest_train_class": "Cardboard",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_051",
+    "nearest_train_distance": 9.043585777282715,
+    "nearest_train_id": "Plastic/Plastic_351.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_052",
+    "nearest_train_distance": 7.630733489990234,
+    "nearest_train_id": "Plastic/Plastic_239.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_053",
+    "nearest_train_distance": 10.878686904907227,
+    "nearest_train_id": "Metal/Metal_486.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_054",
+    "nearest_train_distance": 13.175130844116211,
+    "nearest_train_id": "Plastic/Plastic_711.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_055",
+    "nearest_train_distance": 8.44478988647461,
+    "nearest_train_id": "Glass/Glass_96.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_056",
+    "nearest_train_distance": 9.221590042114258,
+    "nearest_train_id": "Metal/Metal_270.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_057",
+    "nearest_train_distance": 9.12997055053711,
+    "nearest_train_id": "Glass/Glass_329.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_058",
+    "nearest_train_distance": 9.695963859558105,
+    "nearest_train_id": "Plastic/Plastic_239.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_059",
+    "nearest_train_distance": 7.8032402992248535,
+    "nearest_train_id": "Glass/Glass_96.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_060",
+    "nearest_train_distance": 11.05273723602295,
+    "nearest_train_id": "Metal/Metal_320.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_061",
+    "nearest_train_distance": 11.123059272766113,
+    "nearest_train_id": "Glass/Glass_59.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_062",
+    "nearest_train_distance": 8.264938354492188,
+    "nearest_train_id": "Metal/Metal_419.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_063",
+    "nearest_train_distance": 8.371063232421875,
+    "nearest_train_id": "Glass/Glass_303.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_064",
+    "nearest_train_distance": 9.692131996154785,
+    "nearest_train_id": "Vegetation/Vegetation_206.jpg",
+    "nearest_train_class": "Vegetation",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_065",
+    "nearest_train_distance": 8.806241989135742,
+    "nearest_train_id": "Plastic/Plastic_783.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_066",
+    "nearest_train_distance": 11.371556282043457,
+    "nearest_train_id": "Metal/Metal_430.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_067",
+    "nearest_train_distance": 9.79676342010498,
+    "nearest_train_id": "Metal/Metal_587.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_068",
+    "nearest_train_distance": 10.862815856933594,
+    "nearest_train_id": "Glass/Glass_96.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_069",
+    "nearest_train_distance": 10.18435001373291,
+    "nearest_train_id": "Metal/Metal_351.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_070",
+    "nearest_train_distance": 7.500985622406006,
+    "nearest_train_id": "Glass/Glass_96.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_071",
+    "nearest_train_distance": 11.072057723999023,
+    "nearest_train_id": "Vegetation/Vegetation_196.jpg",
+    "nearest_train_class": "Vegetation",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_072",
+    "nearest_train_distance": 9.433820724487305,
+    "nearest_train_id": "Cardboard/Cardboard_17.jpg",
+    "nearest_train_class": "Cardboard",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_073",
+    "nearest_train_distance": 8.289484024047852,
+    "nearest_train_id": "Plastic/Plastic_880.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_074",
+    "nearest_train_distance": 7.567259311676025,
+    "nearest_train_id": "Glass/Glass_314.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_075",
+    "nearest_train_distance": 13.812361717224121,
+    "nearest_train_id": "Paper/Paper_163.jpg",
+    "nearest_train_class": "Paper",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_076",
+    "nearest_train_distance": 9.846234321594238,
+    "nearest_train_id": "Glass/Glass_328.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_077",
+    "nearest_train_distance": 7.887028217315674,
+    "nearest_train_id": "Glass/Glass_96.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_078",
+    "nearest_train_distance": 10.031083106994629,
+    "nearest_train_id": "Paper/Paper_386.jpg",
+    "nearest_train_class": "Paper",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_079",
+    "nearest_train_distance": 10.466383934020996,
+    "nearest_train_id": "Plastic/Plastic_461.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_080",
+    "nearest_train_distance": 9.872185707092285,
+    "nearest_train_id": "Paper/Paper_168.jpg",
+    "nearest_train_class": "Paper",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_081",
+    "nearest_train_distance": 6.279337406158447,
+    "nearest_train_id": "Metal/Metal_715.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_082",
+    "nearest_train_distance": 10.379030227661133,
+    "nearest_train_id": "Metal/Metal_351.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_083",
+    "nearest_train_distance": 11.353991508483887,
+    "nearest_train_id": "Metal/Metal_275.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_084",
+    "nearest_train_distance": 10.746845245361328,
+    "nearest_train_id": "Glass/Glass_260.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_085",
+    "nearest_train_distance": 8.54706859588623,
+    "nearest_train_id": "Glass/Glass_147.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_086",
+    "nearest_train_distance": 8.050065040588379,
+    "nearest_train_id": "Metal/Metal_270.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_087",
+    "nearest_train_distance": 11.351181030273438,
+    "nearest_train_id": "Metal/Metal_638.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_088",
+    "nearest_train_distance": 13.10531997680664,
+    "nearest_train_id": "Metal/Metal_436.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_089",
+    "nearest_train_distance": 10.253154754638672,
+    "nearest_train_id": "Metal/Metal_473.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_090",
+    "nearest_train_distance": 8.308680534362793,
+    "nearest_train_id": "Metal/Metal_628.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_091",
+    "nearest_train_distance": 9.996294021606445,
+    "nearest_train_id": "Food Organics/Food Organics_282.jpg",
+    "nearest_train_class": "Food Organics",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_092",
+    "nearest_train_distance": 8.66340446472168,
+    "nearest_train_id": "Plastic/Plastic_424.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_093",
+    "nearest_train_distance": 10.504021644592285,
+    "nearest_train_id": "Glass/Glass_281.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_094",
+    "nearest_train_distance": 10.571821212768555,
+    "nearest_train_id": "Metal/Metal_535.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_095",
+    "nearest_train_distance": 8.862738609313965,
+    "nearest_train_id": "Glass/Glass_281.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_096",
+    "nearest_train_distance": 5.791322708129883,
+    "nearest_train_id": "Glass/Glass_174.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": true
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_097",
+    "nearest_train_distance": 10.502669334411621,
+    "nearest_train_id": "Metal/Metal_486.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_098",
+    "nearest_train_distance": 8.603104591369629,
+    "nearest_train_id": "Paper/Paper_5.jpg",
+    "nearest_train_class": "Paper",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_099",
+    "nearest_train_distance": 5.660395622253418,
+    "nearest_train_id": "Plastic/Plastic_798.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": true
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_100",
+    "nearest_train_distance": 11.35502815246582,
+    "nearest_train_id": "Paper/Paper_426.jpg",
+    "nearest_train_class": "Paper",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_101",
+    "nearest_train_distance": 10.91967487335205,
+    "nearest_train_id": "Metal/Metal_473.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_102",
+    "nearest_train_distance": 13.166254997253418,
+    "nearest_train_id": "Glass/Glass_17.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_103",
+    "nearest_train_distance": 10.090455055236816,
+    "nearest_train_id": "Metal/Metal_471.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_104",
+    "nearest_train_distance": 10.072469711303711,
+    "nearest_train_id": "Cardboard/Cardboard_277.jpg",
+    "nearest_train_class": "Cardboard",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_105",
+    "nearest_train_distance": 7.030577659606934,
+    "nearest_train_id": "Plastic/Plastic_879.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_106",
+    "nearest_train_distance": 9.390321731567383,
+    "nearest_train_id": "Plastic/Plastic_895.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_107",
+    "nearest_train_distance": 11.674922943115234,
+    "nearest_train_id": "Metal/Metal_419.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_108",
+    "nearest_train_distance": 9.860180854797363,
+    "nearest_train_id": "Plastic/Plastic_869.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_109",
+    "nearest_train_distance": 8.248030662536621,
+    "nearest_train_id": "Plastic/Plastic_815.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_110",
+    "nearest_train_distance": 12.915311813354492,
+    "nearest_train_id": "Metal/Metal_176.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_111",
+    "nearest_train_distance": 9.912961959838867,
+    "nearest_train_id": "Metal/Metal_419.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_112",
+    "nearest_train_distance": 10.551194190979004,
+    "nearest_train_id": "Metal/Metal_419.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_113",
+    "nearest_train_distance": 10.215333938598633,
+    "nearest_train_id": "Plastic/Plastic_424.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_114",
+    "nearest_train_distance": 10.498261451721191,
+    "nearest_train_id": "Vegetation/Vegetation_196.jpg",
+    "nearest_train_class": "Vegetation",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_115",
+    "nearest_train_distance": 9.504115104675293,
+    "nearest_train_id": "Glass/Glass_356.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_116",
+    "nearest_train_distance": 9.767003059387207,
+    "nearest_train_id": "Plastic/Plastic_475.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_117",
+    "nearest_train_distance": 10.532638549804688,
+    "nearest_train_id": "Miscellaneous Trash/Miscellaneous Trash_84.jpg",
+    "nearest_train_class": "Miscellaneous Trash",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_118",
+    "nearest_train_distance": 12.737069129943848,
+    "nearest_train_id": "Metal/Metal_522.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 0",
+    "seed": 0.0,
+    "image_id": "generated/cvae_seed0/textile_119",
+    "nearest_train_distance": 7.816906452178955,
+    "nearest_train_id": "Glass/Glass_321.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_000",
+    "nearest_train_distance": 13.256795883178711,
+    "nearest_train_id": "Metal/Metal_382.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_001",
+    "nearest_train_distance": 6.53246545791626,
+    "nearest_train_id": "Glass/Glass_326.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_002",
+    "nearest_train_distance": 8.557613372802734,
+    "nearest_train_id": "Plastic/Plastic_528.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_003",
+    "nearest_train_distance": 6.166886806488037,
+    "nearest_train_id": "Plastic/Plastic_798.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_004",
+    "nearest_train_distance": 13.112834930419922,
+    "nearest_train_id": "Plastic/Plastic_555.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_005",
+    "nearest_train_distance": 11.172906875610352,
+    "nearest_train_id": "Glass/Glass_108.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_006",
+    "nearest_train_distance": 11.088338851928711,
+    "nearest_train_id": "Glass/Glass_280.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_007",
+    "nearest_train_distance": 8.090506553649902,
+    "nearest_train_id": "Glass/Glass_356.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_008",
+    "nearest_train_distance": 8.38968276977539,
+    "nearest_train_id": "Glass/Glass_229.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_009",
+    "nearest_train_distance": 11.00903606414795,
+    "nearest_train_id": "Glass/Glass_328.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_010",
+    "nearest_train_distance": 8.657859802246094,
+    "nearest_train_id": "Glass/Glass_96.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_011",
+    "nearest_train_distance": 8.688611030578613,
+    "nearest_train_id": "Glass/Glass_281.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_012",
+    "nearest_train_distance": 14.718463897705078,
+    "nearest_train_id": "Metal/Metal_417.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_013",
+    "nearest_train_distance": 8.758787155151367,
+    "nearest_train_id": "Glass/Glass_356.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_014",
+    "nearest_train_distance": 8.39915943145752,
+    "nearest_train_id": "Glass/Glass_326.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_015",
+    "nearest_train_distance": 8.745306015014648,
+    "nearest_train_id": "Miscellaneous Trash/Miscellaneous Trash_373.jpg",
+    "nearest_train_class": "Miscellaneous Trash",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_016",
+    "nearest_train_distance": 9.262006759643555,
+    "nearest_train_id": "Glass/Glass_356.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_017",
+    "nearest_train_distance": 7.531988143920898,
+    "nearest_train_id": "Plastic/Plastic_798.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_018",
+    "nearest_train_distance": 9.760644912719727,
+    "nearest_train_id": "Glass/Glass_99.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_019",
+    "nearest_train_distance": 9.601333618164062,
+    "nearest_train_id": "Metal/Metal_471.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_020",
+    "nearest_train_distance": 7.007593631744385,
+    "nearest_train_id": "Glass/Glass_314.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_021",
+    "nearest_train_distance": 10.037613868713379,
+    "nearest_train_id": "Miscellaneous Trash/Miscellaneous Trash_354.jpg",
+    "nearest_train_class": "Miscellaneous Trash",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_022",
+    "nearest_train_distance": 8.46216869354248,
+    "nearest_train_id": "Metal/Metal_271.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_023",
+    "nearest_train_distance": 9.50115966796875,
+    "nearest_train_id": "Glass/Glass_206.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_024",
+    "nearest_train_distance": 9.778738975524902,
+    "nearest_train_id": "Plastic/Plastic_514.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_025",
+    "nearest_train_distance": 6.687860012054443,
+    "nearest_train_id": "Plastic/Plastic_807.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_026",
+    "nearest_train_distance": 9.546538352966309,
+    "nearest_train_id": "Plastic/Plastic_448.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_027",
+    "nearest_train_distance": 9.221501350402832,
+    "nearest_train_id": "Glass/Glass_177.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_028",
+    "nearest_train_distance": 10.702221870422363,
+    "nearest_train_id": "Metal/Metal_631.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_029",
+    "nearest_train_distance": 9.119983673095703,
+    "nearest_train_id": "Plastic/Plastic_783.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_030",
+    "nearest_train_distance": 8.136007308959961,
+    "nearest_train_id": "Glass/Glass_165.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_031",
+    "nearest_train_distance": 7.066405296325684,
+    "nearest_train_id": "Metal/Metal_270.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_032",
+    "nearest_train_distance": 10.683758735656738,
+    "nearest_train_id": "Cardboard/Cardboard_421.jpg",
+    "nearest_train_class": "Cardboard",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_033",
+    "nearest_train_distance": 7.652726650238037,
+    "nearest_train_id": "Glass/Glass_280.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_034",
+    "nearest_train_distance": 7.273551940917969,
+    "nearest_train_id": "Plastic/Plastic_857.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_035",
+    "nearest_train_distance": 8.63746452331543,
+    "nearest_train_id": "Glass/Glass_326.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_036",
+    "nearest_train_distance": 8.814396858215332,
+    "nearest_train_id": "Metal/Metal_348.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_037",
+    "nearest_train_distance": 12.423990249633789,
+    "nearest_train_id": "Metal/Metal_629.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_038",
+    "nearest_train_distance": 8.837187767028809,
+    "nearest_train_id": "Glass/Glass_84.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_039",
+    "nearest_train_distance": 7.903888702392578,
+    "nearest_train_id": "Glass/Glass_306.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_040",
+    "nearest_train_distance": 10.599019050598145,
+    "nearest_train_id": "Glass/Glass_282.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_041",
+    "nearest_train_distance": 14.004973411560059,
+    "nearest_train_id": "Plastic/Plastic_532.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_042",
+    "nearest_train_distance": 7.575185298919678,
+    "nearest_train_id": "Glass/Glass_217.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_043",
+    "nearest_train_distance": 13.698671340942383,
+    "nearest_train_id": "Vegetation/Vegetation_362.jpg",
+    "nearest_train_class": "Vegetation",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_044",
+    "nearest_train_distance": 9.735599517822266,
+    "nearest_train_id": "Glass/Glass_230.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_045",
+    "nearest_train_distance": 12.149704933166504,
+    "nearest_train_id": "Plastic/Plastic_336.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_046",
+    "nearest_train_distance": 11.512554168701172,
+    "nearest_train_id": "Glass/Glass_328.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_047",
+    "nearest_train_distance": 6.174182891845703,
+    "nearest_train_id": "Glass/Glass_306.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_048",
+    "nearest_train_distance": 10.986427307128906,
+    "nearest_train_id": "Plastic/Plastic_702.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_049",
+    "nearest_train_distance": 10.176013946533203,
+    "nearest_train_id": "Glass/Glass_59.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_050",
+    "nearest_train_distance": 8.108024597167969,
+    "nearest_train_id": "Glass/Glass_159.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_051",
+    "nearest_train_distance": 7.2067461013793945,
+    "nearest_train_id": "Metal/Metal_553.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_052",
+    "nearest_train_distance": 10.355838775634766,
+    "nearest_train_id": "Metal/Metal_274.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_053",
+    "nearest_train_distance": 9.744230270385742,
+    "nearest_train_id": "Metal/Metal_169.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_054",
+    "nearest_train_distance": 14.38675308227539,
+    "nearest_train_id": "Plastic/Plastic_570.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_055",
+    "nearest_train_distance": 6.0436553955078125,
+    "nearest_train_id": "Glass/Glass_157.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_056",
+    "nearest_train_distance": 9.379911422729492,
+    "nearest_train_id": "Plastic/Plastic_422.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_057",
+    "nearest_train_distance": 8.05573558807373,
+    "nearest_train_id": "Glass/Glass_163.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_058",
+    "nearest_train_distance": 10.136115074157715,
+    "nearest_train_id": "Miscellaneous Trash/Miscellaneous Trash_84.jpg",
+    "nearest_train_class": "Miscellaneous Trash",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_059",
+    "nearest_train_distance": 7.949545383453369,
+    "nearest_train_id": "Glass/Glass_126.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_060",
+    "nearest_train_distance": 10.113386154174805,
+    "nearest_train_id": "Glass/Glass_96.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_061",
+    "nearest_train_distance": 6.927552223205566,
+    "nearest_train_id": "Plastic/Plastic_426.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_062",
+    "nearest_train_distance": 7.929750442504883,
+    "nearest_train_id": "Plastic/Plastic_895.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_063",
+    "nearest_train_distance": 11.84890079498291,
+    "nearest_train_id": "Metal/Metal_382.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_064",
+    "nearest_train_distance": 8.848150253295898,
+    "nearest_train_id": "Plastic/Plastic_119.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_065",
+    "nearest_train_distance": 8.907819747924805,
+    "nearest_train_id": "Glass/Glass_105.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_066",
+    "nearest_train_distance": 9.372077941894531,
+    "nearest_train_id": "Metal/Metal_520.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_067",
+    "nearest_train_distance": 8.402395248413086,
+    "nearest_train_id": "Glass/Glass_307.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_068",
+    "nearest_train_distance": 12.02319622039795,
+    "nearest_train_id": "Metal/Metal_371.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_069",
+    "nearest_train_distance": 12.493997573852539,
+    "nearest_train_id": "Glass/Glass_308.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_070",
+    "nearest_train_distance": 6.562829971313477,
+    "nearest_train_id": "Metal/Metal_452.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_071",
+    "nearest_train_distance": 11.893217086791992,
+    "nearest_train_id": "Metal/Metal_430.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_072",
+    "nearest_train_distance": 8.685091972351074,
+    "nearest_train_id": "Glass/Glass_280.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_073",
+    "nearest_train_distance": 9.02556324005127,
+    "nearest_train_id": "Miscellaneous Trash/Miscellaneous Trash_417.jpg",
+    "nearest_train_class": "Miscellaneous Trash",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_074",
+    "nearest_train_distance": 12.11672592163086,
+    "nearest_train_id": "Metal/Metal_415.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_075",
+    "nearest_train_distance": 12.972647666931152,
+    "nearest_train_id": "Cardboard/Cardboard_113.jpg",
+    "nearest_train_class": "Cardboard",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_076",
+    "nearest_train_distance": 8.869634628295898,
+    "nearest_train_id": "Glass/Glass_230.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_077",
+    "nearest_train_distance": 9.022758483886719,
+    "nearest_train_id": "Glass/Glass_84.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_078",
+    "nearest_train_distance": 9.271467208862305,
+    "nearest_train_id": "Glass/Glass_356.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_079",
+    "nearest_train_distance": 9.043780326843262,
+    "nearest_train_id": "Glass/Glass_267.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_080",
+    "nearest_train_distance": 9.124046325683594,
+    "nearest_train_id": "Glass/Glass_97.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_081",
+    "nearest_train_distance": 8.99781322479248,
+    "nearest_train_id": "Glass/Glass_356.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_082",
+    "nearest_train_distance": 11.117658615112305,
+    "nearest_train_id": "Textile Trash/Textile Trash_75.jpg",
+    "nearest_train_class": "Textile Trash",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_083",
+    "nearest_train_distance": 11.989421844482422,
+    "nearest_train_id": "Metal/Metal_535.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_084",
+    "nearest_train_distance": 8.102883338928223,
+    "nearest_train_id": "Glass/Glass_219.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_085",
+    "nearest_train_distance": 10.09822940826416,
+    "nearest_train_id": "Metal/Metal_447.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_086",
+    "nearest_train_distance": 6.708497524261475,
+    "nearest_train_id": "Glass/Glass_96.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_087",
+    "nearest_train_distance": 9.376021385192871,
+    "nearest_train_id": "Glass/Glass_111.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_088",
+    "nearest_train_distance": 10.2007474899292,
+    "nearest_train_id": "Plastic/Plastic_641.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_089",
+    "nearest_train_distance": 10.421028137207031,
+    "nearest_train_id": "Miscellaneous Trash/Miscellaneous Trash_67.jpg",
+    "nearest_train_class": "Miscellaneous Trash",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_090",
+    "nearest_train_distance": 10.522462844848633,
+    "nearest_train_id": "Glass/Glass_356.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_091",
+    "nearest_train_distance": 11.690805435180664,
+    "nearest_train_id": "Metal/Metal_629.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_092",
+    "nearest_train_distance": 7.915367603302002,
+    "nearest_train_id": "Glass/Glass_155.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_093",
+    "nearest_train_distance": 9.356982231140137,
+    "nearest_train_id": "Metal/Metal_348.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_094",
+    "nearest_train_distance": 9.894719123840332,
+    "nearest_train_id": "Metal/Metal_165.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_095",
+    "nearest_train_distance": 10.81606388092041,
+    "nearest_train_id": "Plastic/Plastic_453.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_096",
+    "nearest_train_distance": 9.748323440551758,
+    "nearest_train_id": "Glass/Glass_229.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_097",
+    "nearest_train_distance": 10.252141952514648,
+    "nearest_train_id": "Plastic/Plastic_463.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_098",
+    "nearest_train_distance": 11.481587409973145,
+    "nearest_train_id": "Metal/Metal_629.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_099",
+    "nearest_train_distance": 8.309432983398438,
+    "nearest_train_id": "Glass/Glass_261.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_100",
+    "nearest_train_distance": 10.388498306274414,
+    "nearest_train_id": "Plastic/Plastic_351.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_101",
+    "nearest_train_distance": 12.163070678710938,
+    "nearest_train_id": "Metal/Metal_382.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_102",
+    "nearest_train_distance": 10.098067283630371,
+    "nearest_train_id": "Metal/Metal_551.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_103",
+    "nearest_train_distance": 6.939149856567383,
+    "nearest_train_id": "Glass/Glass_321.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_104",
+    "nearest_train_distance": 13.390869140625,
+    "nearest_train_id": "Metal/Metal_158.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_105",
+    "nearest_train_distance": 8.128018379211426,
+    "nearest_train_id": "Glass/Glass_324.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_106",
+    "nearest_train_distance": 12.405130386352539,
+    "nearest_train_id": "Metal/Metal_6.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_107",
+    "nearest_train_distance": 11.352856636047363,
+    "nearest_train_id": "Plastic/Plastic_322.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_108",
+    "nearest_train_distance": 11.379011154174805,
+    "nearest_train_id": "Metal/Metal_350.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_109",
+    "nearest_train_distance": 8.987895965576172,
+    "nearest_train_id": "Glass/Glass_283.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_110",
+    "nearest_train_distance": 13.19021224975586,
+    "nearest_train_id": "Metal/Metal_366.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_111",
+    "nearest_train_distance": 10.577922821044922,
+    "nearest_train_id": "Metal/Metal_522.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_112",
+    "nearest_train_distance": 8.999119758605957,
+    "nearest_train_id": "Glass/Glass_97.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_113",
+    "nearest_train_distance": 7.933518886566162,
+    "nearest_train_id": "Glass/Glass_229.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_114",
+    "nearest_train_distance": 8.731802940368652,
+    "nearest_train_id": "Glass/Glass_326.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_115",
+    "nearest_train_distance": 14.295295715332031,
+    "nearest_train_id": "Food Organics/Food Organics_185.jpg",
+    "nearest_train_class": "Food Organics",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_116",
+    "nearest_train_distance": 10.318528175354004,
+    "nearest_train_id": "Glass/Glass_321.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_117",
+    "nearest_train_distance": 10.428362846374512,
+    "nearest_train_id": "Metal/Metal_382.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_118",
+    "nearest_train_distance": 8.550898551940918,
+    "nearest_train_id": "Miscellaneous Trash/Miscellaneous Trash_222.jpg",
+    "nearest_train_class": "Miscellaneous Trash",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 1",
+    "seed": 1.0,
+    "image_id": "generated/cvae_seed1/textile_119",
+    "nearest_train_distance": 8.86495304107666,
+    "nearest_train_id": "Glass/Glass_84.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_000",
+    "nearest_train_distance": 13.24671459197998,
+    "nearest_train_id": "Glass/Glass_217.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_001",
+    "nearest_train_distance": 6.9328508377075195,
+    "nearest_train_id": "Plastic/Plastic_118.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_002",
+    "nearest_train_distance": 11.335640907287598,
+    "nearest_train_id": "Vegetation/Vegetation_196.jpg",
+    "nearest_train_class": "Vegetation",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_003",
+    "nearest_train_distance": 12.253011703491211,
+    "nearest_train_id": "Metal/Metal_366.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_004",
+    "nearest_train_distance": 10.17763614654541,
+    "nearest_train_id": "Glass/Glass_147.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_005",
+    "nearest_train_distance": 8.04727840423584,
+    "nearest_train_id": "Glass/Glass_96.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_006",
+    "nearest_train_distance": 9.567517280578613,
+    "nearest_train_id": "Glass/Glass_280.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_007",
+    "nearest_train_distance": 10.782883644104004,
+    "nearest_train_id": "Vegetation/Vegetation_345.jpg",
+    "nearest_train_class": "Vegetation",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_008",
+    "nearest_train_distance": 11.649815559387207,
+    "nearest_train_id": "Miscellaneous Trash/Miscellaneous Trash_163.jpg",
+    "nearest_train_class": "Miscellaneous Trash",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_009",
+    "nearest_train_distance": 13.293136596679688,
+    "nearest_train_id": "Plastic/Plastic_37.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_010",
+    "nearest_train_distance": 13.993987083435059,
+    "nearest_train_id": "Metal/Metal_470.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_011",
+    "nearest_train_distance": 7.878785610198975,
+    "nearest_train_id": "Glass/Glass_162.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_012",
+    "nearest_train_distance": 9.082871437072754,
+    "nearest_train_id": "Food Organics/Food Organics_24.jpg",
+    "nearest_train_class": "Food Organics",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_013",
+    "nearest_train_distance": 8.693917274475098,
+    "nearest_train_id": "Glass/Glass_325.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_014",
+    "nearest_train_distance": 9.680295944213867,
+    "nearest_train_id": "Metal/Metal_347.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_015",
+    "nearest_train_distance": 12.109975814819336,
+    "nearest_train_id": "Paper/Paper_89.jpg",
+    "nearest_train_class": "Paper",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_016",
+    "nearest_train_distance": 8.304243087768555,
+    "nearest_train_id": "Metal/Metal_529.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_017",
+    "nearest_train_distance": 11.590272903442383,
+    "nearest_train_id": "Plastic/Plastic_448.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_018",
+    "nearest_train_distance": 10.75002384185791,
+    "nearest_train_id": "Plastic/Plastic_321.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_019",
+    "nearest_train_distance": 8.608101844787598,
+    "nearest_train_id": "Plastic/Plastic_895.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_020",
+    "nearest_train_distance": 9.734999656677246,
+    "nearest_train_id": "Miscellaneous Trash/Miscellaneous Trash_408.jpg",
+    "nearest_train_class": "Miscellaneous Trash",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_021",
+    "nearest_train_distance": 8.386760711669922,
+    "nearest_train_id": "Glass/Glass_282.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_022",
+    "nearest_train_distance": 11.36141586303711,
+    "nearest_train_id": "Plastic/Plastic_862.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_023",
+    "nearest_train_distance": 8.713869094848633,
+    "nearest_train_id": "Glass/Glass_330.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_024",
+    "nearest_train_distance": 8.227052688598633,
+    "nearest_train_id": "Plastic/Plastic_895.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_025",
+    "nearest_train_distance": 10.61982250213623,
+    "nearest_train_id": "Glass/Glass_59.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_026",
+    "nearest_train_distance": 7.308117866516113,
+    "nearest_train_id": "Metal/Metal_597.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_027",
+    "nearest_train_distance": 9.628385543823242,
+    "nearest_train_id": "Plastic/Plastic_880.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_028",
+    "nearest_train_distance": 9.879511833190918,
+    "nearest_train_id": "Glass/Glass_59.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_029",
+    "nearest_train_distance": 10.791094779968262,
+    "nearest_train_id": "Glass/Glass_59.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_030",
+    "nearest_train_distance": 9.940984725952148,
+    "nearest_train_id": "Glass/Glass_261.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_031",
+    "nearest_train_distance": 9.181172370910645,
+    "nearest_train_id": "Miscellaneous Trash/Miscellaneous Trash_89.jpg",
+    "nearest_train_class": "Miscellaneous Trash",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_032",
+    "nearest_train_distance": 14.149992942810059,
+    "nearest_train_id": "Metal/Metal_470.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_033",
+    "nearest_train_distance": 7.922230243682861,
+    "nearest_train_id": "Metal/Metal_528.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_034",
+    "nearest_train_distance": 10.154545783996582,
+    "nearest_train_id": "Metal/Metal_535.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_035",
+    "nearest_train_distance": 7.293148517608643,
+    "nearest_train_id": "Glass/Glass_326.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_036",
+    "nearest_train_distance": 8.931337356567383,
+    "nearest_train_id": "Miscellaneous Trash/Miscellaneous Trash_434.jpg",
+    "nearest_train_class": "Miscellaneous Trash",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_037",
+    "nearest_train_distance": 10.087750434875488,
+    "nearest_train_id": "Food Organics/Food Organics_390.jpg",
+    "nearest_train_class": "Food Organics",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_038",
+    "nearest_train_distance": 11.28255558013916,
+    "nearest_train_id": "Plastic/Plastic_827.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_039",
+    "nearest_train_distance": 8.354233741760254,
+    "nearest_train_id": "Glass/Glass_111.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_040",
+    "nearest_train_distance": 8.096315383911133,
+    "nearest_train_id": "Glass/Glass_216.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_041",
+    "nearest_train_distance": 7.797410011291504,
+    "nearest_train_id": "Plastic/Plastic_782.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_042",
+    "nearest_train_distance": 10.86987590789795,
+    "nearest_train_id": "Glass/Glass_126.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_043",
+    "nearest_train_distance": 8.64681339263916,
+    "nearest_train_id": "Glass/Glass_258.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_044",
+    "nearest_train_distance": 13.898970603942871,
+    "nearest_train_id": "Metal/Metal_393.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_045",
+    "nearest_train_distance": 11.024203300476074,
+    "nearest_train_id": "Metal/Metal_382.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_046",
+    "nearest_train_distance": 6.599984645843506,
+    "nearest_train_id": "Glass/Glass_306.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_047",
+    "nearest_train_distance": 11.888360023498535,
+    "nearest_train_id": "Metal/Metal_631.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_048",
+    "nearest_train_distance": 9.252436637878418,
+    "nearest_train_id": "Glass/Glass_96.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_049",
+    "nearest_train_distance": 10.023908615112305,
+    "nearest_train_id": "Glass/Glass_326.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_050",
+    "nearest_train_distance": 14.232044219970703,
+    "nearest_train_id": "Vegetation/Vegetation_167.jpg",
+    "nearest_train_class": "Vegetation",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_051",
+    "nearest_train_distance": 6.828752517700195,
+    "nearest_train_id": "Glass/Glass_314.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_052",
+    "nearest_train_distance": 12.290075302124023,
+    "nearest_train_id": "Glass/Glass_330.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_053",
+    "nearest_train_distance": 4.933974266052246,
+    "nearest_train_id": "Glass/Glass_230.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": true
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_054",
+    "nearest_train_distance": 8.307785034179688,
+    "nearest_train_id": "Plastic/Plastic_461.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_055",
+    "nearest_train_distance": 10.129051208496094,
+    "nearest_train_id": "Plastic/Plastic_695.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_056",
+    "nearest_train_distance": 9.898923873901367,
+    "nearest_train_id": "Vegetation/Vegetation_196.jpg",
+    "nearest_train_class": "Vegetation",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_057",
+    "nearest_train_distance": 7.572179794311523,
+    "nearest_train_id": "Glass/Glass_229.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_058",
+    "nearest_train_distance": 9.496718406677246,
+    "nearest_train_id": "Glass/Glass_71.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_059",
+    "nearest_train_distance": 13.123026847839355,
+    "nearest_train_id": "Metal/Metal_348.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_060",
+    "nearest_train_distance": 10.093832969665527,
+    "nearest_train_id": "Food Organics/Food Organics_278.jpg",
+    "nearest_train_class": "Food Organics",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_061",
+    "nearest_train_distance": 9.044642448425293,
+    "nearest_train_id": "Miscellaneous Trash/Miscellaneous Trash_109.jpg",
+    "nearest_train_class": "Miscellaneous Trash",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_062",
+    "nearest_train_distance": 9.12946891784668,
+    "nearest_train_id": "Glass/Glass_283.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_063",
+    "nearest_train_distance": 9.518033027648926,
+    "nearest_train_id": "Metal/Metal_628.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_064",
+    "nearest_train_distance": 7.279943466186523,
+    "nearest_train_id": "Glass/Glass_142.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_065",
+    "nearest_train_distance": 9.862656593322754,
+    "nearest_train_id": "Metal/Metal_450.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_066",
+    "nearest_train_distance": 15.313154220581055,
+    "nearest_train_id": "Glass/Glass_280.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_067",
+    "nearest_train_distance": 9.115635871887207,
+    "nearest_train_id": "Plastic/Plastic_426.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_068",
+    "nearest_train_distance": 10.899667739868164,
+    "nearest_train_id": "Glass/Glass_281.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_069",
+    "nearest_train_distance": 10.012524604797363,
+    "nearest_train_id": "Glass/Glass_263.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_070",
+    "nearest_train_distance": 11.019780158996582,
+    "nearest_train_id": "Glass/Glass_258.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_071",
+    "nearest_train_distance": 10.340767860412598,
+    "nearest_train_id": "Metal/Metal_348.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_072",
+    "nearest_train_distance": 9.567757606506348,
+    "nearest_train_id": "Plastic/Plastic_895.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_073",
+    "nearest_train_distance": 8.964681625366211,
+    "nearest_train_id": "Miscellaneous Trash/Miscellaneous Trash_373.jpg",
+    "nearest_train_class": "Miscellaneous Trash",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_074",
+    "nearest_train_distance": 8.03764533996582,
+    "nearest_train_id": "Glass/Glass_217.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_075",
+    "nearest_train_distance": 8.999279022216797,
+    "nearest_train_id": "Plastic/Plastic_782.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_076",
+    "nearest_train_distance": 7.799251079559326,
+    "nearest_train_id": "Plastic/Plastic_883.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_077",
+    "nearest_train_distance": 9.34091854095459,
+    "nearest_train_id": "Metal/Metal_221.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_078",
+    "nearest_train_distance": 11.796773910522461,
+    "nearest_train_id": "Plastic/Plastic_546.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_079",
+    "nearest_train_distance": 10.308999061584473,
+    "nearest_train_id": "Metal/Metal_71.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_080",
+    "nearest_train_distance": 10.457819938659668,
+    "nearest_train_id": "Miscellaneous Trash/Miscellaneous Trash_345.jpg",
+    "nearest_train_class": "Miscellaneous Trash",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_081",
+    "nearest_train_distance": 8.80695915222168,
+    "nearest_train_id": "Metal/Metal_631.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_082",
+    "nearest_train_distance": 12.007280349731445,
+    "nearest_train_id": "Plastic/Plastic_524.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_083",
+    "nearest_train_distance": 8.472264289855957,
+    "nearest_train_id": "Plastic/Plastic_488.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_084",
+    "nearest_train_distance": 11.421003341674805,
+    "nearest_train_id": "Metal/Metal_636.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_085",
+    "nearest_train_distance": 11.548704147338867,
+    "nearest_train_id": "Paper/Paper_85.jpg",
+    "nearest_train_class": "Paper",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_086",
+    "nearest_train_distance": 8.144289016723633,
+    "nearest_train_id": "Plastic/Plastic_504.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_087",
+    "nearest_train_distance": 7.861169338226318,
+    "nearest_train_id": "Metal/Metal_287.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_088",
+    "nearest_train_distance": 7.818990707397461,
+    "nearest_train_id": "Glass/Glass_142.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_089",
+    "nearest_train_distance": 16.106958389282227,
+    "nearest_train_id": "Metal/Metal_591.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_090",
+    "nearest_train_distance": 11.2021484375,
+    "nearest_train_id": "Vegetation/Vegetation_198.jpg",
+    "nearest_train_class": "Vegetation",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_091",
+    "nearest_train_distance": 7.601502418518066,
+    "nearest_train_id": "Glass/Glass_96.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_092",
+    "nearest_train_distance": 11.817740440368652,
+    "nearest_train_id": "Metal/Metal_447.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_093",
+    "nearest_train_distance": 13.953152656555176,
+    "nearest_train_id": "Metal/Metal_535.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_094",
+    "nearest_train_distance": 10.264208793640137,
+    "nearest_train_id": "Vegetation/Vegetation_196.jpg",
+    "nearest_train_class": "Vegetation",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_095",
+    "nearest_train_distance": 7.522564888000488,
+    "nearest_train_id": "Glass/Glass_306.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_096",
+    "nearest_train_distance": 9.907940864562988,
+    "nearest_train_id": "Plastic/Plastic_850.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_097",
+    "nearest_train_distance": 8.558832168579102,
+    "nearest_train_id": "Vegetation/Vegetation_196.jpg",
+    "nearest_train_class": "Vegetation",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_098",
+    "nearest_train_distance": 12.145174980163574,
+    "nearest_train_id": "Metal/Metal_381.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_099",
+    "nearest_train_distance": 11.302042007446289,
+    "nearest_train_id": "Glass/Glass_217.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_100",
+    "nearest_train_distance": 7.368610382080078,
+    "nearest_train_id": "Plastic/Plastic_422.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_101",
+    "nearest_train_distance": 9.764300346374512,
+    "nearest_train_id": "Metal/Metal_559.jpg",
+    "nearest_train_class": "Metal",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_102",
+    "nearest_train_distance": 9.73164176940918,
+    "nearest_train_id": "Plastic/Plastic_879.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_103",
+    "nearest_train_distance": 8.592218399047852,
+    "nearest_train_id": "Glass/Glass_97.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_104",
+    "nearest_train_distance": 9.18468189239502,
+    "nearest_train_id": "Miscellaneous Trash/Miscellaneous Trash_163.jpg",
+    "nearest_train_class": "Miscellaneous Trash",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_105",
+    "nearest_train_distance": 8.820073127746582,
+    "nearest_train_id": "Glass/Glass_147.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_106",
+    "nearest_train_distance": 12.06594181060791,
+    "nearest_train_id": "Miscellaneous Trash/Miscellaneous Trash_209.jpg",
+    "nearest_train_class": "Miscellaneous Trash",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_107",
+    "nearest_train_distance": 7.920845985412598,
+    "nearest_train_id": "Glass/Glass_97.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_108",
+    "nearest_train_distance": 9.69669246673584,
+    "nearest_train_id": "Glass/Glass_356.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_109",
+    "nearest_train_distance": 10.285490036010742,
+    "nearest_train_id": "Glass/Glass_176.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_110",
+    "nearest_train_distance": 11.360974311828613,
+    "nearest_train_id": "Glass/Glass_253.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_111",
+    "nearest_train_distance": 7.826390743255615,
+    "nearest_train_id": "Glass/Glass_163.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_112",
+    "nearest_train_distance": 6.425724506378174,
+    "nearest_train_id": "Glass/Glass_147.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_113",
+    "nearest_train_distance": 12.501976013183594,
+    "nearest_train_id": "Vegetation/Vegetation_164.jpg",
+    "nearest_train_class": "Vegetation",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_114",
+    "nearest_train_distance": 8.109883308410645,
+    "nearest_train_id": "Glass/Glass_219.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_115",
+    "nearest_train_distance": 9.195995330810547,
+    "nearest_train_id": "Plastic/Plastic_424.jpg",
+    "nearest_train_class": "Plastic",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_116",
+    "nearest_train_distance": 9.898503303527832,
+    "nearest_train_id": "Miscellaneous Trash/Miscellaneous Trash_375.jpg",
+    "nearest_train_class": "Miscellaneous Trash",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_117",
+    "nearest_train_distance": 11.87181568145752,
+    "nearest_train_id": "Glass/Glass_144.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_118",
+    "nearest_train_distance": 9.612872123718262,
+    "nearest_train_id": "Glass/Glass_58.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  },
+  {
+    "group": "generated seed 2",
+    "seed": 2.0,
+    "image_id": "generated/cvae_seed2/textile_119",
+    "nearest_train_distance": 7.310916900634766,
+    "nearest_train_id": "Glass/Glass_321.jpg",
+    "nearest_train_class": "Glass",
+    "near_copy": false
+  }
+]
