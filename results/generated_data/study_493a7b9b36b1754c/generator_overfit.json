@@ -1,0 +1,20 @@
+{
+  "images": 9,
+  "steps": 300,
+  "initial_mse": 0.035359323024749756,
+  "final_mse": 0.0011052696499973536,
+  "parameters_updated": true,
+  "passed": true,
+  "image_ids": [
+    "Cardboard/Cardboard_1.jpg",
+    "Food Organics/Food Organics_100.jpg",
+    "Glass/Glass_10.jpg",
+    "Metal/Metal_10.jpg",
+    "Miscellaneous Trash/Miscellaneous Trash_10.jpg",
+    "Paper/Paper_1.jpg",
+    "Plastic/Plastic_1.jpg",
+    "Textile Trash/Textile Trash_10.jpg",
+    "Vegetation/Vegetation_10.jpg"
+  ],
+  "scope": "diagnostic_train_only_not_a_generator_run"
+}

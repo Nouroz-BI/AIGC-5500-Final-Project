@@ -1,0 +1,2 @@
+added_ids_in_holdout_or_val,added_rows,condition,distinct_sources,max_copies_per_source,textiles,train_images,validation_unchanged
+0,120,equal_count_real_repeat,120,1,240,2898,True
