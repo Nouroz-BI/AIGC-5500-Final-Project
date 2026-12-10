@@ -15,6 +15,8 @@ The approved scope, budgets and rewards are recorded in [BRIEF.md](BRIEF.md). Th
 
 **Notebooks 00 and 01 have completed their RealWaste CUDA runs.** Preparation exported the frozen 64 × 64 handoff; foundations completed matched tuning, three-seed comparisons, a paired warm-up ablation and checkpoint/prediction exports. The executed foundations export was reviewed before this results commit. CPU deployment measurements and the final test campaign remain pending.
 
+**Notebook 03 has completed its RealWaste CPU study.** Three conditional VAE generators, 12 scratch-CNN fits comparing no additions, repeated real textiles and generated textiles, quality and memorization checks, and prediction exports are complete. See [the generated-data results](#completed-generated-data-study).
+
 Notebooks 01–06 now share executable frozen-data imports, deterministic seed/loader setup and image-readiness checks. Each owner can run their notebook to validate the handoff and export a readiness report before implementing their method. See [the team quickstart](docs/team_notebook_quickstart.md).
 
 Notebook 01 implements the pooled MLP baseline, unchanged scratch CNN, matched LR
@@ -27,7 +29,7 @@ holdout/validation prediction exports, figures and a portable model handoff. See
 | `00_data_preparation.ipynb` | Inventory, duplicate decisions, partitions, resolution pilots and frozen artifacts | Executed on RealWaste; 64 × 64 selected; handoff validated |
 | `01_foundations.ipynb` | Tuned baseline, scratch CNN and training-recipe ablation | Executed on RealWaste: 11 ten-epoch fits, nine final run records, exports reviewed |
 | `02_adaptation.ipynb` | Pretrained adaptation and random-initialization control | Shared data/seed/readiness setup implemented; adaptation methods pending |
-| `03_generated_data.ipynb` | Conditional VAE and real-repeat/no-addition controls | Shared data/seed/readiness setup implemented; generator and controls pending |
+| `03_generated_data.ipynb` | Conditional VAE and real-repeat/no-addition controls | Executed on RealWaste (CPU): 3 generators, 12 ten-epoch fits, nine final run records, quality and memorization checks |
 | `04_decision_layer.ipynb` | Learned routing, rules and reward/collapse audit | Shared data/seed/readiness setup implemented; policy methods pending |
 | `05_compression_cost.ipynb` | Distillation, quantization and common CPU benchmark | Shared data/seed/readiness setup implemented; method/benchmark work pending |
 | `06_trust.ipynb` | Calibration, robustness, explanations, group audits and recommendation | Shared data/seed/readiness setup implemented; measured analyses pending |
@@ -246,6 +248,127 @@ bytes, complete off-screen table columns or bundle contents. The read-only comma
 in [the precommit review](docs/foundations_precommit_review.md) check saved file hashes.
 No test model performance or CPU-budget compliance is claimed by this milestone.
 
+## Completed generated-data study
+
+### Protocol and observed run
+
+Notebook 03 completed study **`study_493a7b9b36b1754c`** on December 9, 2026.
+
+- **Environment:** CPU with 4 threads, Python 3.12.1 and PyTorch 2.9.1+cpu.
+- **Inputs:** the same frozen handoff as notebook 01: manifest, 64 × 64 RGB inputs,
+  train-only normalization and class order.
+- **Image cache:** decoded images are cached once as 8-bit pixels. On all 3,961
+  development images the cache reproduces the shared loader's tensors exactly.
+
+**Generator.** A conditional VAE trained on the 2,778 training images only.
+
+- **Architecture:** four stride-2 convolution stages (32/64/128/256 channels) and a 64-d
+  latent. A one-hot material label is joined to the encoder features and to the latent.
+  **2,208,707 parameters.**
+- **Training:** Bernoulli likelihood on [0, 1] pixels and β = 1 with a 10-epoch linear KL
+  warm-up. Adam at 0.001, batch 64, 40 epochs. The final epoch is kept, and validation
+  ELBO is only monitored.
+- **Runs:** one generator per seed, 11 to 13 minutes each on CPU.
+- **Correctness check:** the generator code passed a shape check and a nine-image memorization
+  check before the real fits.
+
+Each training set is used to train the notebook 01 scratch CNN with the same recipe:
+
+| Condition | Training images | Textiles |
+|---|---:|---:|
+| No additions | 2,778 | 120 |
+| Real textiles repeated (each retained textile copied once) | 2,898 | 240 |
+| CVAE textiles added (120 samples conditioned on Textile Trash) | 2,898 | 240 |
+
+- **Learning rate.** Each condition ran its own two-learning-rate search (0.001 and
+  0.0003) at seed 0, using notebook 01's selection rule. All three selected **0.001**.
+- **Fits.** With seeds 1 and 2 this gives 12 classifier fits and nine final runs.
+- **Pairing.** Within each seed, the three conditions share initial weights.
+- **CPU baseline.** The no-addition fits were retrained on CPU from the same initial
+  weights and epoch orders as notebook 01's GPU fits. Macro F1 differed by 0.0064 or less,
+  and textile hits by at most 1.
+
+### Validation results
+
+| Condition | Seed | Selected epoch | Macro F1 | Textile recall | Textile FPR |
+|---|---:|---:|---:|---:|---:|
+| No additions | 0 | 9 | 0.568466 | 8/47 = 17.02% | 2/663 = 0.30% |
+| No additions | 1 | 10 | 0.549875 | 6/47 = 12.77% | 3/663 = 0.45% |
+| No additions | 2 | 10 | 0.564124 | 4/47 = 8.51% | 0/663 = 0.00% |
+| Real textiles repeated | 0 | 8 | 0.584760 | 16/47 = 34.04% | 12/663 = 1.81% |
+| Real textiles repeated | 1 | 10 | 0.575340 | 18/47 = 38.30% | 15/663 = 2.26% |
+| Real textiles repeated | 2 | 10 | 0.593009 | 18/47 = 38.30% | 15/663 = 2.26% |
+| CVAE textiles added | 0 | 10 | 0.564421 | 10/47 = 21.28% | 5/663 = 0.75% |
+| CVAE textiles added | 1 | 10 | 0.558203 | 9/47 = 19.15% | 9/663 = 1.36% |
+| CVAE textiles added | 2 | 10 | 0.582557 | 11/47 = 23.40% | 4/663 = 0.60% |
+
+| Condition | Macro F1, mean ± sample SD | Textile recall, mean ± sample SD | Textile FPR, mean ± sample SD | CPU epoch-loop seconds, mean ± sample SD |
+|---|---:|---:|---:|---:|
+| No additions | 0.560822 ± 0.009725 | 0.127660 ± 0.042553 | 0.002514 ± 0.002304 | 193.482 ± 28.292 |
+| Real textiles repeated | 0.584370 ± 0.008841 | 0.368794 ± 0.024568 | 0.021116 ± 0.002612 | 198.684 ± 37.449 |
+| CVAE textiles added | 0.568394 ± 0.012654 | 0.212766 ± 0.021277 | 0.009050 ± 0.003991 | 187.319 ± 10.854 |
+
+| Paired comparison | Macro F1 difference, mean ± sample SD | Textile hits per seed (0, 1, 2) |
+|---|---:|---:|
+| Real repeat minus no additions | +0.023548 ± 0.006511 | +8, +12, +14 |
+| CVAE minus no additions | +0.007572 ± 0.011258 | +2, +3, +7 |
+| CVAE minus real repeat | -0.015976 ± 0.005045 | -6, -9, -7 |
+
+- **Repeating real textiles helped most.** It improved macro F1 and textile recall in
+  every seed, at the cost of more false textile alarms.
+- **Generated textiles helped less.** They raised textile recall, but the macro F1 change
+  is not consistent across seeds. They were below the real repeat in every seed.
+- **No run met the 70% textile-recall requirement.**
+- **No run found any low-contrast textile.** All nine found 0 of the 5 low-contrast
+  validation textiles.
+
+**Quality and memorization.**
+
+- **Not recognisable as textiles.** The samples are blurry. The same-seed no-addition CNN
+  labelled none of the 360 generated textiles as textile. In its 128-d features:
+  - Fréchet distance to validation textiles was 38 to 55, against 2.6 to 2.9 for real
+    training textiles.
+  - k = 3 recall against training textiles was 0.00 to 0.06.
+- **No copying.** 3 of 360 samples fell below the near-copy threshold: the closest any
+  validation textile comes to a training image. Their nearest training images were Glass
+  and Plastic photos, not textiles.
+- **No memorization in reconstruction.** Validation-textile reconstruction error was only
+  about 30% above training-textile error.
+
+For this component, repeating real textiles is recommended over CVAE samples, as risk 2 of
+the brief anticipated. Even so, it is not a fix for the textile requirement. The
+notebook's Section 7 gives the full interpretation and limitations.
+
+### Exports and team handoff
+
+Measured evidence lives under `results/generated_data/study_493a7b9b36b1754c/`:
+
+- the study record: protocol, data identity, source hashes and environment;
+- cache, split-overlap, addition, generator shape and generator memorization checks;
+- three generator records, with histories and the hashes of each seed's 120 sampled
+  textiles;
+- all 12 classifier run records, with histories, validation predictions, metrics and
+  per-material/slice audits;
+- tables for:
+  - tuning, selected learning rates and per-seed metrics;
+  - means and sample SD, paired differences and slice audits;
+  - sample quality, nearest neighbours, the conditioning check and CPU reproduction;
+- aligned holdout predictions for the nine final runs, exported only after selection, in
+  the same columns as notebook 01;
+- `checkpoint_registry.csv`, giving relative checkpoint paths and SHA-256 for the nine
+  final runs;
+- nine figures, plus `results/generated_data/component_handoff.json`.
+
+**Checkpoints.** They stay outside Git in `checkpoints/generated_data/`. They are shared as
+`handoff_493a7b9b36b1754c.zip`: 18 files, 31.8 MB, SHA-256
+`94aa0ab233163e2a9a75e6507c1e0ea4ef938e8fa7cf46a24cc4d351be515e5f`. To use them:
+
+1. Unzip the archive in the project root.
+2. Check each `best.pt` against the registry's SHA-256.
+3. Load it into `build_foundations_model('scratch_cnn')` from its stored `state_dict`.
+
+The final team freeze and test campaign remain separate from this notebook.
+
 ## Setup and execution
 
 ### Environment
@@ -358,7 +481,7 @@ Shared Python style uses single quotes, spaces around assignments/defaults/keywo
 
 ## Remaining milestones
 
-- Share the registered foundations checkpoint bundle and coordinate downstream controls and prediction interfaces.
+- Share the registered foundations and generated-data checkpoint bundles and coordinate downstream controls and prediction interfaces.
 - Complete each owner's method, controls and compatible exports.
 - Complete CPU end-to-end benchmarks, calibration, robustness, explanations, both-group audits and mitigation.
 - Freeze final candidates; run and log the final test campaign; make the ship/do-not-ship decision against unchanged budgets.
@@ -373,4 +496,10 @@ The full README is updated at completed milestones and before commits to keep im
 - Instructor's Blackboard final-project instructions, starter notebook, utility helpers and tests.
 - Instructor approval and clarifications dated December 4, 2026, preserved in the current brief.
 - Torchvision ResNet-18 with `IMAGENET1K_V1` weights is the approved planned adaptation checkpoint. Preparation pilots use random initialization and no pretrained features.
+- Module 07 lesson code (conditional VAE, Fréchet distance, k-NN precision/recall and nearest-training distance) was adapted for notebook 03.
+- Kingma, D. P., & Welling, M. (2014). Auto-encoding variational Bayes. *ICLR*.
+- Sohn, K., Lee, H., & Yan, X. (2015). Learning structured output representation using deep conditional generative models. *NeurIPS*.
+- Heusel, M., Ramsauer, H., Unterthiner, T., Nessler, B., & Hochreiter, S. (2017). GANs trained by a two time-scale update rule converge to a local Nash equilibrium. *NeurIPS*.
+- Kynkäänniemi, T., Karras, T., Laine, S., Lehtinen, J., & Aila, T. (2019). Improved precision and recall metric for assessing generative models. *NeurIPS*.
 - OpenAI ChatGPT assisted with planning, preparation code, test cases, shared-data interfaces, notebook templates, source formatting and documentation. Daniel reviewed and executed notebooks 00 and 01; each team member remains responsible for reviewing, executing and defending their owned implementation and results.
+- Anthropic Claude assisted with the generated-data implementation, checks and documentation for notebook 03. Bryan reviewed and executed notebook 03 and is responsible for its results.
