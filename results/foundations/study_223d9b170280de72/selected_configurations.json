@@ -1,0 +1,16 @@
+[
+  {
+    "method": "baseline_mlp",
+    "learning_rate": 0.001,
+    "selected_trial": "fa72e9a6485860cb",
+    "selected_epoch": 10,
+    "selection_uses": "validation_only"
+  },
+  {
+    "method": "scratch_cnn",
+    "learning_rate": 0.001,
+    "selected_trial": "9cfe43cd5c0658b3",
+    "selected_epoch": 10,
+    "selection_uses": "validation_only"
+  }
+]

@@ -1,0 +1,187 @@
+[
+  {
+    "split": "excluded",
+    "class_name": "Textile Trash",
+    "images": 70
+  },
+  {
+    "split": "holdout",
+    "class_name": "Cardboard",
+    "images": 46
+  },
+  {
+    "split": "holdout",
+    "class_name": "Food Organics",
+    "images": 41
+  },
+  {
+    "split": "holdout",
+    "class_name": "Glass",
+    "images": 42
+  },
+  {
+    "split": "holdout",
+    "class_name": "Metal",
+    "images": 79
+  },
+  {
+    "split": "holdout",
+    "class_name": "Miscellaneous Trash",
+    "images": 49
+  },
+  {
+    "split": "holdout",
+    "class_name": "Paper",
+    "images": 50
+  },
+  {
+    "split": "holdout",
+    "class_name": "Plastic",
+    "images": 92
+  },
+  {
+    "split": "holdout",
+    "class_name": "Textile Trash",
+    "images": 31
+  },
+  {
+    "split": "holdout",
+    "class_name": "Vegetation",
+    "images": 43
+  },
+  {
+    "split": "test",
+    "class_name": "Cardboard",
+    "images": 70
+  },
+  {
+    "split": "test",
+    "class_name": "Food Organics",
+    "images": 62
+  },
+  {
+    "split": "test",
+    "class_name": "Glass",
+    "images": 63
+  },
+  {
+    "split": "test",
+    "class_name": "Metal",
+    "images": 119
+  },
+  {
+    "split": "test",
+    "class_name": "Miscellaneous Trash",
+    "images": 75
+  },
+  {
+    "split": "test",
+    "class_name": "Paper",
+    "images": 75
+  },
+  {
+    "split": "test",
+    "class_name": "Plastic",
+    "images": 139
+  },
+  {
+    "split": "test",
+    "class_name": "Textile Trash",
+    "images": 50
+  },
+  {
+    "split": "test",
+    "class_name": "Vegetation",
+    "images": 67
+  },
+  {
+    "split": "train",
+    "class_name": "Cardboard",
+    "images": 276
+  },
+  {
+    "split": "train",
+    "class_name": "Food Organics",
+    "images": 246
+  },
+  {
+    "split": "train",
+    "class_name": "Glass",
+    "images": 252
+  },
+  {
+    "split": "train",
+    "class_name": "Metal",
+    "images": 474
+  },
+  {
+    "split": "train",
+    "class_name": "Miscellaneous Trash",
+    "images": 297
+  },
+  {
+    "split": "train",
+    "class_name": "Paper",
+    "images": 300
+  },
+  {
+    "split": "train",
+    "class_name": "Plastic",
+    "images": 552
+  },
+  {
+    "split": "train",
+    "class_name": "Textile Trash",
+    "images": 120
+  },
+  {
+    "split": "train",
+    "class_name": "Vegetation",
+    "images": 261
+  },
+  {
+    "split": "val",
+    "class_name": "Cardboard",
+    "images": 69
+  },
+  {
+    "split": "val",
+    "class_name": "Food Organics",
+    "images": 61
+  },
+  {
+    "split": "val",
+    "class_name": "Glass",
+    "images": 63
+  },
+  {
+    "split": "val",
+    "class_name": "Metal",
+    "images": 118
+  },
+  {
+    "split": "val",
+    "class_name": "Miscellaneous Trash",
+    "images": 74
+  },
+  {
+    "split": "val",
+    "class_name": "Paper",
+    "images": 75
+  },
+  {
+    "split": "val",
+    "class_name": "Plastic",
+    "images": 138
+  },
+  {
+    "split": "val",
+    "class_name": "Textile Trash",
+    "images": 47
+  },
+  {
+    "split": "val",
+    "class_name": "Vegetation",
+    "images": 65
+  }
+]

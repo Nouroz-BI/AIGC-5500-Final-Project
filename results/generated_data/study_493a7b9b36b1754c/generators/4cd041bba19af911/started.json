@@ -1,0 +1,29 @@
+{
+  "signature": "4cd041bba19af9119d3cfaf6063ffcb0399865af3726dfbce336f152c4f3a842",
+  "config": {
+    "model": "conditional_vae",
+    "latent_dim": 64,
+    "channels": [
+      32,
+      64,
+      128,
+      256
+    ],
+    "conditioning": "one-hot material concatenated to encoder features and to z",
+    "likelihood": "bernoulli_on_intensity",
+    "target": "shared [0, 1] RGB before the frozen standardization",
+    "training_images": "all retained train images of the nine materials",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "epochs": 40,
+    "beta": 1.0,
+    "kl_warmup_epochs": 10,
+    "selection": "final epoch; validation ELBO monitored only",
+    "sampling": "z ~ N(0, I), sigmoid decoder mean, rounded to 8-bit",
+    "seed_rule": "generator seed equals classifier seed",
+    "seed": 0,
+    "added_textiles": 120,
+    "image_size": 64
+  }
+}

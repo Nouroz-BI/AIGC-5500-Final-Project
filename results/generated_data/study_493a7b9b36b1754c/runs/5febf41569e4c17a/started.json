@@ -1,0 +1,16 @@
+{
+  "signature": "5febf41569e4c17a762af31aea1502a8613d6f31804e795fe0feb31dd6152801",
+  "config": {
+    "method": "conditional_vae_generated",
+    "architecture": "scratch_cnn",
+    "seed": 0,
+    "learning_rate": 0.0003,
+    "epochs": 10,
+    "batch_size": 64,
+    "weight_decay": 0.01,
+    "gradient_clip": 1.0,
+    "warmup": true,
+    "added_textiles": 120,
+    "generator_signature": "4cd041bba19af9119d3cfaf6063ffcb0399865af3726dfbce336f152c4f3a842"
+  }
+}

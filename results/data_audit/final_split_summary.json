@@ -1,0 +1,32 @@
+[
+  {
+    "split": "excluded",
+    "images": 70,
+    "textiles": 70,
+    "low_contrast": 0
+  },
+  {
+    "split": "holdout",
+    "images": 473,
+    "textiles": 31,
+    "low_contrast": 94
+  },
+  {
+    "split": "test",
+    "images": 720,
+    "textiles": 50,
+    "low_contrast": 144
+  },
+  {
+    "split": "train",
+    "images": 2778,
+    "textiles": 120,
+    "low_contrast": 555
+  },
+  {
+    "split": "val",
+    "images": 710,
+    "textiles": 47,
+    "low_contrast": 142
+  }
+]

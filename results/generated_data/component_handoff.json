@@ -1,0 +1,14 @@
+{
+  "component": "generated_data",
+  "owner": "Bryan Jacome",
+  "protocol_sha256": "ccdc1f7bac2c6f64aa5ea35db0b1969d1f4f0177bd08d60518a3adc26a275bce",
+  "study_folder": "results/generated_data/study_493a7b9b36b1754c",
+  "checkpoint_registry": "results/generated_data/study_493a7b9b36b1754c/checkpoint_registry.csv",
+  "selected_learning_rates": {
+    "no_additions": 0.001,
+    "equal_count_real_repeat": 0.001,
+    "conditional_vae_generated": 0.001
+  },
+  "checkpoints_outside_git": "checkpoints/generated_data/",
+  "test_evaluated": false
+}

@@ -1,0 +1,4 @@
+all_equal,bitwise_equal,images,max_inversion_error,split
+True,2778,2778,5.960464477539063e-08,train
+True,473,473,5.960464477539063e-08,holdout
+True,710,710,5.960464477539063e-08,val

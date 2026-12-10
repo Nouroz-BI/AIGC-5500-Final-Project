@@ -1,0 +1,1082 @@
+[
+  {
+    "image_id": "generated/cvae_seed1/textile_000",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 0,
+    "pixel_sha256": "a4ecb2760b95040b6e662a5f7daa8080cef34daaf1b1c4c378e499322a0d5ed5"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_001",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 1,
+    "pixel_sha256": "928b20a1d040a8eea60113e6dc0c33377d547ece07d5afbc9fa24054f069b320"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_002",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 2,
+    "pixel_sha256": "40de580807614b36ce25a6518bfcb1ce515163a69c6f493b17cab04a80c637f6"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_003",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 3,
+    "pixel_sha256": "3ffa1b714d5cdabe914b0655ea2420b1ec3cfe6da78b27713f4b00a7dbd6a8ee"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_004",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 4,
+    "pixel_sha256": "49e827f0bb3ee82c516a37887babe884235c104e93bd3b56995df0ecbd08bb6e"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_005",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 5,
+    "pixel_sha256": "b9fd25ab50f39e7c403cbfa886c5b755195948f1882770e8fea00740b5730461"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_006",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 6,
+    "pixel_sha256": "ccd147ffaa1bf22f39064a5abc8265b3b1091a204e0c4d1cc4af8b67b72df73e"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_007",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 7,
+    "pixel_sha256": "44ac9cca73c5411d22b31208e3805dcfae958d21941a75c1a96fe96d3013e85a"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_008",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 8,
+    "pixel_sha256": "be164338c79d9effa968da2a93e4a6982716de425537b47617b6b3c168359efe"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_009",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 9,
+    "pixel_sha256": "f1292ce908114f59d3a5756c4f75b6301f6f60b299c7133644f66787f3f94a7d"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_010",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 10,
+    "pixel_sha256": "b5d4902e1e8585f983dd221eecd8640ab725c5ee8754c9b773e87ad54a755879"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_011",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 11,
+    "pixel_sha256": "f2120ca96a944a86191e7cfe9d2e6bc54d8266e5214a26da6b92511bdbcda5ca"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_012",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 12,
+    "pixel_sha256": "f473b3c53564efbefe7af1b9ee26e59c72eea917f4b756a4e9eb4e155b44c964"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_013",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 13,
+    "pixel_sha256": "a03b626dd785def1a28fa515dc698c019f8680b1ac360d424a50949c3672897a"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_014",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 14,
+    "pixel_sha256": "21c09eb60c575c0de56159fc7a1d3d272ce57d3e62fa7150a91e565d0fbd92d7"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_015",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 15,
+    "pixel_sha256": "1eea5600adbde2d2fc5d5273005242b429097fedb83dc78215b15cf4474647d8"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_016",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 16,
+    "pixel_sha256": "0a63bd1269afaa2dcc605c430f556de42b49de688607d0c3cb22c1b193e6a87e"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_017",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 17,
+    "pixel_sha256": "9f111ba02ccae1b94837f66df5fc5a2e27030fb680cea75912c42f3ff8e1ec76"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_018",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 18,
+    "pixel_sha256": "5e3c749354e87f767ff61e183704ee874f5f747fff8b59076f3697868aebf069"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_019",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 19,
+    "pixel_sha256": "f876c1629c3c1c48336f016896241d8ad5a39e815e3d565e1615d841af3580a4"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_020",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 20,
+    "pixel_sha256": "a7f9cf830bd66b7a17d3320e7a2c017f558beda2323cec05e400ae74fdcf2a31"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_021",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 21,
+    "pixel_sha256": "a9d7b09987f32328712ba7b96b1b83f121c11f500639961bed777a2c5dd1e5d6"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_022",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 22,
+    "pixel_sha256": "246cd30f1bfa3ea73bcb606875fc3a1bcd80da057ae6b6aa11b13626c1108d52"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_023",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 23,
+    "pixel_sha256": "6e7e7be9a4d0d4cf5eabfbb5e901cba9c6dbad2fc38abc078f985e1f6094e8dd"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_024",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 24,
+    "pixel_sha256": "251f054283f14ebd2e109ef0250cfd41e0741f07df7558313ae08b90fc55a563"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_025",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 25,
+    "pixel_sha256": "fa7ac1a5c38547524634ec336461b9b69fbd2fdaaac741f0045d2ec72a268c7a"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_026",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 26,
+    "pixel_sha256": "ff393bc1f504f871924ee214e8cb01e974faa316f5cf9c66951eb4635e3322cd"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_027",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 27,
+    "pixel_sha256": "213a5ed22dab594c41d7c543302f610b81b6e2d8834f15d1e249337304e83438"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_028",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 28,
+    "pixel_sha256": "5fda986151c89468010b581548451d405c9507bcdae1606506ad68af91e000ce"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_029",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 29,
+    "pixel_sha256": "9a7293c740e68cb60f477573a2f7b858cc76bb720d475b053f26637b6cb07745"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_030",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 30,
+    "pixel_sha256": "abe206a300ba57f7ea8b99798d24ff8d882726401144f2ac5ccf09036b889e7e"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_031",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 31,
+    "pixel_sha256": "eb5a1e46fdf319ca141935e18a2cfe4dcbf1d4ad29d3d4947f3df1e5d31f495f"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_032",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 32,
+    "pixel_sha256": "1210aacae7b1acf45cc49d44aa47f92ed4a63f1e571ee9f3a5fe77be6659cd8a"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_033",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 33,
+    "pixel_sha256": "c23cab15d09be191cd9ad05029de3908f59a5f068ec325165c5f7cf591e60bfa"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_034",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 34,
+    "pixel_sha256": "8804aa03989cfabc0bf5f0ad7cefe32b570d3b9453768887788c52eb63a95a67"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_035",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 35,
+    "pixel_sha256": "f2b507b6457e132cb5f31d5c0ff8d6d08eadd23de89cd7240f25aaabfb635e98"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_036",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 36,
+    "pixel_sha256": "598302ff216c114c039697520d3270924f6597972d7802eb7ccce1cac05ea15c"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_037",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 37,
+    "pixel_sha256": "5ff9f2aaf4f94b748553ba9b4e281053ac7345d41091b74c4a8c7e77a1e3a7fe"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_038",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 38,
+    "pixel_sha256": "528c0df359dd0a7f9b79369eaa8f0c7cc8557d1087d2afa23e21d274abc66ff0"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_039",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 39,
+    "pixel_sha256": "9ecf35bedfdcadb2bc7a79d99940d7fce982be6d4cb76ae5e1b5e1b8493a2554"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_040",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 40,
+    "pixel_sha256": "4d9e826e0a7fbc76f98519fa6f1dd42fae3aae2979e900ff7831a6f15f328271"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_041",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 41,
+    "pixel_sha256": "b744746c4ead0cf6918be43c4f40674d14c5abaf896a58f27be43bada2e359fd"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_042",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 42,
+    "pixel_sha256": "24626b7ef3b6f9c74c503c825b083679939cb812ede2cafc972b5e46954cfcbc"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_043",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 43,
+    "pixel_sha256": "665faf6e18578f3659b0d06d3748e2389074735f794142e6520d35c218af2095"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_044",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 44,
+    "pixel_sha256": "59e2845a17e00c387686c0d190df827349128b319ef63152e494cef551dadf07"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_045",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 45,
+    "pixel_sha256": "ff8a70210699a74c4b4b8907b64192740091090aa8cb0832368a6b609323bedf"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_046",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 46,
+    "pixel_sha256": "108da0a390642a9ada42e52c408c9f756601e19a96334b8aa99a665421682d0c"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_047",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 47,
+    "pixel_sha256": "2e893d0bd3c36db3c7e07d96390a2ee8bc7741732cd8e42d5e86730f8f12439b"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_048",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 48,
+    "pixel_sha256": "e9e93e2183639fdf14fb749c91ee81b61f5ece19774bd9708b0beb65220a29e2"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_049",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 49,
+    "pixel_sha256": "db643958bd5ed1f4d1d3223e56b3de4daae62b158259b6ed5a988feddbb39a70"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_050",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 50,
+    "pixel_sha256": "862111de89e6bfe5394c3bb71c9784cc3e4befe3de3170d19758c8bdbfb2d4be"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_051",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 51,
+    "pixel_sha256": "67617768e36f4376fc7855b80e76d1b491e0a1a1d5034994530fbbd8f652c638"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_052",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 52,
+    "pixel_sha256": "2c29618750786877fa74245b99e92b5091c88d34bd78860f155714b33759656a"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_053",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 53,
+    "pixel_sha256": "a0947ca362ce28916b3458b5dc1b5c04991692cdada7244cb190138294f6fbfe"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_054",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 54,
+    "pixel_sha256": "87bb3930e44d7b638c08eaaf9af33a3a135f9643b84c4d0920e16d537bdc4aa0"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_055",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 55,
+    "pixel_sha256": "4c4c03d8e95b0a69364a73c85a6d6ce92023d2cf567f430ceefa98950930cd4c"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_056",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 56,
+    "pixel_sha256": "e86d06ae606ddebf5c88e57bbf473b9cc933c903cfd074772cec5f01fa1a637c"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_057",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 57,
+    "pixel_sha256": "42390d66607ca2e3e6f46f12e6a2f633c20555808eb54bcc92fc2f3bf212d0d7"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_058",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 58,
+    "pixel_sha256": "4aed5afff5037aa34b206c754139b90fbfdb6dbc69de555fab962210c7e711bf"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_059",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 59,
+    "pixel_sha256": "828d6eff0ea29c2f016df55b8d3b6fe2ba6670a513501dfd361a1af803475fc9"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_060",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 60,
+    "pixel_sha256": "951ca4d5a59b228a215906bf71c00dfa5910943e1a6aea4d884591e05010d406"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_061",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 61,
+    "pixel_sha256": "a16927d313ad5a8cab39891757a29488eb4000afbd7c83aa3a88bb6d35f96fbe"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_062",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 62,
+    "pixel_sha256": "db4ac107734c5084e6bf5b6b2fe2df6935c52da26a72bacf67796e5245ccbc1d"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_063",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 63,
+    "pixel_sha256": "f0a8d7dfa2939526f2229c459f16e62634b3f53c5015c1cb6a98b2ae21aa2685"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_064",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 64,
+    "pixel_sha256": "5dd8ce66568338834874a838b56b0df6377c1fec7f18aa97e7d7049fc067fe08"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_065",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 65,
+    "pixel_sha256": "c088d2471a62201b85a5daa42656a5473600b8bd5bf916a78cfebf216e7c70ea"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_066",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 66,
+    "pixel_sha256": "ebe53b0d0f6ded0bdf77929d76f17970f7abad7307fe00c03e775e027cf6949b"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_067",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 67,
+    "pixel_sha256": "5b6db883c0ba1f87b3ceb9250fc4fce66d7192611888abcd2a50eecb074bb9d3"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_068",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 68,
+    "pixel_sha256": "b577a3356c41fb2d522e1355eb10aabfb5ea8f02fa01611c2a916e67cb6a54a9"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_069",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 69,
+    "pixel_sha256": "a5ed9f145d769465893fa45c69271388df34a8c2ef3d8cddfd5965c93ebe7e3a"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_070",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 70,
+    "pixel_sha256": "9f03c965249e915633e5c2ade78a0ea6e3488c953c00426b5f76fc40910a19be"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_071",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 71,
+    "pixel_sha256": "86235113e71c3c9808ba898a951825c6cdcbd0b81627f8d0cf837d8307adedf8"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_072",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 72,
+    "pixel_sha256": "7b7cd0aeeaf18462b760283335365363cf86b8aa6056fc1b1e61fa3ec52cb575"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_073",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 73,
+    "pixel_sha256": "861ab2945b3b51ec046631d3d17c02ce3e19bafc83d18f5f694ed3d943091f88"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_074",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 74,
+    "pixel_sha256": "f0eedd13012a2d90564d2aba322d9a45b80a1d9aa201a38caf6bbe64132501c1"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_075",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 75,
+    "pixel_sha256": "484fcb3fff4bf390bc8d782598213069041b2f9b27682817a741ca9b5557e1a6"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_076",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 76,
+    "pixel_sha256": "c75fe06ab945b7881f8b00bb912765ca08aebfe9a42e02bdc310ea4eb7c45b3d"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_077",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 77,
+    "pixel_sha256": "dc47b7e28a3da5fc22f89207536700e9180e79621ad39c6abf137255a0acd5a2"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_078",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 78,
+    "pixel_sha256": "eaad56f3674a92f79e56b08a86ac32478ccafe3733aadb7a1e30df27763c106b"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_079",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 79,
+    "pixel_sha256": "e6b3c56412d8d5b956e9ab7bc26f83ada464a3545c32e72d6c6a6b492c8b24ee"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_080",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 80,
+    "pixel_sha256": "845545280f763604d4780a6d4bc4dc78456674cddf09a5225958c480d015ab47"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_081",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 81,
+    "pixel_sha256": "cc64c139d52a3ecfc9b2469dafa1636c79f0f6849bf213c06c8b19fb30ac94f5"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_082",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 82,
+    "pixel_sha256": "87e833cf2e90be79fb7c04ce3d12315c44a9ce29ff63f3cf37770e333b678e23"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_083",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 83,
+    "pixel_sha256": "755c1a95a42d4583e97af9cacdf54b206c7829e773191f231c33a04e77f8a70b"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_084",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 84,
+    "pixel_sha256": "069a9b1590f348724655b5dd3fea38f1bcf22f33f0aa9269f08eca8752340c66"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_085",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 85,
+    "pixel_sha256": "1618f9c51865b8a0069276f6d37af69c7795d602b34691d9a269c460890ac265"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_086",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 86,
+    "pixel_sha256": "290e1f211a451f15c4e63eb13f7a8d5ea768deeb8fc15dd0864234a6fcc2d350"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_087",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 87,
+    "pixel_sha256": "817a2dbdd6654d570f3926ff40549d0c677e5e643d0969fe01e28ba79084783b"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_088",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 88,
+    "pixel_sha256": "7091b9330b0936b65b783de950e1967f3b74826ae2e85fa3a7386139d406f2a7"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_089",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 89,
+    "pixel_sha256": "03df83885d47768c43be32961419b2faaddd8591976ffc5ae49be37517bfb82d"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_090",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 90,
+    "pixel_sha256": "2939fba46856d6f616b84b9df4d59ce351b7e6c34f6396ac3e6c4a43d85e1e88"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_091",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 91,
+    "pixel_sha256": "51564bb82c41579dc6b513be01596eeea25ad1923e8392cafb4c897e69c1fa74"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_092",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 92,
+    "pixel_sha256": "684264d55d491a848874cd58cea979d1aa263d824656b99366f7206c0fd6c9d4"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_093",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 93,
+    "pixel_sha256": "8674348bf1dc06ecea5a1f1dd27394cbebe27f782cc8504537ee5a5ab4987658"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_094",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 94,
+    "pixel_sha256": "b41492b6d78e7ec84dd139be8389b9394be98d280229dc6ce81961656d3f62cf"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_095",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 95,
+    "pixel_sha256": "b7571b6a91e557834feabf9e2e850b1914899e03769983671cdd8055d05a8928"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_096",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 96,
+    "pixel_sha256": "4a71c19b37ad1ec0da66566af252875805d37b92453fbd8cf337116a5d011136"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_097",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 97,
+    "pixel_sha256": "3657014662069b1c5f0c5e4a177184675f7eed64e040aa2033f1c5d382b56597"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_098",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 98,
+    "pixel_sha256": "84a7afd6e1d37bbcfbe8ef24686359b2045b13ec3056bf5caf7914aa1c528f0e"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_099",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 99,
+    "pixel_sha256": "cfd65c65c53bef1a59b104b47bb00a57307edbf3a1adb6cb5cef50790b94ce5a"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_100",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 100,
+    "pixel_sha256": "9ad1f1b758e0276d431056e3c4a46ff3b5fdb581421989dcc1186ceba4839763"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_101",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 101,
+    "pixel_sha256": "395585efb771eb27a373df1f0ef116f648cbc71d47d88fa3738317a826cc46d7"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_102",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 102,
+    "pixel_sha256": "54e95ca9660db3160f106fdc1478e602caf489ff9b6a7e083aaa203e096348ac"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_103",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 103,
+    "pixel_sha256": "bfca70ab08814c59364585387254adfe26209417cb26673cbf627db157f8caca"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_104",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 104,
+    "pixel_sha256": "327aa5f111fc1b55d9852f5def7d020dfa43e38b9286a9c913e5e8ede695fb13"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_105",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 105,
+    "pixel_sha256": "b92f2a9621a1d0e156717a8941c808c32c8a25d3de5c5fc4bff39a255bf4ff62"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_106",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 106,
+    "pixel_sha256": "e953732feebe052a083a6b7f367fb5fbfca2d15fae775109016ad6012aa1cd7d"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_107",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 107,
+    "pixel_sha256": "fb26235738f7cfc259fa4b64d027fa0e97555552748b38581643bec49afa744f"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_108",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 108,
+    "pixel_sha256": "a8fbeb502b1f1a889041b7cf0f83c617da52b8c3153d51622eac69452abc3e05"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_109",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 109,
+    "pixel_sha256": "c601d269aebc8b0e55dd3b8011225d78f299260e8d680100478cbfb402c02da5"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_110",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 110,
+    "pixel_sha256": "cdde14c898c02adfd0651b899f40b7650e8f8da097cd71aa4895f961a0ca829f"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_111",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 111,
+    "pixel_sha256": "da53f2982b8fe7c4f306e81a4d89b53ff98faa06646cd00932fcc66392006813"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_112",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 112,
+    "pixel_sha256": "da5206eb4cde7418f7f344bf46d36403f7091dfe2ee4a7fde54c3fd5cdb27215"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_113",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 113,
+    "pixel_sha256": "b77e33eaf86e8a49fdf870cb5279459094f1368b083a1a592824eab5643a5711"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_114",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 114,
+    "pixel_sha256": "02e56dd7a16c8fcea2e9e22a0aaadab3ec490fdf9dd2218448cec1d1d3511716"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_115",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 115,
+    "pixel_sha256": "29097975db742add4688bb3b58c1b9a92d986c397f08b92ec29f2bc856f24edb"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_116",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 116,
+    "pixel_sha256": "1d1f9ca7031c4f6b267ac7f5227752bdce47156a0644c130d615969652894703"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_117",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 117,
+    "pixel_sha256": "6f11d6de4acb59126496280c624c69ff9e1e87080056c14e14fa079a2723c220"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_118",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 118,
+    "pixel_sha256": "ca6ebe7c9ef4c2cc8030f693fea23ed4a7542cd9c3fd493d1f176e6f51209490"
+  },
+  {
+    "image_id": "generated/cvae_seed1/textile_119",
+    "label": 7,
+    "class_name": "Textile Trash",
+    "generator_run": "6e03d6bc60db9fdd",
+    "generator_seed": 1,
+    "sample_index": 119,
+    "pixel_sha256": "c1d2431e924cf6e872d23280d2b24832343fdfd4f12fdddc14792e0c035c53bf"
+  }
+]

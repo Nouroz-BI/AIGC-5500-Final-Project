@@ -1,0 +1,29 @@
+[
+  {
+    "seed": 0,
+    "initial_state_equal": true,
+    "epoch_orders_equal": true,
+    "delta_macro_f1": 0.008984834203959124,
+    "delta_textile_recall": 0.0,
+    "delta_textile_fpr": -0.0015082956259426848,
+    "delta_training_seconds": 3.495939400003408
+  },
+  {
+    "seed": 1,
+    "initial_state_equal": true,
+    "epoch_orders_equal": true,
+    "delta_macro_f1": 0.008900169015586767,
+    "delta_textile_recall": 0.0,
+    "delta_textile_fpr": -0.0015082956259426846,
+    "delta_training_seconds": 13.709257599999546
+  },
+  {
+    "seed": 2,
+    "initial_state_equal": true,
+    "epoch_orders_equal": true,
+    "delta_macro_f1": -0.0020769472379771337,
+    "delta_textile_recall": 0.0,
+    "delta_textile_fpr": 0.0030165912518853697,
+    "delta_training_seconds": 33.79566019999038
+  }
+]

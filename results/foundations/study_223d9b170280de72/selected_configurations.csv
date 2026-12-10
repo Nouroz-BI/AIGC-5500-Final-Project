@@ -1,0 +1,3 @@
+learning_rate,method,selected_epoch,selected_trial,selection_uses
+0.001,baseline_mlp,10,fa72e9a6485860cb,validation_only
+0.001,scratch_cnn,10,9cfe43cd5c0658b3,validation_only

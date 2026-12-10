@@ -1,0 +1,528 @@
+group,image_id,near_copy,nearest_train_class,nearest_train_distance,nearest_train_id,seed
+validation textile (unseen real),Textile Trash/Textile Trash_110.jpg,,,16.861047744750977,,
+validation textile (unseen real),Textile Trash/Textile Trash_12.jpg,,,8.07414436340332,,
+validation textile (unseen real),Textile Trash/Textile Trash_127.jpg,,,11.394145011901855,,
+validation textile (unseen real),Textile Trash/Textile Trash_130.jpg,,,18.559892654418945,,
+validation textile (unseen real),Textile Trash/Textile Trash_137.jpg,,,13.154670715332031,,
+validation textile (unseen real),Textile Trash/Textile Trash_153.jpg,,,18.13869857788086,,
+validation textile (unseen real),Textile Trash/Textile Trash_165.jpg,,,15.888245582580566,,
+validation textile (unseen real),Textile Trash/Textile Trash_17.jpg,,,15.398862838745117,,
+validation textile (unseen real),Textile Trash/Textile Trash_179.jpg,,,15.792350769042969,,
+validation textile (unseen real),Textile Trash/Textile Trash_180.jpg,,,11.540140151977539,,
+validation textile (unseen real),Textile Trash/Textile Trash_185.jpg,,,16.583742141723633,,
+validation textile (unseen real),Textile Trash/Textile Trash_186.jpg,,,17.129426956176758,,
+validation textile (unseen real),Textile Trash/Textile Trash_191.jpg,,,11.92306900024414,,
+validation textile (unseen real),Textile Trash/Textile Trash_198.jpg,,,14.539958000183105,,
+validation textile (unseen real),Textile Trash/Textile Trash_21.jpg,,,14.464667320251465,,
+validation textile (unseen real),Textile Trash/Textile Trash_215.jpg,,,13.3486909866333,,
+validation textile (unseen real),Textile Trash/Textile Trash_219.jpg,,,13.879591941833496,,
+validation textile (unseen real),Textile Trash/Textile Trash_220.jpg,,,16.94801902770996,,
+validation textile (unseen real),Textile Trash/Textile Trash_229.jpg,,,17.22565460205078,,
+validation textile (unseen real),Textile Trash/Textile Trash_230.jpg,,,15.637109756469727,,
+validation textile (unseen real),Textile Trash/Textile Trash_234.jpg,,,16.750438690185547,,
+validation textile (unseen real),Textile Trash/Textile Trash_244.jpg,,,11.634997367858887,,
+validation textile (unseen real),Textile Trash/Textile Trash_254.jpg,,,14.810931205749512,,
+validation textile (unseen real),Textile Trash/Textile Trash_256.jpg,,,9.767228126525879,,
+validation textile (unseen real),Textile Trash/Textile Trash_258.jpg,,,10.77228832244873,,
+validation textile (unseen real),Textile Trash/Textile Trash_263.jpg,,,8.4624662399292,,
+validation textile (unseen real),Textile Trash/Textile Trash_264.jpg,,,11.26300048828125,,
+validation textile (unseen real),Textile Trash/Textile Trash_274.jpg,,,12.95374584197998,,
+validation textile (unseen real),Textile Trash/Textile Trash_281.jpg,,,11.466014862060547,,
+validation textile (unseen real),Textile Trash/Textile Trash_302.jpg,,,14.523015022277832,,
+validation textile (unseen real),Textile Trash/Textile Trash_307.jpg,,,18.28866195678711,,
+validation textile (unseen real),Textile Trash/Textile Trash_31.jpg,,,14.82093620300293,,
+validation textile (unseen real),Textile Trash/Textile Trash_312.jpg,,,15.468927383422852,,
+validation textile (unseen real),Textile Trash/Textile Trash_316.jpg,,,10.440781593322754,,
+validation textile (unseen real),Textile Trash/Textile Trash_317.jpg,,,5.807110786437988,,
+validation textile (unseen real),Textile Trash/Textile Trash_35.jpg,,,11.487454414367676,,
+validation textile (unseen real),Textile Trash/Textile Trash_39.jpg,,,8.372703552246094,,
+validation textile (unseen real),Textile Trash/Textile Trash_49.jpg,,,13.3030366897583,,
+validation textile (unseen real),Textile Trash/Textile Trash_55.jpg,,,9.22679615020752,,
+validation textile (unseen real),Textile Trash/Textile Trash_6.jpg,,,14.95565128326416,,
+validation textile (unseen real),Textile Trash/Textile Trash_60.jpg,,,14.71628189086914,,
+validation textile (unseen real),Textile Trash/Textile Trash_61.jpg,,,15.448436737060547,,
+validation textile (unseen real),Textile Trash/Textile Trash_66.jpg,,,10.661090850830078,,
+validation textile (unseen real),Textile Trash/Textile Trash_8.jpg,,,13.95212459564209,,
+validation textile (unseen real),Textile Trash/Textile Trash_83.jpg,,,18.41439437866211,,
+validation textile (unseen real),Textile Trash/Textile Trash_93.jpg,,,18.472335815429688,,
+validation textile (unseen real),Textile Trash/Textile Trash_94.jpg,,,16.820552825927734,,
+train textile (leave-one-out),Textile Trash/Textile Trash_10.jpg,,,13.855649948120117,,
+train textile (leave-one-out),Textile Trash/Textile Trash_100.jpg,,,13.054795265197754,,
+train textile (leave-one-out),Textile Trash/Textile Trash_104.jpg,,,7.145394325256348,,
+train textile (leave-one-out),Textile Trash/Textile Trash_106.jpg,,,14.298158645629883,,
+train textile (leave-one-out),Textile Trash/Textile Trash_107.jpg,,,19.91844940185547,,
+train textile (leave-one-out),Textile Trash/Textile Trash_11.jpg,,,15.86572265625,,
+train textile (leave-one-out),Textile Trash/Textile Trash_113.jpg,,,15.581452369689941,,
+train textile (leave-one-out),Textile Trash/Textile Trash_116.jpg,,,12.03075885772705,,
+train textile (leave-one-out),Textile Trash/Textile Trash_118.jpg,,,12.465054512023926,,
+train textile (leave-one-out),Textile Trash/Textile Trash_119.jpg,,,10.815887451171875,,
+train textile (leave-one-out),Textile Trash/Textile Trash_121.jpg,,,21.108675003051758,,
+train textile (leave-one-out),Textile Trash/Textile Trash_124.jpg,,,14.837646484375,,
+train textile (leave-one-out),Textile Trash/Textile Trash_125.jpg,,,12.90178394317627,,
+train textile (leave-one-out),Textile Trash/Textile Trash_128.jpg,,,17.69762420654297,,
+train textile (leave-one-out),Textile Trash/Textile Trash_133.jpg,,,17.36371612548828,,
+train textile (leave-one-out),Textile Trash/Textile Trash_136.jpg,,,20.60692596435547,,
+train textile (leave-one-out),Textile Trash/Textile Trash_141.jpg,,,17.03101348876953,,
+train textile (leave-one-out),Textile Trash/Textile Trash_146.jpg,,,26.02852439880371,,
+train textile (leave-one-out),Textile Trash/Textile Trash_151.jpg,,,23.015167236328125,,
+train textile (leave-one-out),Textile Trash/Textile Trash_154.jpg,,,26.455184936523438,,
+train textile (leave-one-out),Textile Trash/Textile Trash_158.jpg,,,10.815887451171875,,
+train textile (leave-one-out),Textile Trash/Textile Trash_16.jpg,,,20.72539710998535,,
+train textile (leave-one-out),Textile Trash/Textile Trash_162.jpg,,,15.214181900024414,,
+train textile (leave-one-out),Textile Trash/Textile Trash_163.jpg,,,12.481087684631348,,
+train textile (leave-one-out),Textile Trash/Textile Trash_164.jpg,,,9.109550476074219,,
+train textile (leave-one-out),Textile Trash/Textile Trash_169.jpg,,,12.01357650756836,,
+train textile (leave-one-out),Textile Trash/Textile Trash_170.jpg,,,18.744869232177734,,
+train textile (leave-one-out),Textile Trash/Textile Trash_172.jpg,,,17.024276733398438,,
+train textile (leave-one-out),Textile Trash/Textile Trash_173.jpg,,,15.50596809387207,,
+train textile (leave-one-out),Textile Trash/Textile Trash_175.jpg,,,16.120601654052734,,
+train textile (leave-one-out),Textile Trash/Textile Trash_178.jpg,,,13.857590675354004,,
+train textile (leave-one-out),Textile Trash/Textile Trash_187.jpg,,,14.495795249938965,,
+train textile (leave-one-out),Textile Trash/Textile Trash_188.jpg,,,11.583460807800293,,
+train textile (leave-one-out),Textile Trash/Textile Trash_189.jpg,,,14.072356224060059,,
+train textile (leave-one-out),Textile Trash/Textile Trash_192.jpg,,,14.421065330505371,,
+train textile (leave-one-out),Textile Trash/Textile Trash_193.jpg,,,14.151105880737305,,
+train textile (leave-one-out),Textile Trash/Textile Trash_197.jpg,,,7.863728046417236,,
+train textile (leave-one-out),Textile Trash/Textile Trash_2.jpg,,,18.428712844848633,,
+train textile (leave-one-out),Textile Trash/Textile Trash_200.jpg,,,14.11396598815918,,
+train textile (leave-one-out),Textile Trash/Textile Trash_203.jpg,,,13.445660591125488,,
+train textile (leave-one-out),Textile Trash/Textile Trash_205.jpg,,,12.01357650756836,,
+train textile (leave-one-out),Textile Trash/Textile Trash_208.jpg,,,17.731645584106445,,
+train textile (leave-one-out),Textile Trash/Textile Trash_212.jpg,,,19.708223342895508,,
+train textile (leave-one-out),Textile Trash/Textile Trash_213.jpg,,,12.780228614807129,,
+train textile (leave-one-out),Textile Trash/Textile Trash_221.jpg,,,16.07782554626465,,
+train textile (leave-one-out),Textile Trash/Textile Trash_222.jpg,,,12.83790111541748,,
+train textile (leave-one-out),Textile Trash/Textile Trash_223.jpg,,,10.400181770324707,,
+train textile (leave-one-out),Textile Trash/Textile Trash_224.jpg,,,13.135758399963379,,
+train textile (leave-one-out),Textile Trash/Textile Trash_227.jpg,,,16.310075759887695,,
+train textile (leave-one-out),Textile Trash/Textile Trash_23.jpg,,,10.131624221801758,,
+train textile (leave-one-out),Textile Trash/Textile Trash_233.jpg,,,19.41597557067871,,
+train textile (leave-one-out),Textile Trash/Textile Trash_235.jpg,,,10.642760276794434,,
+train textile (leave-one-out),Textile Trash/Textile Trash_238.jpg,,,18.221059799194336,,
+train textile (leave-one-out),Textile Trash/Textile Trash_240.jpg,,,20.3068904876709,,
+train textile (leave-one-out),Textile Trash/Textile Trash_241.jpg,,,17.05845069885254,,
+train textile (leave-one-out),Textile Trash/Textile Trash_243.jpg,,,9.539658546447754,,
+train textile (leave-one-out),Textile Trash/Textile Trash_245.jpg,,,11.124261856079102,,
+train textile (leave-one-out),Textile Trash/Textile Trash_247.jpg,,,12.75084114074707,,
+train textile (leave-one-out),Textile Trash/Textile Trash_25.jpg,,,10.579257011413574,,
+train textile (leave-one-out),Textile Trash/Textile Trash_252.jpg,,,13.929892539978027,,
+train textile (leave-one-out),Textile Trash/Textile Trash_255.jpg,,,15.052206993103027,,
+train textile (leave-one-out),Textile Trash/Textile Trash_259.jpg,,,7.149491786956787,,
+train textile (leave-one-out),Textile Trash/Textile Trash_26.jpg,,,8.833889961242676,,
+train textile (leave-one-out),Textile Trash/Textile Trash_265.jpg,,,18.775175094604492,,
+train textile (leave-one-out),Textile Trash/Textile Trash_267.jpg,,,15.746681213378906,,
+train textile (leave-one-out),Textile Trash/Textile Trash_268.jpg,,,27.07276153564453,,
+train textile (leave-one-out),Textile Trash/Textile Trash_270.jpg,,,23.395191192626953,,
+train textile (leave-one-out),Textile Trash/Textile Trash_271.jpg,,,18.180625915527344,,
+train textile (leave-one-out),Textile Trash/Textile Trash_275.jpg,,,10.567474365234375,,
+train textile (leave-one-out),Textile Trash/Textile Trash_277.jpg,,,13.25025463104248,,
+train textile (leave-one-out),Textile Trash/Textile Trash_278.jpg,,,9.935249328613281,,
+train textile (leave-one-out),Textile Trash/Textile Trash_280.jpg,,,11.896727561950684,,
+train textile (leave-one-out),Textile Trash/Textile Trash_282.jpg,,,9.009756088256836,,
+train textile (leave-one-out),Textile Trash/Textile Trash_284.jpg,,,10.057522773742676,,
+train textile (leave-one-out),Textile Trash/Textile Trash_285.jpg,,,12.482000350952148,,
+train textile (leave-one-out),Textile Trash/Textile Trash_287.jpg,,,10.105463027954102,,
+train textile (leave-one-out),Textile Trash/Textile Trash_288.jpg,,,13.733976364135742,,
+train textile (leave-one-out),Textile Trash/Textile Trash_291.jpg,,,15.08790397644043,,
+train textile (leave-one-out),Textile Trash/Textile Trash_293.jpg,,,16.587188720703125,,
+train textile (leave-one-out),Textile Trash/Textile Trash_294.jpg,,,16.869892120361328,,
+train textile (leave-one-out),Textile Trash/Textile Trash_298.jpg,,,15.73591136932373,,
+train textile (leave-one-out),Textile Trash/Textile Trash_301.jpg,,,15.816686630249023,,
+train textile (leave-one-out),Textile Trash/Textile Trash_303.jpg,,,15.816686630249023,,
+train textile (leave-one-out),Textile Trash/Textile Trash_304.jpg,,,13.562251091003418,,
+train textile (leave-one-out),Textile Trash/Textile Trash_306.jpg,,,8.97662353515625,,
+train textile (leave-one-out),Textile Trash/Textile Trash_309.jpg,,,13.086650848388672,,
+train textile (leave-one-out),Textile Trash/Textile Trash_311.jpg,,,14.31584358215332,,
+train textile (leave-one-out),Textile Trash/Textile Trash_314.jpg,,,10.561084747314453,,
+train textile (leave-one-out),Textile Trash/Textile Trash_318.jpg,,,5.260979652404785,,
+train textile (leave-one-out),Textile Trash/Textile Trash_32.jpg,,,14.839280128479004,,
+train textile (leave-one-out),Textile Trash/Textile Trash_33.jpg,,,13.922417640686035,,
+train textile (leave-one-out),Textile Trash/Textile Trash_36.jpg,,,7.081318378448486,,
+train textile (leave-one-out),Textile Trash/Textile Trash_38.jpg,,,7.194641590118408,,
+train textile (leave-one-out),Textile Trash/Textile Trash_4.jpg,,,7.507481098175049,,
+train textile (leave-one-out),Textile Trash/Textile Trash_43.jpg,,,15.511591911315918,,
+train textile (leave-one-out),Textile Trash/Textile Trash_44.jpg,,,16.207950592041016,,
+train textile (leave-one-out),Textile Trash/Textile Trash_45.jpg,,,19.977848052978516,,
+train textile (leave-one-out),Textile Trash/Textile Trash_47.jpg,,,8.901899337768555,,
+train textile (leave-one-out),Textile Trash/Textile Trash_5.jpg,,,15.652322769165039,,
+train textile (leave-one-out),Textile Trash/Textile Trash_50.jpg,,,14.687363624572754,,
+train textile (leave-one-out),Textile Trash/Textile Trash_52.jpg,,,23.05300521850586,,
+train textile (leave-one-out),Textile Trash/Textile Trash_53.jpg,,,22.398178100585938,,
+train textile (leave-one-out),Textile Trash/Textile Trash_56.jpg,,,20.261381149291992,,
+train textile (leave-one-out),Textile Trash/Textile Trash_63.jpg,,,10.706531524658203,,
+train textile (leave-one-out),Textile Trash/Textile Trash_64.jpg,,,14.694781303405762,,
+train textile (leave-one-out),Textile Trash/Textile Trash_65.jpg,,,11.27302074432373,,
+train textile (leave-one-out),Textile Trash/Textile Trash_70.jpg,,,11.948631286621094,,
+train textile (leave-one-out),Textile Trash/Textile Trash_73.jpg,,,11.38691234588623,,
+train textile (leave-one-out),Textile Trash/Textile Trash_75.jpg,,,8.750977516174316,,
+train textile (leave-one-out),Textile Trash/Textile Trash_76.jpg,,,18.1405029296875,,
+train textile (leave-one-out),Textile Trash/Textile Trash_77.jpg,,,19.29401969909668,,
+train textile (leave-one-out),Textile Trash/Textile Trash_79.jpg,,,13.303171157836914,,
+train textile (leave-one-out),Textile Trash/Textile Trash_84.jpg,,,16.110660552978516,,
+train textile (leave-one-out),Textile Trash/Textile Trash_86.jpg,,,11.797738075256348,,
+train textile (leave-one-out),Textile Trash/Textile Trash_89.jpg,,,7.495436668395996,,
+train textile (leave-one-out),Textile Trash/Textile Trash_90.jpg,,,11.978113174438477,,
+train textile (leave-one-out),Textile Trash/Textile Trash_92.jpg,,,17.962568283081055,,
+train textile (leave-one-out),Textile Trash/Textile Trash_95.jpg,,,14.11396598815918,,
+train textile (leave-one-out),Textile Trash/Textile Trash_97.jpg,,,14.180407524108887,,
+train textile (leave-one-out),Textile Trash/Textile Trash_98.jpg,,,14.151105880737305,,
+generated seed 0,generated/cvae_seed0/textile_000,False,Glass,9.341907501220703,Glass/Glass_97.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_001,False,Plastic,7.814569473266602,Plastic/Plastic_857.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_002,False,Metal,13.062625885009766,Metal/Metal_633.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_003,False,Plastic,9.965460777282715,Plastic/Plastic_481.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_004,False,Cardboard,12.45439624786377,Cardboard/Cardboard_113.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_005,False,Plastic,11.00244426727295,Plastic/Plastic_640.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_006,False,Glass,9.533183097839355,Glass/Glass_222.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_007,False,Glass,10.760711669921875,Glass/Glass_329.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_008,False,Metal,10.177733421325684,Metal/Metal_419.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_009,False,Metal,12.761832237243652,Metal/Metal_430.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_010,False,Glass,10.14494800567627,Glass/Glass_96.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_011,False,Plastic,10.033185958862305,Plastic/Plastic_897.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_012,False,Plastic,8.783464431762695,Plastic/Plastic_875.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_013,False,Glass,10.11862564086914,Glass/Glass_390.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_014,False,Metal,12.539994239807129,Metal/Metal_371.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_015,False,Plastic,9.037967681884766,Plastic/Plastic_424.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_016,False,Metal,10.02170467376709,Metal/Metal_447.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_017,False,Vegetation,10.93338394165039,Vegetation/Vegetation_186.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_018,False,Glass,7.042065620422363,Glass/Glass_147.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_019,False,Miscellaneous Trash,7.531892776489258,Miscellaneous Trash/Miscellaneous Trash_84.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_020,False,Glass,11.089000701904297,Glass/Glass_17.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_021,False,Glass,9.525846481323242,Glass/Glass_329.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_022,False,Metal,10.445350646972656,Metal/Metal_447.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_023,False,Glass,9.018539428710938,Glass/Glass_96.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_024,False,Miscellaneous Trash,10.409963607788086,Miscellaneous Trash/Miscellaneous Trash_373.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_025,False,Glass,10.044770240783691,Glass/Glass_326.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_026,False,Plastic,7.3345537185668945,Plastic/Plastic_783.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_027,False,Plastic,6.333762168884277,Plastic/Plastic_461.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_028,False,Metal,11.50830364227295,Metal/Metal_473.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_029,False,Metal,10.329275131225586,Metal/Metal_498.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_030,False,Glass,10.508790016174316,Glass/Glass_35.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_031,False,Glass,6.432314395904541,Glass/Glass_144.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_032,False,Metal,16.758676528930664,Metal/Metal_607.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_033,False,Glass,7.051433086395264,Glass/Glass_142.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_034,False,Glass,7.792203426361084,Glass/Glass_329.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_035,False,Glass,9.297897338867188,Glass/Glass_96.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_036,False,Paper,11.391304016113281,Paper/Paper_163.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_037,False,Glass,9.291600227355957,Glass/Glass_330.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_038,False,Metal,9.644401550292969,Metal/Metal_584.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_039,False,Metal,11.598736763000488,Metal/Metal_430.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_040,False,Plastic,7.388460636138916,Plastic/Plastic_807.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_041,False,Metal,10.5472412109375,Metal/Metal_29.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_042,False,Glass,8.381669998168945,Glass/Glass_147.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_043,False,Plastic,8.505231857299805,Plastic/Plastic_831.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_044,False,Miscellaneous Trash,15.331902503967285,Miscellaneous Trash/Miscellaneous Trash_345.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_045,False,Paper,10.613191604614258,Paper/Paper_426.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_046,False,Vegetation,9.401122093200684,Vegetation/Vegetation_185.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_047,False,Metal,12.430517196655273,Metal/Metal_631.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_048,False,Glass,11.470965385437012,Glass/Glass_73.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_049,False,Plastic,9.475727081298828,Plastic/Plastic_492.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_050,False,Cardboard,11.843480110168457,Cardboard/Cardboard_153.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_051,False,Plastic,9.043585777282715,Plastic/Plastic_351.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_052,False,Plastic,7.630733489990234,Plastic/Plastic_239.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_053,False,Metal,10.878686904907227,Metal/Metal_486.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_054,False,Plastic,13.175130844116211,Plastic/Plastic_711.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_055,False,Glass,8.44478988647461,Glass/Glass_96.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_056,False,Metal,9.221590042114258,Metal/Metal_270.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_057,False,Glass,9.12997055053711,Glass/Glass_329.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_058,False,Plastic,9.695963859558105,Plastic/Plastic_239.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_059,False,Glass,7.8032402992248535,Glass/Glass_96.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_060,False,Metal,11.05273723602295,Metal/Metal_320.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_061,False,Glass,11.123059272766113,Glass/Glass_59.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_062,False,Metal,8.264938354492188,Metal/Metal_419.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_063,False,Glass,8.371063232421875,Glass/Glass_303.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_064,False,Vegetation,9.692131996154785,Vegetation/Vegetation_206.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_065,False,Plastic,8.806241989135742,Plastic/Plastic_783.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_066,False,Metal,11.371556282043457,Metal/Metal_430.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_067,False,Metal,9.79676342010498,Metal/Metal_587.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_068,False,Glass,10.862815856933594,Glass/Glass_96.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_069,False,Metal,10.18435001373291,Metal/Metal_351.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_070,False,Glass,7.500985622406006,Glass/Glass_96.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_071,False,Vegetation,11.072057723999023,Vegetation/Vegetation_196.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_072,False,Cardboard,9.433820724487305,Cardboard/Cardboard_17.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_073,False,Plastic,8.289484024047852,Plastic/Plastic_880.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_074,False,Glass,7.567259311676025,Glass/Glass_314.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_075,False,Paper,13.812361717224121,Paper/Paper_163.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_076,False,Glass,9.846234321594238,Glass/Glass_328.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_077,False,Glass,7.887028217315674,Glass/Glass_96.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_078,False,Paper,10.031083106994629,Paper/Paper_386.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_079,False,Plastic,10.466383934020996,Plastic/Plastic_461.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_080,False,Paper,9.872185707092285,Paper/Paper_168.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_081,False,Metal,6.279337406158447,Metal/Metal_715.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_082,False,Metal,10.379030227661133,Metal/Metal_351.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_083,False,Metal,11.353991508483887,Metal/Metal_275.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_084,False,Glass,10.746845245361328,Glass/Glass_260.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_085,False,Glass,8.54706859588623,Glass/Glass_147.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_086,False,Metal,8.050065040588379,Metal/Metal_270.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_087,False,Metal,11.351181030273438,Metal/Metal_638.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_088,False,Metal,13.10531997680664,Metal/Metal_436.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_089,False,Metal,10.253154754638672,Metal/Metal_473.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_090,False,Metal,8.308680534362793,Metal/Metal_628.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_091,False,Food Organics,9.996294021606445,Food Organics/Food Organics_282.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_092,False,Plastic,8.66340446472168,Plastic/Plastic_424.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_093,False,Glass,10.504021644592285,Glass/Glass_281.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_094,False,Metal,10.571821212768555,Metal/Metal_535.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_095,False,Glass,8.862738609313965,Glass/Glass_281.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_096,True,Glass,5.791322708129883,Glass/Glass_174.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_097,False,Metal,10.502669334411621,Metal/Metal_486.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_098,False,Paper,8.603104591369629,Paper/Paper_5.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_099,True,Plastic,5.660395622253418,Plastic/Plastic_798.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_100,False,Paper,11.35502815246582,Paper/Paper_426.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_101,False,Metal,10.91967487335205,Metal/Metal_473.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_102,False,Glass,13.166254997253418,Glass/Glass_17.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_103,False,Metal,10.090455055236816,Metal/Metal_471.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_104,False,Cardboard,10.072469711303711,Cardboard/Cardboard_277.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_105,False,Plastic,7.030577659606934,Plastic/Plastic_879.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_106,False,Plastic,9.390321731567383,Plastic/Plastic_895.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_107,False,Metal,11.674922943115234,Metal/Metal_419.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_108,False,Plastic,9.860180854797363,Plastic/Plastic_869.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_109,False,Plastic,8.248030662536621,Plastic/Plastic_815.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_110,False,Metal,12.915311813354492,Metal/Metal_176.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_111,False,Metal,9.912961959838867,Metal/Metal_419.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_112,False,Metal,10.551194190979004,Metal/Metal_419.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_113,False,Plastic,10.215333938598633,Plastic/Plastic_424.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_114,False,Vegetation,10.498261451721191,Vegetation/Vegetation_196.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_115,False,Glass,9.504115104675293,Glass/Glass_356.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_116,False,Plastic,9.767003059387207,Plastic/Plastic_475.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_117,False,Miscellaneous Trash,10.532638549804688,Miscellaneous Trash/Miscellaneous Trash_84.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_118,False,Metal,12.737069129943848,Metal/Metal_522.jpg,0.0
+generated seed 0,generated/cvae_seed0/textile_119,False,Glass,7.816906452178955,Glass/Glass_321.jpg,0.0
+generated seed 1,generated/cvae_seed1/textile_000,False,Metal,13.256795883178711,Metal/Metal_382.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_001,False,Glass,6.53246545791626,Glass/Glass_326.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_002,False,Plastic,8.557613372802734,Plastic/Plastic_528.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_003,False,Plastic,6.166886806488037,Plastic/Plastic_798.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_004,False,Plastic,13.112834930419922,Plastic/Plastic_555.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_005,False,Glass,11.172906875610352,Glass/Glass_108.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_006,False,Glass,11.088338851928711,Glass/Glass_280.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_007,False,Glass,8.090506553649902,Glass/Glass_356.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_008,False,Glass,8.38968276977539,Glass/Glass_229.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_009,False,Glass,11.00903606414795,Glass/Glass_328.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_010,False,Glass,8.657859802246094,Glass/Glass_96.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_011,False,Glass,8.688611030578613,Glass/Glass_281.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_012,False,Metal,14.718463897705078,Metal/Metal_417.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_013,False,Glass,8.758787155151367,Glass/Glass_356.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_014,False,Glass,8.39915943145752,Glass/Glass_326.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_015,False,Miscellaneous Trash,8.745306015014648,Miscellaneous Trash/Miscellaneous Trash_373.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_016,False,Glass,9.262006759643555,Glass/Glass_356.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_017,False,Plastic,7.531988143920898,Plastic/Plastic_798.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_018,False,Glass,9.760644912719727,Glass/Glass_99.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_019,False,Metal,9.601333618164062,Metal/Metal_471.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_020,False,Glass,7.007593631744385,Glass/Glass_314.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_021,False,Miscellaneous Trash,10.037613868713379,Miscellaneous Trash/Miscellaneous Trash_354.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_022,False,Metal,8.46216869354248,Metal/Metal_271.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_023,False,Glass,9.50115966796875,Glass/Glass_206.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_024,False,Plastic,9.778738975524902,Plastic/Plastic_514.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_025,False,Plastic,6.687860012054443,Plastic/Plastic_807.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_026,False,Plastic,9.546538352966309,Plastic/Plastic_448.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_027,False,Glass,9.221501350402832,Glass/Glass_177.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_028,False,Metal,10.702221870422363,Metal/Metal_631.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_029,False,Plastic,9.119983673095703,Plastic/Plastic_783.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_030,False,Glass,8.136007308959961,Glass/Glass_165.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_031,False,Metal,7.066405296325684,Metal/Metal_270.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_032,False,Cardboard,10.683758735656738,Cardboard/Cardboard_421.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_033,False,Glass,7.652726650238037,Glass/Glass_280.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_034,False,Plastic,7.273551940917969,Plastic/Plastic_857.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_035,False,Glass,8.63746452331543,Glass/Glass_326.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_036,False,Metal,8.814396858215332,Metal/Metal_348.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_037,False,Metal,12.423990249633789,Metal/Metal_629.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_038,False,Glass,8.837187767028809,Glass/Glass_84.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_039,False,Glass,7.903888702392578,Glass/Glass_306.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_040,False,Glass,10.599019050598145,Glass/Glass_282.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_041,False,Plastic,14.004973411560059,Plastic/Plastic_532.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_042,False,Glass,7.575185298919678,Glass/Glass_217.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_043,False,Vegetation,13.698671340942383,Vegetation/Vegetation_362.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_044,False,Glass,9.735599517822266,Glass/Glass_230.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_045,False,Plastic,12.149704933166504,Plastic/Plastic_336.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_046,False,Glass,11.512554168701172,Glass/Glass_328.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_047,False,Glass,6.174182891845703,Glass/Glass_306.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_048,False,Plastic,10.986427307128906,Plastic/Plastic_702.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_049,False,Glass,10.176013946533203,Glass/Glass_59.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_050,False,Glass,8.108024597167969,Glass/Glass_159.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_051,False,Metal,7.2067461013793945,Metal/Metal_553.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_052,False,Metal,10.355838775634766,Metal/Metal_274.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_053,False,Metal,9.744230270385742,Metal/Metal_169.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_054,False,Plastic,14.38675308227539,Plastic/Plastic_570.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_055,False,Glass,6.0436553955078125,Glass/Glass_157.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_056,False,Plastic,9.379911422729492,Plastic/Plastic_422.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_057,False,Glass,8.05573558807373,Glass/Glass_163.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_058,False,Miscellaneous Trash,10.136115074157715,Miscellaneous Trash/Miscellaneous Trash_84.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_059,False,Glass,7.949545383453369,Glass/Glass_126.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_060,False,Glass,10.113386154174805,Glass/Glass_96.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_061,False,Plastic,6.927552223205566,Plastic/Plastic_426.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_062,False,Plastic,7.929750442504883,Plastic/Plastic_895.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_063,False,Metal,11.84890079498291,Metal/Metal_382.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_064,False,Plastic,8.848150253295898,Plastic/Plastic_119.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_065,False,Glass,8.907819747924805,Glass/Glass_105.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_066,False,Metal,9.372077941894531,Metal/Metal_520.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_067,False,Glass,8.402395248413086,Glass/Glass_307.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_068,False,Metal,12.02319622039795,Metal/Metal_371.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_069,False,Glass,12.493997573852539,Glass/Glass_308.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_070,False,Metal,6.562829971313477,Metal/Metal_452.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_071,False,Metal,11.893217086791992,Metal/Metal_430.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_072,False,Glass,8.685091972351074,Glass/Glass_280.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_073,False,Miscellaneous Trash,9.02556324005127,Miscellaneous Trash/Miscellaneous Trash_417.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_074,False,Metal,12.11672592163086,Metal/Metal_415.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_075,False,Cardboard,12.972647666931152,Cardboard/Cardboard_113.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_076,False,Glass,8.869634628295898,Glass/Glass_230.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_077,False,Glass,9.022758483886719,Glass/Glass_84.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_078,False,Glass,9.271467208862305,Glass/Glass_356.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_079,False,Glass,9.043780326843262,Glass/Glass_267.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_080,False,Glass,9.124046325683594,Glass/Glass_97.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_081,False,Glass,8.99781322479248,Glass/Glass_356.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_082,False,Textile Trash,11.117658615112305,Textile Trash/Textile Trash_75.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_083,False,Metal,11.989421844482422,Metal/Metal_535.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_084,False,Glass,8.102883338928223,Glass/Glass_219.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_085,False,Metal,10.09822940826416,Metal/Metal_447.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_086,False,Glass,6.708497524261475,Glass/Glass_96.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_087,False,Glass,9.376021385192871,Glass/Glass_111.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_088,False,Plastic,10.2007474899292,Plastic/Plastic_641.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_089,False,Miscellaneous Trash,10.421028137207031,Miscellaneous Trash/Miscellaneous Trash_67.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_090,False,Glass,10.522462844848633,Glass/Glass_356.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_091,False,Metal,11.690805435180664,Metal/Metal_629.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_092,False,Glass,7.915367603302002,Glass/Glass_155.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_093,False,Metal,9.356982231140137,Metal/Metal_348.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_094,False,Metal,9.894719123840332,Metal/Metal_165.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_095,False,Plastic,10.81606388092041,Plastic/Plastic_453.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_096,False,Glass,9.748323440551758,Glass/Glass_229.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_097,False,Plastic,10.252141952514648,Plastic/Plastic_463.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_098,False,Metal,11.481587409973145,Metal/Metal_629.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_099,False,Glass,8.309432983398438,Glass/Glass_261.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_100,False,Plastic,10.388498306274414,Plastic/Plastic_351.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_101,False,Metal,12.163070678710938,Metal/Metal_382.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_102,False,Metal,10.098067283630371,Metal/Metal_551.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_103,False,Glass,6.939149856567383,Glass/Glass_321.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_104,False,Metal,13.390869140625,Metal/Metal_158.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_105,False,Glass,8.128018379211426,Glass/Glass_324.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_106,False,Metal,12.405130386352539,Metal/Metal_6.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_107,False,Plastic,11.352856636047363,Plastic/Plastic_322.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_108,False,Metal,11.379011154174805,Metal/Metal_350.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_109,False,Glass,8.987895965576172,Glass/Glass_283.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_110,False,Metal,13.19021224975586,Metal/Metal_366.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_111,False,Metal,10.577922821044922,Metal/Metal_522.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_112,False,Glass,8.999119758605957,Glass/Glass_97.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_113,False,Glass,7.933518886566162,Glass/Glass_229.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_114,False,Glass,8.731802940368652,Glass/Glass_326.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_115,False,Food Organics,14.295295715332031,Food Organics/Food Organics_185.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_116,False,Glass,10.318528175354004,Glass/Glass_321.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_117,False,Metal,10.428362846374512,Metal/Metal_382.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_118,False,Miscellaneous Trash,8.550898551940918,Miscellaneous Trash/Miscellaneous Trash_222.jpg,1.0
+generated seed 1,generated/cvae_seed1/textile_119,False,Glass,8.86495304107666,Glass/Glass_84.jpg,1.0
+generated seed 2,generated/cvae_seed2/textile_000,False,Glass,13.24671459197998,Glass/Glass_217.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_001,False,Plastic,6.9328508377075195,Plastic/Plastic_118.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_002,False,Vegetation,11.335640907287598,Vegetation/Vegetation_196.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_003,False,Metal,12.253011703491211,Metal/Metal_366.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_004,False,Glass,10.17763614654541,Glass/Glass_147.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_005,False,Glass,8.04727840423584,Glass/Glass_96.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_006,False,Glass,9.567517280578613,Glass/Glass_280.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_007,False,Vegetation,10.782883644104004,Vegetation/Vegetation_345.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_008,False,Miscellaneous Trash,11.649815559387207,Miscellaneous Trash/Miscellaneous Trash_163.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_009,False,Plastic,13.293136596679688,Plastic/Plastic_37.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_010,False,Metal,13.993987083435059,Metal/Metal_470.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_011,False,Glass,7.878785610198975,Glass/Glass_162.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_012,False,Food Organics,9.082871437072754,Food Organics/Food Organics_24.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_013,False,Glass,8.693917274475098,Glass/Glass_325.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_014,False,Metal,9.680295944213867,Metal/Metal_347.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_015,False,Paper,12.109975814819336,Paper/Paper_89.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_016,False,Metal,8.304243087768555,Metal/Metal_529.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_017,False,Plastic,11.590272903442383,Plastic/Plastic_448.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_018,False,Plastic,10.75002384185791,Plastic/Plastic_321.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_019,False,Plastic,8.608101844787598,Plastic/Plastic_895.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_020,False,Miscellaneous Trash,9.734999656677246,Miscellaneous Trash/Miscellaneous Trash_408.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_021,False,Glass,8.386760711669922,Glass/Glass_282.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_022,False,Plastic,11.36141586303711,Plastic/Plastic_862.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_023,False,Glass,8.713869094848633,Glass/Glass_330.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_024,False,Plastic,8.227052688598633,Plastic/Plastic_895.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_025,False,Glass,10.61982250213623,Glass/Glass_59.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_026,False,Metal,7.308117866516113,Metal/Metal_597.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_027,False,Plastic,9.628385543823242,Plastic/Plastic_880.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_028,False,Glass,9.879511833190918,Glass/Glass_59.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_029,False,Glass,10.791094779968262,Glass/Glass_59.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_030,False,Glass,9.940984725952148,Glass/Glass_261.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_031,False,Miscellaneous Trash,9.181172370910645,Miscellaneous Trash/Miscellaneous Trash_89.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_032,False,Metal,14.149992942810059,Metal/Metal_470.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_033,False,Metal,7.922230243682861,Metal/Metal_528.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_034,False,Metal,10.154545783996582,Metal/Metal_535.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_035,False,Glass,7.293148517608643,Glass/Glass_326.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_036,False,Miscellaneous Trash,8.931337356567383,Miscellaneous Trash/Miscellaneous Trash_434.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_037,False,Food Organics,10.087750434875488,Food Organics/Food Organics_390.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_038,False,Plastic,11.28255558013916,Plastic/Plastic_827.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_039,False,Glass,8.354233741760254,Glass/Glass_111.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_040,False,Glass,8.096315383911133,Glass/Glass_216.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_041,False,Plastic,7.797410011291504,Plastic/Plastic_782.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_042,False,Glass,10.86987590789795,Glass/Glass_126.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_043,False,Glass,8.64681339263916,Glass/Glass_258.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_044,False,Metal,13.898970603942871,Metal/Metal_393.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_045,False,Metal,11.024203300476074,Metal/Metal_382.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_046,False,Glass,6.599984645843506,Glass/Glass_306.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_047,False,Metal,11.888360023498535,Metal/Metal_631.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_048,False,Glass,9.252436637878418,Glass/Glass_96.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_049,False,Glass,10.023908615112305,Glass/Glass_326.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_050,False,Vegetation,14.232044219970703,Vegetation/Vegetation_167.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_051,False,Glass,6.828752517700195,Glass/Glass_314.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_052,False,Glass,12.290075302124023,Glass/Glass_330.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_053,True,Glass,4.933974266052246,Glass/Glass_230.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_054,False,Plastic,8.307785034179688,Plastic/Plastic_461.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_055,False,Plastic,10.129051208496094,Plastic/Plastic_695.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_056,False,Vegetation,9.898923873901367,Vegetation/Vegetation_196.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_057,False,Glass,7.572179794311523,Glass/Glass_229.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_058,False,Glass,9.496718406677246,Glass/Glass_71.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_059,False,Metal,13.123026847839355,Metal/Metal_348.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_060,False,Food Organics,10.093832969665527,Food Organics/Food Organics_278.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_061,False,Miscellaneous Trash,9.044642448425293,Miscellaneous Trash/Miscellaneous Trash_109.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_062,False,Glass,9.12946891784668,Glass/Glass_283.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_063,False,Metal,9.518033027648926,Metal/Metal_628.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_064,False,Glass,7.279943466186523,Glass/Glass_142.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_065,False,Metal,9.862656593322754,Metal/Metal_450.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_066,False,Glass,15.313154220581055,Glass/Glass_280.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_067,False,Plastic,9.115635871887207,Plastic/Plastic_426.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_068,False,Glass,10.899667739868164,Glass/Glass_281.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_069,False,Glass,10.012524604797363,Glass/Glass_263.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_070,False,Glass,11.019780158996582,Glass/Glass_258.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_071,False,Metal,10.340767860412598,Metal/Metal_348.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_072,False,Plastic,9.567757606506348,Plastic/Plastic_895.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_073,False,Miscellaneous Trash,8.964681625366211,Miscellaneous Trash/Miscellaneous Trash_373.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_074,False,Glass,8.03764533996582,Glass/Glass_217.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_075,False,Plastic,8.999279022216797,Plastic/Plastic_782.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_076,False,Plastic,7.799251079559326,Plastic/Plastic_883.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_077,False,Metal,9.34091854095459,Metal/Metal_221.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_078,False,Plastic,11.796773910522461,Plastic/Plastic_546.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_079,False,Metal,10.308999061584473,Metal/Metal_71.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_080,False,Miscellaneous Trash,10.457819938659668,Miscellaneous Trash/Miscellaneous Trash_345.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_081,False,Metal,8.80695915222168,Metal/Metal_631.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_082,False,Plastic,12.007280349731445,Plastic/Plastic_524.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_083,False,Plastic,8.472264289855957,Plastic/Plastic_488.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_084,False,Metal,11.421003341674805,Metal/Metal_636.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_085,False,Paper,11.548704147338867,Paper/Paper_85.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_086,False,Plastic,8.144289016723633,Plastic/Plastic_504.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_087,False,Metal,7.861169338226318,Metal/Metal_287.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_088,False,Glass,7.818990707397461,Glass/Glass_142.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_089,False,Metal,16.106958389282227,Metal/Metal_591.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_090,False,Vegetation,11.2021484375,Vegetation/Vegetation_198.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_091,False,Glass,7.601502418518066,Glass/Glass_96.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_092,False,Metal,11.817740440368652,Metal/Metal_447.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_093,False,Metal,13.953152656555176,Metal/Metal_535.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_094,False,Vegetation,10.264208793640137,Vegetation/Vegetation_196.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_095,False,Glass,7.522564888000488,Glass/Glass_306.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_096,False,Plastic,9.907940864562988,Plastic/Plastic_850.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_097,False,Vegetation,8.558832168579102,Vegetation/Vegetation_196.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_098,False,Metal,12.145174980163574,Metal/Metal_381.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_099,False,Glass,11.302042007446289,Glass/Glass_217.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_100,False,Plastic,7.368610382080078,Plastic/Plastic_422.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_101,False,Metal,9.764300346374512,Metal/Metal_559.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_102,False,Plastic,9.73164176940918,Plastic/Plastic_879.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_103,False,Glass,8.592218399047852,Glass/Glass_97.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_104,False,Miscellaneous Trash,9.18468189239502,Miscellaneous Trash/Miscellaneous Trash_163.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_105,False,Glass,8.820073127746582,Glass/Glass_147.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_106,False,Miscellaneous Trash,12.06594181060791,Miscellaneous Trash/Miscellaneous Trash_209.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_107,False,Glass,7.920845985412598,Glass/Glass_97.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_108,False,Glass,9.69669246673584,Glass/Glass_356.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_109,False,Glass,10.285490036010742,Glass/Glass_176.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_110,False,Glass,11.360974311828613,Glass/Glass_253.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_111,False,Glass,7.826390743255615,Glass/Glass_163.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_112,False,Glass,6.425724506378174,Glass/Glass_147.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_113,False,Vegetation,12.501976013183594,Vegetation/Vegetation_164.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_114,False,Glass,8.109883308410645,Glass/Glass_219.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_115,False,Plastic,9.195995330810547,Plastic/Plastic_424.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_116,False,Miscellaneous Trash,9.898503303527832,Miscellaneous Trash/Miscellaneous Trash_375.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_117,False,Glass,11.87181568145752,Glass/Glass_144.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_118,False,Glass,9.612872123718262,Glass/Glass_58.jpg,2.0
+generated seed 2,generated/cvae_seed2/textile_119,False,Glass,7.310916900634766,Glass/Glass_321.jpg,2.0

@@ -1,0 +1,5 @@
+architecture,batch_size,best_epoch,epochs,gradient_clip,learning_rate,method,run_id,seed,training_loop_seconds,val_loss,val_macro_f1,warmup,weight_decay
+pooled_mlp,64,10,10,1.0,0.001,baseline_mlp,fa72e9a6485860cb,0,197.07939869999245,1.3301585224312795,0.517035538845016,True,0.01
+pooled_mlp,64,7,10,1.0,0.0003,baseline_mlp,2bdccf09c2bea50b,0,191.2042470000015,1.503111838622832,0.4344140010623162,True,0.01
+scratch_cnn,64,10,10,1.0,0.001,scratch_cnn,9cfe43cd5c0658b3,0,200.01982869999483,1.1503132692525084,0.5634551877389433,True,0.01
+scratch_cnn,64,10,10,1.0,0.0003,scratch_cnn,175ee17f79d38e41,0,194.9448046000034,1.3371748464208253,0.513594660306514,True,0.01
