@@ -1,0 +1,5 @@
+condition,final_loss,frozen_unchanged,images,passed,scope,steps,trainable_updated,training_batch_accuracy
+head_only,4.6491313696606085e-06,True,9,True,diagnostic_train_only_not_a_comparison_run,200,True,1.0
+low_rank_adapters,2.6490951654523087e-08,True,9,True,diagnostic_train_only_not_a_comparison_run,200,True,1.0
+full_depth_dependent,1.7219099390786141e-06,True,9,True,diagnostic_train_only_not_a_comparison_run,200,True,1.0
+random_init_control,2.9139996513549704e-06,True,9,True,diagnostic_train_only_not_a_comparison_run,200,True,1.0

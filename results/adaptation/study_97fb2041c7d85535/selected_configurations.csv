@@ -1,0 +1,5 @@
+learning_rate,method,selected_epoch,selected_trial,selection_uses
+0.001,head_only,7,0ab4b4c84316491f,validation_only
+0.001,low_rank_adapters,8,4a0457fe181f4539,validation_only
+0.001,full_depth_dependent,10,f6da25c8d996a1d5,validation_only
+0.001,random_init_control,9,1d70f1842fa7142e,validation_only

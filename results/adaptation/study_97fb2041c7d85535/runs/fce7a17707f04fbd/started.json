@@ -1,0 +1,18 @@
+{
+  "signature": "fce7a17707f04fbd9496f8bb6e8a22bea387acfc8f59a803db5c7b5265c989da",
+  "config": {
+    "method": "head_only",
+    "architecture": "resnet18",
+    "seed": 1,
+    "learning_rate": 0.001,
+    "epochs": 10,
+    "batch_size": 64,
+    "weight_decay": 0.01,
+    "gradient_clip": 1.0,
+    "warmup": true,
+    "lora_rank": 8,
+    "lora_alpha": 16,
+    "depth_decay": 0.5,
+    "pretrained": true
+  }
+}

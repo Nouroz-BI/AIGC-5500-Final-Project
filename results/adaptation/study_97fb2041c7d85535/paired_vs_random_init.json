@@ -1,0 +1,74 @@
+[
+  {
+    "comparison": "head_only_minus_random_init",
+    "seed": 0,
+    "delta_macro_f1": 0.010820657548347268,
+    "delta_textile_recall": 0.06382978723404259,
+    "delta_textile_fpr": 0.0030165912518853692,
+    "delta_training_seconds": 8.554416399994807
+  },
+  {
+    "comparison": "head_only_minus_random_init",
+    "seed": 1,
+    "delta_macro_f1": -0.0005982642374678937,
+    "delta_textile_recall": 0.08510638297872336,
+    "delta_textile_fpr": -0.0015082956259426846,
+    "delta_training_seconds": 10.170976300003531
+  },
+  {
+    "comparison": "head_only_minus_random_init",
+    "seed": 2,
+    "delta_macro_f1": -0.027782622256322997,
+    "delta_textile_recall": 0.021276595744680826,
+    "delta_textile_fpr": 0.0015082956259426846,
+    "delta_training_seconds": -29.917909700001474
+  },
+  {
+    "comparison": "low_rank_adapters_minus_random_init",
+    "seed": 0,
+    "delta_macro_f1": 0.12330842260358132,
+    "delta_textile_recall": 0.2553191489361702,
+    "delta_textile_fpr": -0.007541478129713423,
+    "delta_training_seconds": 16.917858100001467
+  },
+  {
+    "comparison": "low_rank_adapters_minus_random_init",
+    "seed": 1,
+    "delta_macro_f1": 0.1105773300755335,
+    "delta_textile_recall": 0.21276595744680854,
+    "delta_textile_fpr": -0.0030165912518853692,
+    "delta_training_seconds": 4.9320356999960495
+  },
+  {
+    "comparison": "low_rank_adapters_minus_random_init",
+    "seed": 2,
+    "delta_macro_f1": 0.08390820717402658,
+    "delta_textile_recall": 0.21276595744680854,
+    "delta_textile_fpr": -0.004524886877828055,
+    "delta_training_seconds": -33.427451499999734
+  },
+  {
+    "comparison": "full_depth_dependent_minus_random_init",
+    "seed": 0,
+    "delta_macro_f1": 0.14614548008604522,
+    "delta_textile_recall": 0.2553191489361702,
+    "delta_textile_fpr": -0.009049773755656108,
+    "delta_training_seconds": -4.901545900000201
+  },
+  {
+    "comparison": "full_depth_dependent_minus_random_init",
+    "seed": 1,
+    "delta_macro_f1": 0.1291417209493031,
+    "delta_textile_recall": 0.38297872340425526,
+    "delta_textile_fpr": -0.0030165912518853692,
+    "delta_training_seconds": 2.258480200005579
+  },
+  {
+    "comparison": "full_depth_dependent_minus_random_init",
+    "seed": 2,
+    "delta_macro_f1": 0.1248891144147124,
+    "delta_textile_recall": 0.3404255319148936,
+    "delta_textile_fpr": 0.0015082956259426846,
+    "delta_training_seconds": -31.245688100003463
+  }
+]

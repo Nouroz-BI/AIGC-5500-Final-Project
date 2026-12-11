@@ -1,0 +1,11 @@
+{
+  "study_signature": "97fb2041c7d855354a9d4170d304c74dfdb34ddae3f79f118dd002c3f1e83a48",
+  "status": "adaptation_validation_complete_test_not_evaluated",
+  "purpose": "official_adaptation",
+  "final_runs": 12,
+  "validation_images_per_seed": 710,
+  "holdout_images_per_seed": 473,
+  "test_predictions": false,
+  "report_source_sha256": "21002b21b51ad412f17d6774daa1beaf40723178e4707d834076204e061d70f7",
+  "uncertainty": "Wilson intervals per seed; sample SD across three seeds; no pooled n"
+}

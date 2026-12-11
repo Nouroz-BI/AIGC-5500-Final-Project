@@ -1,0 +1,46 @@
+[
+  {
+    "condition": "head_only",
+    "images": 9,
+    "steps": 200,
+    "final_loss": 4.6491313696606085e-06,
+    "training_batch_accuracy": 1.0,
+    "trainable_updated": true,
+    "frozen_unchanged": true,
+    "passed": true,
+    "scope": "diagnostic_train_only_not_a_comparison_run"
+  },
+  {
+    "condition": "low_rank_adapters",
+    "images": 9,
+    "steps": 200,
+    "final_loss": 2.6490951654523087e-08,
+    "training_batch_accuracy": 1.0,
+    "trainable_updated": true,
+    "frozen_unchanged": true,
+    "passed": true,
+    "scope": "diagnostic_train_only_not_a_comparison_run"
+  },
+  {
+    "condition": "full_depth_dependent",
+    "images": 9,
+    "steps": 200,
+    "final_loss": 1.7219099390786141e-06,
+    "training_batch_accuracy": 1.0,
+    "trainable_updated": true,
+    "frozen_unchanged": true,
+    "passed": true,
+    "scope": "diagnostic_train_only_not_a_comparison_run"
+  },
+  {
+    "condition": "random_init_control",
+    "images": 9,
+    "steps": 200,
+    "final_loss": 2.9139996513549704e-06,
+    "training_batch_accuracy": 1.0,
+    "trainable_updated": true,
+    "frozen_unchanged": true,
+    "passed": true,
+    "scope": "diagnostic_train_only_not_a_comparison_run"
+  }
+]

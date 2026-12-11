@@ -1,0 +1,122 @@
+{
+  "signature": "97fb2041c7d855354a9d4170d304c74dfdb34ddae3f79f118dd002c3f1e83a48",
+  "signature_data": {
+    "protocol": {
+      "version": "adaptation_v1",
+      "purpose": "official_adaptation",
+      "conditions": [
+        "head_only",
+        "low_rank_adapters",
+        "full_depth_dependent",
+        "random_init_control"
+      ],
+      "architecture": "resnet18",
+      "pretrained_checkpoint": "torchvision.ResNet18_Weights.IMAGENET1K_V1",
+      "epochs": 10,
+      "batch_size": 64,
+      "learning_rates": [
+        0.001,
+        0.0003
+      ],
+      "weight_decay": 0.01,
+      "gradient_clip": 1.0,
+      "training_seeds": [
+        0,
+        1,
+        2
+      ],
+      "tuning_seed": 0,
+      "optimizer": "AdamW",
+      "loss": "cross_entropy",
+      "augmentation": "none",
+      "class_weighting": "none",
+      "num_workers": 0,
+      "schedule": "first_epoch_warmup_then_cosine",
+      "selection": "macro_f1_then_lower_loss_then_earlier_epoch_then_lower_lr",
+      "input": "team_normalization_converted_to_imagenet_inside_model_no_resize",
+      "lora_rank": 8,
+      "lora_alpha": 16,
+      "lora_targets": "all_3x3_convs_in_layer1_to_layer4",
+      "depth_decay": 0.5,
+      "depth_multipliers": "head_1_layer4_decay_down_to_stem_decay_pow_5",
+      "frozen_backbone_batchnorm": "eval_mode_for_head_only_and_low_rank_adapters",
+      "random_init_learning_rate": "uniform_single_group"
+    },
+    "data_identity": {
+      "manifest_file_sha256": "ad533ed0c4e54cd31789b13ce265cbe0db9ca4b95600198397e30331c9cf3213",
+      "image_size": 64,
+      "class_names": [
+        "Cardboard",
+        "Food Organics",
+        "Glass",
+        "Metal",
+        "Miscellaneous Trash",
+        "Paper",
+        "Plastic",
+        "Textile Trash",
+        "Vegetation"
+      ],
+      "normalization": {
+        "mean": [
+          0.5983432974790289,
+          0.6195640586157618,
+          0.6322152285678427
+        ],
+        "std": [
+          0.15222235373359247,
+          0.152190594403616,
+          0.17598109712915908
+        ],
+        "fitted_on": "train",
+        "image_size": 64,
+        "image_count": 2778,
+        "pixel_count_per_channel": 11378688
+      },
+      "split_seed": 2026,
+      "config_sha256": "30fac1379615c037e7ba45fd317babb0c2917b797958d0e48fbe3b5f2fb5bc5d",
+      "source": {
+        "url": "https://archive.ics.uci.edu/dataset/908/realwaste",
+        "doi": "10.24432/C5SS4G",
+        "license": "CC BY 4.0",
+        "archive_sha256": "1ede08b32358ee62065bcc1c8cb47a2ece04e8dff5b1fb53342bb8750895b2f3"
+      }
+    },
+    "raw_inputs_sha256": "79fd17032e419d686fa5c07b4ce06c8b6ec62516662ffa60c26e7c5825713845",
+    "source_sha256": {
+      "src/config.py": "de4b0aa4c1521201c219baf56065ec71579b118ac0119ca58cd7052035644a7a",
+      "src/data.py": "fcdaf0a645f0b7749478dff1a590fbd8250a8d8861e2a9aa84e49f5457d527d4",
+      "src/evaluation.py": "9029caffff34674f54af093c19672ac79633ccf8cbd0e36e868f418cccf6c19d",
+      "src/prepared_data.py": "d0a61ff4e8b42496fb09d2232ab5993022b1481af3ed5671e95f228f1b1c2196",
+      "src/experiment_data.py": "deac384e604b9c9680d45584494734c0b7bca4b01f50e9279ca3fc4b75e68801",
+      "src/image_data.py": "230b81b6e2a9d9388d2697ce36ed24430993ab964ffe94cf801123f5355e1253",
+      "src/training.py": "b8c570433551503b4c3ef90bb1b852f1378a63176db878ca546c902af0b695e9",
+      "src/artifacts.py": "dab9adcfe7f26829ed485cd891a9938554c578c14eb1b6727721ff084dfb4bc8",
+      "src/foundations.py": "453e5646a401b686b6f44253ad6b142fd8550257ce329163ab9c14d8b17553ab",
+      "src/foundations_reporting.py": "2dcb91e1c5cd3048ed9a74152027ec141633832ee832df1679cd3b5fe35d895a",
+      "src/adaptation_models.py": "3bb8277d647fa392c5211b62adf61081158c6c7e4d00bb608bec21c91ee04197",
+      "src/adaptation.py": "21002b21b51ad412f17d6774daa1beaf40723178e4707d834076204e061d70f7",
+      "src/utils.py": "59b913774221f2ed7a03b2b4789c8fe3d23b2ed419987900f916ea725dc983b9"
+    },
+    "pretrained_state_sha256": "002b6a7ef7cbd8cf660ff36a256fd7a3afcf5730a72df7961fbb4dc8dd968a3e",
+    "environment": {
+      "device": "cuda",
+      "hardware": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "python": "3.12.10",
+      "torch": "2.9.1+cu128",
+      "torchvision": "0.24.1+cu128",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "pillow": "13.0.0",
+      "cuda_runtime": "12.8",
+      "driver": "617.42",
+      "cudnn": 91002,
+      "cpu_threads": 14
+    }
+  },
+  "created_utc": "2026-12-10T22:13:37.992384+00:00",
+  "git": {
+    "commit": "2e45973b2f423bcb211be1cc1b5f593b0c145558",
+    "dirty": true
+  }
+}

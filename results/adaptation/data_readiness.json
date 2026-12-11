@@ -1,0 +1,116 @@
+{
+  "component": "adaptation",
+  "owner": "Abhi Patel",
+  "status": "shared_data_checked_method_experiments_pending",
+  "manifest_file_sha256": "ad533ed0c4e54cd31789b13ce265cbe0db9ca4b95600198397e30331c9cf3213",
+  "normalization_sha256": "740aba499898f24f40d8df36cc7a77c57420d2eafe7738672d0b4407e8be83f8",
+  "archive_sha256": "1ede08b32358ee62065bcc1c8cb47a2ece04e8dff5b1fb53342bb8750895b2f3",
+  "image_size": 64,
+  "class_names": [
+    "Cardboard",
+    "Food Organics",
+    "Glass",
+    "Metal",
+    "Miscellaneous Trash",
+    "Paper",
+    "Plastic",
+    "Textile Trash",
+    "Vegetation"
+  ],
+  "normalization": {
+    "mean": [
+      0.5983432974790289,
+      0.6195640586157618,
+      0.6322152285678427
+    ],
+    "std": [
+      0.15222235373359247,
+      0.152190594403616,
+      0.17598109712915908
+    ],
+    "fitted_on": "train",
+    "image_size": 64,
+    "image_count": 2778,
+    "pixel_count_per_channel": 11378688
+  },
+  "split_seed": 2026,
+  "training_seeds": [
+    0,
+    1,
+    2
+  ],
+  "readiness_seed": 0,
+  "batch_size": 64,
+  "num_workers": 0,
+  "shuffle_train_only": true,
+  "test_available": false,
+  "raw_content_check": "one image per material per development split",
+  "checks": [
+    {
+      "split": "train",
+      "images": 2778,
+      "textiles": 120,
+      "low_contrast": 555,
+      "sampled_images": 9,
+      "tensor_shape": [
+        9,
+        3,
+        64,
+        64
+      ],
+      "tensor_dtype": "torch.float32",
+      "sample_tensor_sha256": "9570b2807484cbcc4b4d9576b005051f948f7eb8f41722cf3547221701093fd7",
+      "raw_hashes_match": true,
+      "finite_tensors": true
+    },
+    {
+      "split": "holdout",
+      "images": 473,
+      "textiles": 31,
+      "low_contrast": 94,
+      "sampled_images": 9,
+      "tensor_shape": [
+        9,
+        3,
+        64,
+        64
+      ],
+      "tensor_dtype": "torch.float32",
+      "sample_tensor_sha256": "c6063214af85364053d3626e634eb217222de9636c0eba053feef730db6e3188",
+      "raw_hashes_match": true,
+      "finite_tensors": true
+    },
+    {
+      "split": "val",
+      "images": 710,
+      "textiles": 47,
+      "low_contrast": 142,
+      "sampled_images": 9,
+      "tensor_shape": [
+        9,
+        3,
+        64,
+        64
+      ],
+      "tensor_dtype": "torch.float32",
+      "sample_tensor_sha256": "4e0aba3ab5ad6aeede7aaf7c703dc2d70779981dc5278f1210734843a7eca52c",
+      "raw_hashes_match": true,
+      "finite_tensors": true
+    }
+  ],
+  "environment": {
+    "python": "3.12.10",
+    "torch": "2.9.1+cu128",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "selected_device": "cuda",
+    "cpu_threads": 14
+  },
+  "loader_source_sha256": {
+    "experiment_data.py": "deac384e604b9c9680d45584494734c0b7bca4b01f50e9279ca3fc4b75e68801",
+    "image_data.py": "230b81b6e2a9d9388d2697ce36ed24430993ab964ffe94cf801123f5355e1253",
+    "prepared_data.py": "d0a61ff4e8b42496fb09d2232ab5993022b1481af3ed5671e95f228f1b1c2196",
+    "config.py": "de4b0aa4c1521201c219baf56065ec71579b118ac0119ca58cd7052035644a7a"
+  }
+}
