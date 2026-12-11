@@ -1,0 +1,13 @@
+comparison,defined_seeds,mean,metric,sample_sd,seeds
+full_depth_dependent_minus_random_init,3,0.13339210515002023,delta_macro_f1,0.01124755950322707,3
+full_depth_dependent_minus_random_init,3,0.326241134751773,delta_textile_recall,0.06500107368731686,3
+full_depth_dependent_minus_random_init,3,-0.0035193564605329308,delta_textile_fpr,0.005296960157291472,3
+full_depth_dependent_minus_random_init,3,-11.296251266666028,delta_training_seconds,17.643738716997632,3
+head_only_minus_random_init,3,-0.0058534096484812075,delta_macro_f1,0.019830928316334224,3
+head_only_minus_random_init,3,0.05673758865248226,delta_textile_recall,0.03250053684365844,3
+head_only_minus_random_init,3,0.001005530417295123,delta_textile_fpr,0.002303959625417717,3
+head_only_minus_random_init,3,-3.7308390000010454,delta_training_seconds,22.693067671927803,3
+low_rank_adapters_minus_random_init,3,0.10593131995104714,delta_macro_f1,0.020106797396190503,3
+low_rank_adapters_minus_random_init,3,0.2269503546099291,delta_textile_recall,0.024568096561260643,3
+low_rank_adapters_minus_random_init,3,-0.005027652086475615,delta_textile_fpr,0.002303959625417717,3
+low_rank_adapters_minus_random_init,3,-3.859185900000739,delta_training_seconds,26.298797170121315,3

@@ -1,0 +1,30 @@
+[
+  {
+    "method": "head_only",
+    "learning_rate": 0.001,
+    "selected_trial": "0ab4b4c84316491f",
+    "selected_epoch": 7,
+    "selection_uses": "validation_only"
+  },
+  {
+    "method": "low_rank_adapters",
+    "learning_rate": 0.001,
+    "selected_trial": "4a0457fe181f4539",
+    "selected_epoch": 8,
+    "selection_uses": "validation_only"
+  },
+  {
+    "method": "full_depth_dependent",
+    "learning_rate": 0.001,
+    "selected_trial": "f6da25c8d996a1d5",
+    "selected_epoch": 10,
+    "selection_uses": "validation_only"
+  },
+  {
+    "method": "random_init_control",
+    "learning_rate": 0.001,
+    "selected_trial": "1d70f1842fa7142e",
+    "selected_epoch": 9,
+    "selection_uses": "validation_only"
+  }
+]

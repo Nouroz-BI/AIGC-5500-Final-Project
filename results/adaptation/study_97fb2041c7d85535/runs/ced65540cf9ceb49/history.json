@@ -1,0 +1,142 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 1.7728873565953958,
+    "train_accuracy": 0.36141108711303094,
+    "val_loss": 1.5776274399018624,
+    "val_accuracy": 0.4267605633802817,
+    "val_macro_f1": 0.4016595895783721,
+    "textile_recall": 0.0851063829787234,
+    "textile_tp": 4,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.0003
+    }
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.9798935459533812,
+    "train_accuracy": 0.6702663786897048,
+    "val_loss": 1.5486320991331424,
+    "val_accuracy": 0.5014084507042254,
+    "val_macro_f1": 0.47137178504384036,
+    "textile_recall": 0.2553191489361702,
+    "textile_tp": 12,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.0002913130640000184
+    }
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.46259087276939354,
+    "train_accuracy": 0.8509719222462203,
+    "val_loss": 1.5794192529060471,
+    "val_accuracy": 0.5338028169014084,
+    "val_macro_f1": 0.5153006145746273,
+    "textile_recall": 0.6382978723404256,
+    "textile_tp": 30,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.00026550090455836024
+    }
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.17524030435591656,
+    "train_accuracy": 0.9460043196544277,
+    "val_loss": 1.5111333096531077,
+    "val_accuracy": 0.5633802816901409,
+    "val_macro_f1": 0.5475540060322881,
+    "textile_recall": 0.23404255319148937,
+    "textile_tp": 11,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.00022568772706779307
+    }
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.08775342322880626,
+    "train_accuracy": 0.9744420446364291,
+    "val_loss": 1.529029074521132,
+    "val_accuracy": 0.5816901408450704,
+    "val_macro_f1": 0.5720525268788588,
+    "textile_recall": 0.23404255319148937,
+    "textile_tp": 11,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.00017669968435163257
+    }
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.03963745924489287,
+    "train_accuracy": 0.9920806335493161,
+    "val_loss": 1.6292373999743395,
+    "val_accuracy": 0.5971830985915493,
+    "val_macro_f1": 0.5682139078072541,
+    "textile_recall": 0.10638297872340426,
+    "textile_tp": 5,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.00012447510626861267
+    }
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.027802747927734843,
+    "train_accuracy": 0.9938804895608351,
+    "val_loss": 1.521841591512653,
+    "val_accuracy": 0.5971830985915493,
+    "val_macro_f1": 0.5826114834546487,
+    "textile_recall": 0.2765957446808511,
+    "textile_tp": 13,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 7.534465544975682e-05
+    }
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.005478607438359868,
+    "train_accuracy": 0.9989200863930886,
+    "val_loss": 1.5253952409389993,
+    "val_accuracy": 0.6197183098591549,
+    "val_macro_f1": 0.600565219881038,
+    "textile_recall": 0.2127659574468085,
+    "textile_tp": 10,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 3.526392446203307e-05
+    }
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.0018705795831673914,
+    "train_accuracy": 1.0,
+    "val_loss": 1.5078407546164285,
+    "val_accuracy": 0.6309859154929578,
+    "val_macro_f1": 0.6128309042485782,
+    "textile_recall": 0.23404255319148937,
+    "textile_tp": 11,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 9.091498959972192e-06
+    }
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.0015309181539080313,
+    "train_accuracy": 1.0,
+    "val_loss": 1.513690802245073,
+    "val_accuracy": 0.6211267605633802,
+    "val_macro_f1": 0.6040080622561742,
+    "textile_recall": 0.2127659574468085,
+    "textile_tp": 10,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.0
+    }
+  }
+]

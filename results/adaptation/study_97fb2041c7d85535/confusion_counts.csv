@@ -1,0 +1,973 @@
+count,fraction_of_true_class,method,predicted_class,seed,true_class,true_support
+45,0.6521739130434783,head_only,Cardboard,0,Cardboard,69
+3,0.043478260869565216,head_only,Food Organics,0,Cardboard,69
+1,0.014492753623188406,head_only,Glass,0,Cardboard,69
+4,0.057971014492753624,head_only,Metal,0,Cardboard,69
+1,0.014492753623188406,head_only,Miscellaneous Trash,0,Cardboard,69
+6,0.08695652173913043,head_only,Paper,0,Cardboard,69
+9,0.13043478260869565,head_only,Plastic,0,Cardboard,69
+0,0.0,head_only,Textile Trash,0,Cardboard,69
+0,0.0,head_only,Vegetation,0,Cardboard,69
+0,0.0,head_only,Cardboard,0,Food Organics,61
+50,0.819672131147541,head_only,Food Organics,0,Food Organics,61
+0,0.0,head_only,Glass,0,Food Organics,61
+2,0.03278688524590164,head_only,Metal,0,Food Organics,61
+1,0.01639344262295082,head_only,Miscellaneous Trash,0,Food Organics,61
+0,0.0,head_only,Paper,0,Food Organics,61
+4,0.06557377049180328,head_only,Plastic,0,Food Organics,61
+1,0.01639344262295082,head_only,Textile Trash,0,Food Organics,61
+3,0.04918032786885246,head_only,Vegetation,0,Food Organics,61
+2,0.031746031746031744,head_only,Cardboard,0,Glass,63
+0,0.0,head_only,Food Organics,0,Glass,63
+43,0.6825396825396826,head_only,Glass,0,Glass,63
+6,0.09523809523809523,head_only,Metal,0,Glass,63
+4,0.06349206349206349,head_only,Miscellaneous Trash,0,Glass,63
+0,0.0,head_only,Paper,0,Glass,63
+8,0.12698412698412698,head_only,Plastic,0,Glass,63
+0,0.0,head_only,Textile Trash,0,Glass,63
+0,0.0,head_only,Vegetation,0,Glass,63
+0,0.0,head_only,Cardboard,0,Metal,118
+3,0.025423728813559324,head_only,Food Organics,0,Metal,118
+4,0.03389830508474576,head_only,Glass,0,Metal,118
+80,0.6779661016949152,head_only,Metal,0,Metal,118
+2,0.01694915254237288,head_only,Miscellaneous Trash,0,Metal,118
+2,0.01694915254237288,head_only,Paper,0,Metal,118
+24,0.2033898305084746,head_only,Plastic,0,Metal,118
+0,0.0,head_only,Textile Trash,0,Metal,118
+3,0.025423728813559324,head_only,Vegetation,0,Metal,118
+3,0.04054054054054054,head_only,Cardboard,0,Miscellaneous Trash,74
+7,0.0945945945945946,head_only,Food Organics,0,Miscellaneous Trash,74
+1,0.013513513513513514,head_only,Glass,0,Miscellaneous Trash,74
+7,0.0945945945945946,head_only,Metal,0,Miscellaneous Trash,74
+35,0.47297297297297297,head_only,Miscellaneous Trash,0,Miscellaneous Trash,74
+4,0.05405405405405406,head_only,Paper,0,Miscellaneous Trash,74
+8,0.10810810810810811,head_only,Plastic,0,Miscellaneous Trash,74
+6,0.08108108108108109,head_only,Textile Trash,0,Miscellaneous Trash,74
+3,0.04054054054054054,head_only,Vegetation,0,Miscellaneous Trash,74
+3,0.04,head_only,Cardboard,0,Paper,75
+1,0.013333333333333334,head_only,Food Organics,0,Paper,75
+1,0.013333333333333334,head_only,Glass,0,Paper,75
+3,0.04,head_only,Metal,0,Paper,75
+5,0.06666666666666667,head_only,Miscellaneous Trash,0,Paper,75
+58,0.7733333333333333,head_only,Paper,0,Paper,75
+1,0.013333333333333334,head_only,Plastic,0,Paper,75
+3,0.04,head_only,Textile Trash,0,Paper,75
+0,0.0,head_only,Vegetation,0,Paper,75
+6,0.043478260869565216,head_only,Cardboard,0,Plastic,138
+6,0.043478260869565216,head_only,Food Organics,0,Plastic,138
+11,0.07971014492753623,head_only,Glass,0,Plastic,138
+12,0.08695652173913043,head_only,Metal,0,Plastic,138
+4,0.028985507246376812,head_only,Miscellaneous Trash,0,Plastic,138
+4,0.028985507246376812,head_only,Paper,0,Plastic,138
+92,0.6666666666666666,head_only,Plastic,0,Plastic,138
+3,0.021739130434782608,head_only,Textile Trash,0,Plastic,138
+0,0.0,head_only,Vegetation,0,Plastic,138
+0,0.0,head_only,Cardboard,0,Textile Trash,47
+2,0.0425531914893617,head_only,Food Organics,0,Textile Trash,47
+0,0.0,head_only,Glass,0,Textile Trash,47
+1,0.02127659574468085,head_only,Metal,0,Textile Trash,47
+15,0.3191489361702128,head_only,Miscellaneous Trash,0,Textile Trash,47
+3,0.06382978723404255,head_only,Paper,0,Textile Trash,47
+4,0.0851063829787234,head_only,Plastic,0,Textile Trash,47
+22,0.46808510638297873,head_only,Textile Trash,0,Textile Trash,47
+0,0.0,head_only,Vegetation,0,Textile Trash,47
+0,0.0,head_only,Cardboard,0,Vegetation,65
+2,0.03076923076923077,head_only,Food Organics,0,Vegetation,65
+0,0.0,head_only,Glass,0,Vegetation,65
+1,0.015384615384615385,head_only,Metal,0,Vegetation,65
+0,0.0,head_only,Miscellaneous Trash,0,Vegetation,65
+0,0.0,head_only,Paper,0,Vegetation,65
+0,0.0,head_only,Plastic,0,Vegetation,65
+0,0.0,head_only,Textile Trash,0,Vegetation,65
+62,0.9538461538461539,head_only,Vegetation,0,Vegetation,65
+39,0.5652173913043478,head_only,Cardboard,1,Cardboard,69
+3,0.043478260869565216,head_only,Food Organics,1,Cardboard,69
+1,0.014492753623188406,head_only,Glass,1,Cardboard,69
+6,0.08695652173913043,head_only,Metal,1,Cardboard,69
+0,0.0,head_only,Miscellaneous Trash,1,Cardboard,69
+8,0.11594202898550725,head_only,Paper,1,Cardboard,69
+11,0.15942028985507245,head_only,Plastic,1,Cardboard,69
+1,0.014492753623188406,head_only,Textile Trash,1,Cardboard,69
+0,0.0,head_only,Vegetation,1,Cardboard,69
+0,0.0,head_only,Cardboard,1,Food Organics,61
+41,0.6721311475409836,head_only,Food Organics,1,Food Organics,61
+0,0.0,head_only,Glass,1,Food Organics,61
+3,0.04918032786885246,head_only,Metal,1,Food Organics,61
+4,0.06557377049180328,head_only,Miscellaneous Trash,1,Food Organics,61
+0,0.0,head_only,Paper,1,Food Organics,61
+6,0.09836065573770492,head_only,Plastic,1,Food Organics,61
+1,0.01639344262295082,head_only,Textile Trash,1,Food Organics,61
+6,0.09836065573770492,head_only,Vegetation,1,Food Organics,61
+1,0.015873015873015872,head_only,Cardboard,1,Glass,63
+0,0.0,head_only,Food Organics,1,Glass,63
+43,0.6825396825396826,head_only,Glass,1,Glass,63
+7,0.1111111111111111,head_only,Metal,1,Glass,63
+4,0.06349206349206349,head_only,Miscellaneous Trash,1,Glass,63
+0,0.0,head_only,Paper,1,Glass,63
+8,0.12698412698412698,head_only,Plastic,1,Glass,63
+0,0.0,head_only,Textile Trash,1,Glass,63
+0,0.0,head_only,Vegetation,1,Glass,63
+0,0.0,head_only,Cardboard,1,Metal,118
+1,0.00847457627118644,head_only,Food Organics,1,Metal,118
+3,0.025423728813559324,head_only,Glass,1,Metal,118
+89,0.7542372881355932,head_only,Metal,1,Metal,118
+4,0.03389830508474576,head_only,Miscellaneous Trash,1,Metal,118
+0,0.0,head_only,Paper,1,Metal,118
+19,0.16101694915254236,head_only,Plastic,1,Metal,118
+0,0.0,head_only,Textile Trash,1,Metal,118
+2,0.01694915254237288,head_only,Vegetation,1,Metal,118
+1,0.013513513513513514,head_only,Cardboard,1,Miscellaneous Trash,74
+6,0.08108108108108109,head_only,Food Organics,1,Miscellaneous Trash,74
+1,0.013513513513513514,head_only,Glass,1,Miscellaneous Trash,74
+7,0.0945945945945946,head_only,Metal,1,Miscellaneous Trash,74
+40,0.5405405405405406,head_only,Miscellaneous Trash,1,Miscellaneous Trash,74
+4,0.05405405405405406,head_only,Paper,1,Miscellaneous Trash,74
+9,0.12162162162162163,head_only,Plastic,1,Miscellaneous Trash,74
+4,0.05405405405405406,head_only,Textile Trash,1,Miscellaneous Trash,74
+2,0.02702702702702703,head_only,Vegetation,1,Miscellaneous Trash,74
+2,0.02666666666666667,head_only,Cardboard,1,Paper,75
+0,0.0,head_only,Food Organics,1,Paper,75
+0,0.0,head_only,Glass,1,Paper,75
+2,0.02666666666666667,head_only,Metal,1,Paper,75
+6,0.08,head_only,Miscellaneous Trash,1,Paper,75
+60,0.8,head_only,Paper,1,Paper,75
+3,0.04,head_only,Plastic,1,Paper,75
+2,0.02666666666666667,head_only,Textile Trash,1,Paper,75
+0,0.0,head_only,Vegetation,1,Paper,75
+2,0.014492753623188406,head_only,Cardboard,1,Plastic,138
+4,0.028985507246376812,head_only,Food Organics,1,Plastic,138
+8,0.057971014492753624,head_only,Glass,1,Plastic,138
+20,0.14492753623188406,head_only,Metal,1,Plastic,138
+4,0.028985507246376812,head_only,Miscellaneous Trash,1,Plastic,138
+5,0.036231884057971016,head_only,Paper,1,Plastic,138
+94,0.6811594202898551,head_only,Plastic,1,Plastic,138
+1,0.007246376811594203,head_only,Textile Trash,1,Plastic,138
+0,0.0,head_only,Vegetation,1,Plastic,138
+0,0.0,head_only,Cardboard,1,Textile Trash,47
+1,0.02127659574468085,head_only,Food Organics,1,Textile Trash,47
+0,0.0,head_only,Glass,1,Textile Trash,47
+3,0.06382978723404255,head_only,Metal,1,Textile Trash,47
+16,0.3404255319148936,head_only,Miscellaneous Trash,1,Textile Trash,47
+1,0.02127659574468085,head_only,Paper,1,Textile Trash,47
+5,0.10638297872340426,head_only,Plastic,1,Textile Trash,47
+21,0.44680851063829785,head_only,Textile Trash,1,Textile Trash,47
+0,0.0,head_only,Vegetation,1,Textile Trash,47
+0,0.0,head_only,Cardboard,1,Vegetation,65
+2,0.03076923076923077,head_only,Food Organics,1,Vegetation,65
+0,0.0,head_only,Glass,1,Vegetation,65
+1,0.015384615384615385,head_only,Metal,1,Vegetation,65
+1,0.015384615384615385,head_only,Miscellaneous Trash,1,Vegetation,65
+0,0.0,head_only,Paper,1,Vegetation,65
+0,0.0,head_only,Plastic,1,Vegetation,65
+0,0.0,head_only,Textile Trash,1,Vegetation,65
+61,0.9384615384615385,head_only,Vegetation,1,Vegetation,65
+43,0.6231884057971014,head_only,Cardboard,2,Cardboard,69
+2,0.028985507246376812,head_only,Food Organics,2,Cardboard,69
+1,0.014492753623188406,head_only,Glass,2,Cardboard,69
+3,0.043478260869565216,head_only,Metal,2,Cardboard,69
+2,0.028985507246376812,head_only,Miscellaneous Trash,2,Cardboard,69
+8,0.11594202898550725,head_only,Paper,2,Cardboard,69
+10,0.14492753623188406,head_only,Plastic,2,Cardboard,69
+0,0.0,head_only,Textile Trash,2,Cardboard,69
+0,0.0,head_only,Vegetation,2,Cardboard,69
+0,0.0,head_only,Cardboard,2,Food Organics,61
+46,0.7540983606557377,head_only,Food Organics,2,Food Organics,61
+0,0.0,head_only,Glass,2,Food Organics,61
+3,0.04918032786885246,head_only,Metal,2,Food Organics,61
+2,0.03278688524590164,head_only,Miscellaneous Trash,2,Food Organics,61
+0,0.0,head_only,Paper,2,Food Organics,61
+5,0.08196721311475409,head_only,Plastic,2,Food Organics,61
+1,0.01639344262295082,head_only,Textile Trash,2,Food Organics,61
+4,0.06557377049180328,head_only,Vegetation,2,Food Organics,61
+0,0.0,head_only,Cardboard,2,Glass,63
+0,0.0,head_only,Food Organics,2,Glass,63
+42,0.6666666666666666,head_only,Glass,2,Glass,63
+7,0.1111111111111111,head_only,Metal,2,Glass,63
+3,0.047619047619047616,head_only,Miscellaneous Trash,2,Glass,63
+1,0.015873015873015872,head_only,Paper,2,Glass,63
+10,0.15873015873015872,head_only,Plastic,2,Glass,63
+0,0.0,head_only,Textile Trash,2,Glass,63
+0,0.0,head_only,Vegetation,2,Glass,63
+0,0.0,head_only,Cardboard,2,Metal,118
+3,0.025423728813559324,head_only,Food Organics,2,Metal,118
+1,0.00847457627118644,head_only,Glass,2,Metal,118
+85,0.7203389830508474,head_only,Metal,2,Metal,118
+3,0.025423728813559324,head_only,Miscellaneous Trash,2,Metal,118
+1,0.00847457627118644,head_only,Paper,2,Metal,118
+22,0.1864406779661017,head_only,Plastic,2,Metal,118
+0,0.0,head_only,Textile Trash,2,Metal,118
+3,0.025423728813559324,head_only,Vegetation,2,Metal,118
+4,0.05405405405405406,head_only,Cardboard,2,Miscellaneous Trash,74
+6,0.08108108108108109,head_only,Food Organics,2,Miscellaneous Trash,74
+1,0.013513513513513514,head_only,Glass,2,Miscellaneous Trash,74
+8,0.10810810810810811,head_only,Metal,2,Miscellaneous Trash,74
+34,0.4594594594594595,head_only,Miscellaneous Trash,2,Miscellaneous Trash,74
+4,0.05405405405405406,head_only,Paper,2,Miscellaneous Trash,74
+7,0.0945945945945946,head_only,Plastic,2,Miscellaneous Trash,74
+5,0.06756756756756757,head_only,Textile Trash,2,Miscellaneous Trash,74
+5,0.06756756756756757,head_only,Vegetation,2,Miscellaneous Trash,74
+5,0.06666666666666667,head_only,Cardboard,2,Paper,75
+0,0.0,head_only,Food Organics,2,Paper,75
+2,0.02666666666666667,head_only,Glass,2,Paper,75
+4,0.05333333333333334,head_only,Metal,2,Paper,75
+5,0.06666666666666667,head_only,Miscellaneous Trash,2,Paper,75
+56,0.7466666666666667,head_only,Paper,2,Paper,75
+2,0.02666666666666667,head_only,Plastic,2,Paper,75
+1,0.013333333333333334,head_only,Textile Trash,2,Paper,75
+0,0.0,head_only,Vegetation,2,Paper,75
+3,0.021739130434782608,head_only,Cardboard,2,Plastic,138
+4,0.028985507246376812,head_only,Food Organics,2,Plastic,138
+8,0.057971014492753624,head_only,Glass,2,Plastic,138
+19,0.13768115942028986,head_only,Metal,2,Plastic,138
+4,0.028985507246376812,head_only,Miscellaneous Trash,2,Plastic,138
+4,0.028985507246376812,head_only,Paper,2,Plastic,138
+94,0.6811594202898551,head_only,Plastic,2,Plastic,138
+2,0.014492753623188406,head_only,Textile Trash,2,Plastic,138
+0,0.0,head_only,Vegetation,2,Plastic,138
+0,0.0,head_only,Cardboard,2,Textile Trash,47
+0,0.0,head_only,Food Organics,2,Textile Trash,47
+0,0.0,head_only,Glass,2,Textile Trash,47
+4,0.0851063829787234,head_only,Metal,2,Textile Trash,47
+15,0.3191489361702128,head_only,Miscellaneous Trash,2,Textile Trash,47
+2,0.0425531914893617,head_only,Paper,2,Textile Trash,47
+5,0.10638297872340426,head_only,Plastic,2,Textile Trash,47
+21,0.44680851063829785,head_only,Textile Trash,2,Textile Trash,47
+0,0.0,head_only,Vegetation,2,Textile Trash,47
+0,0.0,head_only,Cardboard,2,Vegetation,65
+2,0.03076923076923077,head_only,Food Organics,2,Vegetation,65
+0,0.0,head_only,Glass,2,Vegetation,65
+1,0.015384615384615385,head_only,Metal,2,Vegetation,65
+1,0.015384615384615385,head_only,Miscellaneous Trash,2,Vegetation,65
+0,0.0,head_only,Paper,2,Vegetation,65
+0,0.0,head_only,Plastic,2,Vegetation,65
+0,0.0,head_only,Textile Trash,2,Vegetation,65
+61,0.9384615384615385,head_only,Vegetation,2,Vegetation,65
+53,0.7681159420289855,low_rank_adapters,Cardboard,0,Cardboard,69
+1,0.014492753623188406,low_rank_adapters,Food Organics,0,Cardboard,69
+2,0.028985507246376812,low_rank_adapters,Glass,0,Cardboard,69
+0,0.0,low_rank_adapters,Metal,0,Cardboard,69
+2,0.028985507246376812,low_rank_adapters,Miscellaneous Trash,0,Cardboard,69
+5,0.07246376811594203,low_rank_adapters,Paper,0,Cardboard,69
+6,0.08695652173913043,low_rank_adapters,Plastic,0,Cardboard,69
+0,0.0,low_rank_adapters,Textile Trash,0,Cardboard,69
+0,0.0,low_rank_adapters,Vegetation,0,Cardboard,69
+1,0.01639344262295082,low_rank_adapters,Cardboard,0,Food Organics,61
+54,0.8852459016393442,low_rank_adapters,Food Organics,0,Food Organics,61
+0,0.0,low_rank_adapters,Glass,0,Food Organics,61
+2,0.03278688524590164,low_rank_adapters,Metal,0,Food Organics,61
+1,0.01639344262295082,low_rank_adapters,Miscellaneous Trash,0,Food Organics,61
+0,0.0,low_rank_adapters,Paper,0,Food Organics,61
+1,0.01639344262295082,low_rank_adapters,Plastic,0,Food Organics,61
+0,0.0,low_rank_adapters,Textile Trash,0,Food Organics,61
+2,0.03278688524590164,low_rank_adapters,Vegetation,0,Food Organics,61
+1,0.015873015873015872,low_rank_adapters,Cardboard,0,Glass,63
+0,0.0,low_rank_adapters,Food Organics,0,Glass,63
+50,0.7936507936507936,low_rank_adapters,Glass,0,Glass,63
+4,0.06349206349206349,low_rank_adapters,Metal,0,Glass,63
+2,0.031746031746031744,low_rank_adapters,Miscellaneous Trash,0,Glass,63
+0,0.0,low_rank_adapters,Paper,0,Glass,63
+6,0.09523809523809523,low_rank_adapters,Plastic,0,Glass,63
+0,0.0,low_rank_adapters,Textile Trash,0,Glass,63
+0,0.0,low_rank_adapters,Vegetation,0,Glass,63
+0,0.0,low_rank_adapters,Cardboard,0,Metal,118
+0,0.0,low_rank_adapters,Food Organics,0,Metal,118
+1,0.00847457627118644,low_rank_adapters,Glass,0,Metal,118
+95,0.8050847457627118,low_rank_adapters,Metal,0,Metal,118
+5,0.0423728813559322,low_rank_adapters,Miscellaneous Trash,0,Metal,118
+1,0.00847457627118644,low_rank_adapters,Paper,0,Metal,118
+15,0.1271186440677966,low_rank_adapters,Plastic,0,Metal,118
+0,0.0,low_rank_adapters,Textile Trash,0,Metal,118
+1,0.00847457627118644,low_rank_adapters,Vegetation,0,Metal,118
+1,0.013513513513513514,low_rank_adapters,Cardboard,0,Miscellaneous Trash,74
+4,0.05405405405405406,low_rank_adapters,Food Organics,0,Miscellaneous Trash,74
+0,0.0,low_rank_adapters,Glass,0,Miscellaneous Trash,74
+3,0.04054054054054054,low_rank_adapters,Metal,0,Miscellaneous Trash,74
+49,0.6621621621621622,low_rank_adapters,Miscellaneous Trash,0,Miscellaneous Trash,74
+3,0.04054054054054054,low_rank_adapters,Paper,0,Miscellaneous Trash,74
+8,0.10810810810810811,low_rank_adapters,Plastic,0,Miscellaneous Trash,74
+5,0.06756756756756757,low_rank_adapters,Textile Trash,0,Miscellaneous Trash,74
+1,0.013513513513513514,low_rank_adapters,Vegetation,0,Miscellaneous Trash,74
+2,0.02666666666666667,low_rank_adapters,Cardboard,0,Paper,75
+0,0.0,low_rank_adapters,Food Organics,0,Paper,75
+1,0.013333333333333334,low_rank_adapters,Glass,0,Paper,75
+1,0.013333333333333334,low_rank_adapters,Metal,0,Paper,75
+6,0.08,low_rank_adapters,Miscellaneous Trash,0,Paper,75
+63,0.84,low_rank_adapters,Paper,0,Paper,75
+2,0.02666666666666667,low_rank_adapters,Plastic,0,Paper,75
+0,0.0,low_rank_adapters,Textile Trash,0,Paper,75
+0,0.0,low_rank_adapters,Vegetation,0,Paper,75
+5,0.036231884057971016,low_rank_adapters,Cardboard,0,Plastic,138
+0,0.0,low_rank_adapters,Food Organics,0,Plastic,138
+4,0.028985507246376812,low_rank_adapters,Glass,0,Plastic,138
+13,0.09420289855072464,low_rank_adapters,Metal,0,Plastic,138
+10,0.07246376811594203,low_rank_adapters,Miscellaneous Trash,0,Plastic,138
+2,0.014492753623188406,low_rank_adapters,Paper,0,Plastic,138
+104,0.7536231884057971,low_rank_adapters,Plastic,0,Plastic,138
+0,0.0,low_rank_adapters,Textile Trash,0,Plastic,138
+0,0.0,low_rank_adapters,Vegetation,0,Plastic,138
+0,0.0,low_rank_adapters,Cardboard,0,Textile Trash,47
+2,0.0425531914893617,low_rank_adapters,Food Organics,0,Textile Trash,47
+0,0.0,low_rank_adapters,Glass,0,Textile Trash,47
+1,0.02127659574468085,low_rank_adapters,Metal,0,Textile Trash,47
+8,0.1702127659574468,low_rank_adapters,Miscellaneous Trash,0,Textile Trash,47
+2,0.0425531914893617,low_rank_adapters,Paper,0,Textile Trash,47
+3,0.06382978723404255,low_rank_adapters,Plastic,0,Textile Trash,47
+31,0.6595744680851063,low_rank_adapters,Textile Trash,0,Textile Trash,47
+0,0.0,low_rank_adapters,Vegetation,0,Textile Trash,47
+0,0.0,low_rank_adapters,Cardboard,0,Vegetation,65
+2,0.03076923076923077,low_rank_adapters,Food Organics,0,Vegetation,65
+0,0.0,low_rank_adapters,Glass,0,Vegetation,65
+0,0.0,low_rank_adapters,Metal,0,Vegetation,65
+0,0.0,low_rank_adapters,Miscellaneous Trash,0,Vegetation,65
+0,0.0,low_rank_adapters,Paper,0,Vegetation,65
+0,0.0,low_rank_adapters,Plastic,0,Vegetation,65
+1,0.015384615384615385,low_rank_adapters,Textile Trash,0,Vegetation,65
+62,0.9538461538461539,low_rank_adapters,Vegetation,0,Vegetation,65
+53,0.7681159420289855,low_rank_adapters,Cardboard,1,Cardboard,69
+2,0.028985507246376812,low_rank_adapters,Food Organics,1,Cardboard,69
+1,0.014492753623188406,low_rank_adapters,Glass,1,Cardboard,69
+0,0.0,low_rank_adapters,Metal,1,Cardboard,69
+3,0.043478260869565216,low_rank_adapters,Miscellaneous Trash,1,Cardboard,69
+3,0.043478260869565216,low_rank_adapters,Paper,1,Cardboard,69
+7,0.10144927536231885,low_rank_adapters,Plastic,1,Cardboard,69
+0,0.0,low_rank_adapters,Textile Trash,1,Cardboard,69
+0,0.0,low_rank_adapters,Vegetation,1,Cardboard,69
+1,0.01639344262295082,low_rank_adapters,Cardboard,1,Food Organics,61
+55,0.9016393442622951,low_rank_adapters,Food Organics,1,Food Organics,61
+0,0.0,low_rank_adapters,Glass,1,Food Organics,61
+0,0.0,low_rank_adapters,Metal,1,Food Organics,61
+2,0.03278688524590164,low_rank_adapters,Miscellaneous Trash,1,Food Organics,61
+0,0.0,low_rank_adapters,Paper,1,Food Organics,61
+3,0.04918032786885246,low_rank_adapters,Plastic,1,Food Organics,61
+0,0.0,low_rank_adapters,Textile Trash,1,Food Organics,61
+0,0.0,low_rank_adapters,Vegetation,1,Food Organics,61
+0,0.0,low_rank_adapters,Cardboard,1,Glass,63
+0,0.0,low_rank_adapters,Food Organics,1,Glass,63
+50,0.7936507936507936,low_rank_adapters,Glass,1,Glass,63
+5,0.07936507936507936,low_rank_adapters,Metal,1,Glass,63
+4,0.06349206349206349,low_rank_adapters,Miscellaneous Trash,1,Glass,63
+0,0.0,low_rank_adapters,Paper,1,Glass,63
+4,0.06349206349206349,low_rank_adapters,Plastic,1,Glass,63
+0,0.0,low_rank_adapters,Textile Trash,1,Glass,63
+0,0.0,low_rank_adapters,Vegetation,1,Glass,63
+1,0.00847457627118644,low_rank_adapters,Cardboard,1,Metal,118
+0,0.0,low_rank_adapters,Food Organics,1,Metal,118
+3,0.025423728813559324,low_rank_adapters,Glass,1,Metal,118
+100,0.847457627118644,low_rank_adapters,Metal,1,Metal,118
+2,0.01694915254237288,low_rank_adapters,Miscellaneous Trash,1,Metal,118
+0,0.0,low_rank_adapters,Paper,1,Metal,118
+10,0.0847457627118644,low_rank_adapters,Plastic,1,Metal,118
+1,0.00847457627118644,low_rank_adapters,Textile Trash,1,Metal,118
+1,0.00847457627118644,low_rank_adapters,Vegetation,1,Metal,118
+2,0.02702702702702703,low_rank_adapters,Cardboard,1,Miscellaneous Trash,74
+2,0.02702702702702703,low_rank_adapters,Food Organics,1,Miscellaneous Trash,74
+1,0.013513513513513514,low_rank_adapters,Glass,1,Miscellaneous Trash,74
+6,0.08108108108108109,low_rank_adapters,Metal,1,Miscellaneous Trash,74
+52,0.7027027027027027,low_rank_adapters,Miscellaneous Trash,1,Miscellaneous Trash,74
+3,0.04054054054054054,low_rank_adapters,Paper,1,Miscellaneous Trash,74
+5,0.06756756756756757,low_rank_adapters,Plastic,1,Miscellaneous Trash,74
+2,0.02702702702702703,low_rank_adapters,Textile Trash,1,Miscellaneous Trash,74
+1,0.013513513513513514,low_rank_adapters,Vegetation,1,Miscellaneous Trash,74
+0,0.0,low_rank_adapters,Cardboard,1,Paper,75
+1,0.013333333333333334,low_rank_adapters,Food Organics,1,Paper,75
+0,0.0,low_rank_adapters,Glass,1,Paper,75
+1,0.013333333333333334,low_rank_adapters,Metal,1,Paper,75
+3,0.04,low_rank_adapters,Miscellaneous Trash,1,Paper,75
+64,0.8533333333333334,low_rank_adapters,Paper,1,Paper,75
+3,0.04,low_rank_adapters,Plastic,1,Paper,75
+3,0.04,low_rank_adapters,Textile Trash,1,Paper,75
+0,0.0,low_rank_adapters,Vegetation,1,Paper,75
+3,0.021739130434782608,low_rank_adapters,Cardboard,1,Plastic,138
+2,0.014492753623188406,low_rank_adapters,Food Organics,1,Plastic,138
+11,0.07971014492753623,low_rank_adapters,Glass,1,Plastic,138
+11,0.07971014492753623,low_rank_adapters,Metal,1,Plastic,138
+5,0.036231884057971016,low_rank_adapters,Miscellaneous Trash,1,Plastic,138
+3,0.021739130434782608,low_rank_adapters,Paper,1,Plastic,138
+102,0.7391304347826086,low_rank_adapters,Plastic,1,Plastic,138
+1,0.007246376811594203,low_rank_adapters,Textile Trash,1,Plastic,138
+0,0.0,low_rank_adapters,Vegetation,1,Plastic,138
+1,0.02127659574468085,low_rank_adapters,Cardboard,1,Textile Trash,47
+1,0.02127659574468085,low_rank_adapters,Food Organics,1,Textile Trash,47
+0,0.0,low_rank_adapters,Glass,1,Textile Trash,47
+2,0.0425531914893617,low_rank_adapters,Metal,1,Textile Trash,47
+11,0.23404255319148937,low_rank_adapters,Miscellaneous Trash,1,Textile Trash,47
+2,0.0425531914893617,low_rank_adapters,Paper,1,Textile Trash,47
+3,0.06382978723404255,low_rank_adapters,Plastic,1,Textile Trash,47
+27,0.574468085106383,low_rank_adapters,Textile Trash,1,Textile Trash,47
+0,0.0,low_rank_adapters,Vegetation,1,Textile Trash,47
+0,0.0,low_rank_adapters,Cardboard,1,Vegetation,65
+1,0.015384615384615385,low_rank_adapters,Food Organics,1,Vegetation,65
+0,0.0,low_rank_adapters,Glass,1,Vegetation,65
+0,0.0,low_rank_adapters,Metal,1,Vegetation,65
+0,0.0,low_rank_adapters,Miscellaneous Trash,1,Vegetation,65
+0,0.0,low_rank_adapters,Paper,1,Vegetation,65
+0,0.0,low_rank_adapters,Plastic,1,Vegetation,65
+1,0.015384615384615385,low_rank_adapters,Textile Trash,1,Vegetation,65
+63,0.9692307692307692,low_rank_adapters,Vegetation,1,Vegetation,65
+54,0.782608695652174,low_rank_adapters,Cardboard,2,Cardboard,69
+3,0.043478260869565216,low_rank_adapters,Food Organics,2,Cardboard,69
+0,0.0,low_rank_adapters,Glass,2,Cardboard,69
+0,0.0,low_rank_adapters,Metal,2,Cardboard,69
+1,0.014492753623188406,low_rank_adapters,Miscellaneous Trash,2,Cardboard,69
+2,0.028985507246376812,low_rank_adapters,Paper,2,Cardboard,69
+9,0.13043478260869565,low_rank_adapters,Plastic,2,Cardboard,69
+0,0.0,low_rank_adapters,Textile Trash,2,Cardboard,69
+0,0.0,low_rank_adapters,Vegetation,2,Cardboard,69
+1,0.01639344262295082,low_rank_adapters,Cardboard,2,Food Organics,61
+50,0.819672131147541,low_rank_adapters,Food Organics,2,Food Organics,61
+0,0.0,low_rank_adapters,Glass,2,Food Organics,61
+4,0.06557377049180328,low_rank_adapters,Metal,2,Food Organics,61
+1,0.01639344262295082,low_rank_adapters,Miscellaneous Trash,2,Food Organics,61
+0,0.0,low_rank_adapters,Paper,2,Food Organics,61
+2,0.03278688524590164,low_rank_adapters,Plastic,2,Food Organics,61
+0,0.0,low_rank_adapters,Textile Trash,2,Food Organics,61
+3,0.04918032786885246,low_rank_adapters,Vegetation,2,Food Organics,61
+0,0.0,low_rank_adapters,Cardboard,2,Glass,63
+0,0.0,low_rank_adapters,Food Organics,2,Glass,63
+51,0.8095238095238095,low_rank_adapters,Glass,2,Glass,63
+5,0.07936507936507936,low_rank_adapters,Metal,2,Glass,63
+2,0.031746031746031744,low_rank_adapters,Miscellaneous Trash,2,Glass,63
+2,0.031746031746031744,low_rank_adapters,Paper,2,Glass,63
+3,0.047619047619047616,low_rank_adapters,Plastic,2,Glass,63
+0,0.0,low_rank_adapters,Textile Trash,2,Glass,63
+0,0.0,low_rank_adapters,Vegetation,2,Glass,63
+1,0.00847457627118644,low_rank_adapters,Cardboard,2,Metal,118
+1,0.00847457627118644,low_rank_adapters,Food Organics,2,Metal,118
+3,0.025423728813559324,low_rank_adapters,Glass,2,Metal,118
+96,0.8135593220338984,low_rank_adapters,Metal,2,Metal,118
+5,0.0423728813559322,low_rank_adapters,Miscellaneous Trash,2,Metal,118
+1,0.00847457627118644,low_rank_adapters,Paper,2,Metal,118
+10,0.0847457627118644,low_rank_adapters,Plastic,2,Metal,118
+1,0.00847457627118644,low_rank_adapters,Textile Trash,2,Metal,118
+0,0.0,low_rank_adapters,Vegetation,2,Metal,118
+1,0.013513513513513514,low_rank_adapters,Cardboard,2,Miscellaneous Trash,74
+2,0.02702702702702703,low_rank_adapters,Food Organics,2,Miscellaneous Trash,74
+0,0.0,low_rank_adapters,Glass,2,Miscellaneous Trash,74
+5,0.06756756756756757,low_rank_adapters,Metal,2,Miscellaneous Trash,74
+51,0.6891891891891891,low_rank_adapters,Miscellaneous Trash,2,Miscellaneous Trash,74
+4,0.05405405405405406,low_rank_adapters,Paper,2,Miscellaneous Trash,74
+5,0.06756756756756757,low_rank_adapters,Plastic,2,Miscellaneous Trash,74
+3,0.04054054054054054,low_rank_adapters,Textile Trash,2,Miscellaneous Trash,74
+3,0.04054054054054054,low_rank_adapters,Vegetation,2,Miscellaneous Trash,74
+4,0.05333333333333334,low_rank_adapters,Cardboard,2,Paper,75
+0,0.0,low_rank_adapters,Food Organics,2,Paper,75
+0,0.0,low_rank_adapters,Glass,2,Paper,75
+1,0.013333333333333334,low_rank_adapters,Metal,2,Paper,75
+6,0.08,low_rank_adapters,Miscellaneous Trash,2,Paper,75
+61,0.8133333333333334,low_rank_adapters,Paper,2,Paper,75
+2,0.02666666666666667,low_rank_adapters,Plastic,2,Paper,75
+1,0.013333333333333334,low_rank_adapters,Textile Trash,2,Paper,75
+0,0.0,low_rank_adapters,Vegetation,2,Paper,75
+3,0.021739130434782608,low_rank_adapters,Cardboard,2,Plastic,138
+3,0.021739130434782608,low_rank_adapters,Food Organics,2,Plastic,138
+7,0.050724637681159424,low_rank_adapters,Glass,2,Plastic,138
+14,0.10144927536231885,low_rank_adapters,Metal,2,Plastic,138
+7,0.050724637681159424,low_rank_adapters,Miscellaneous Trash,2,Plastic,138
+3,0.021739130434782608,low_rank_adapters,Paper,2,Plastic,138
+101,0.7318840579710145,low_rank_adapters,Plastic,2,Plastic,138
+0,0.0,low_rank_adapters,Textile Trash,2,Plastic,138
+0,0.0,low_rank_adapters,Vegetation,2,Plastic,138
+0,0.0,low_rank_adapters,Cardboard,2,Textile Trash,47
+0,0.0,low_rank_adapters,Food Organics,2,Textile Trash,47
+0,0.0,low_rank_adapters,Glass,2,Textile Trash,47
+2,0.0425531914893617,low_rank_adapters,Metal,2,Textile Trash,47
+10,0.2127659574468085,low_rank_adapters,Miscellaneous Trash,2,Textile Trash,47
+2,0.0425531914893617,low_rank_adapters,Paper,2,Textile Trash,47
+3,0.06382978723404255,low_rank_adapters,Plastic,2,Textile Trash,47
+30,0.6382978723404256,low_rank_adapters,Textile Trash,2,Textile Trash,47
+0,0.0,low_rank_adapters,Vegetation,2,Textile Trash,47
+0,0.0,low_rank_adapters,Cardboard,2,Vegetation,65
+1,0.015384615384615385,low_rank_adapters,Food Organics,2,Vegetation,65
+0,0.0,low_rank_adapters,Glass,2,Vegetation,65
+0,0.0,low_rank_adapters,Metal,2,Vegetation,65
+1,0.015384615384615385,low_rank_adapters,Miscellaneous Trash,2,Vegetation,65
+0,0.0,low_rank_adapters,Paper,2,Vegetation,65
+0,0.0,low_rank_adapters,Plastic,2,Vegetation,65
+0,0.0,low_rank_adapters,Textile Trash,2,Vegetation,65
+63,0.9692307692307692,low_rank_adapters,Vegetation,2,Vegetation,65
+56,0.8115942028985508,full_depth_dependent,Cardboard,0,Cardboard,69
+1,0.014492753623188406,full_depth_dependent,Food Organics,0,Cardboard,69
+1,0.014492753623188406,full_depth_dependent,Glass,0,Cardboard,69
+1,0.014492753623188406,full_depth_dependent,Metal,0,Cardboard,69
+2,0.028985507246376812,full_depth_dependent,Miscellaneous Trash,0,Cardboard,69
+3,0.043478260869565216,full_depth_dependent,Paper,0,Cardboard,69
+5,0.07246376811594203,full_depth_dependent,Plastic,0,Cardboard,69
+0,0.0,full_depth_dependent,Textile Trash,0,Cardboard,69
+0,0.0,full_depth_dependent,Vegetation,0,Cardboard,69
+2,0.03278688524590164,full_depth_dependent,Cardboard,0,Food Organics,61
+55,0.9016393442622951,full_depth_dependent,Food Organics,0,Food Organics,61
+0,0.0,full_depth_dependent,Glass,0,Food Organics,61
+1,0.01639344262295082,full_depth_dependent,Metal,0,Food Organics,61
+1,0.01639344262295082,full_depth_dependent,Miscellaneous Trash,0,Food Organics,61
+0,0.0,full_depth_dependent,Paper,0,Food Organics,61
+2,0.03278688524590164,full_depth_dependent,Plastic,0,Food Organics,61
+0,0.0,full_depth_dependent,Textile Trash,0,Food Organics,61
+0,0.0,full_depth_dependent,Vegetation,0,Food Organics,61
+1,0.015873015873015872,full_depth_dependent,Cardboard,0,Glass,63
+0,0.0,full_depth_dependent,Food Organics,0,Glass,63
+50,0.7936507936507936,full_depth_dependent,Glass,0,Glass,63
+6,0.09523809523809523,full_depth_dependent,Metal,0,Glass,63
+0,0.0,full_depth_dependent,Miscellaneous Trash,0,Glass,63
+1,0.015873015873015872,full_depth_dependent,Paper,0,Glass,63
+3,0.047619047619047616,full_depth_dependent,Plastic,0,Glass,63
+1,0.015873015873015872,full_depth_dependent,Textile Trash,0,Glass,63
+1,0.015873015873015872,full_depth_dependent,Vegetation,0,Glass,63
+2,0.01694915254237288,full_depth_dependent,Cardboard,0,Metal,118
+0,0.0,full_depth_dependent,Food Organics,0,Metal,118
+1,0.00847457627118644,full_depth_dependent,Glass,0,Metal,118
+100,0.847457627118644,full_depth_dependent,Metal,0,Metal,118
+1,0.00847457627118644,full_depth_dependent,Miscellaneous Trash,0,Metal,118
+2,0.01694915254237288,full_depth_dependent,Paper,0,Metal,118
+12,0.1016949152542373,full_depth_dependent,Plastic,0,Metal,118
+0,0.0,full_depth_dependent,Textile Trash,0,Metal,118
+0,0.0,full_depth_dependent,Vegetation,0,Metal,118
+0,0.0,full_depth_dependent,Cardboard,0,Miscellaneous Trash,74
+2,0.02702702702702703,full_depth_dependent,Food Organics,0,Miscellaneous Trash,74
+0,0.0,full_depth_dependent,Glass,0,Miscellaneous Trash,74
+7,0.0945945945945946,full_depth_dependent,Metal,0,Miscellaneous Trash,74
+53,0.7162162162162162,full_depth_dependent,Miscellaneous Trash,0,Miscellaneous Trash,74
+3,0.04054054054054054,full_depth_dependent,Paper,0,Miscellaneous Trash,74
+6,0.08108108108108109,full_depth_dependent,Plastic,0,Miscellaneous Trash,74
+2,0.02702702702702703,full_depth_dependent,Textile Trash,0,Miscellaneous Trash,74
+1,0.013513513513513514,full_depth_dependent,Vegetation,0,Miscellaneous Trash,74
+3,0.04,full_depth_dependent,Cardboard,0,Paper,75
+0,0.0,full_depth_dependent,Food Organics,0,Paper,75
+1,0.013333333333333334,full_depth_dependent,Glass,0,Paper,75
+1,0.013333333333333334,full_depth_dependent,Metal,0,Paper,75
+1,0.013333333333333334,full_depth_dependent,Miscellaneous Trash,0,Paper,75
+64,0.8533333333333334,full_depth_dependent,Paper,0,Paper,75
+3,0.04,full_depth_dependent,Plastic,0,Paper,75
+2,0.02666666666666667,full_depth_dependent,Textile Trash,0,Paper,75
+0,0.0,full_depth_dependent,Vegetation,0,Paper,75
+3,0.021739130434782608,full_depth_dependent,Cardboard,0,Plastic,138
+5,0.036231884057971016,full_depth_dependent,Food Organics,0,Plastic,138
+2,0.014492753623188406,full_depth_dependent,Glass,0,Plastic,138
+12,0.08695652173913043,full_depth_dependent,Metal,0,Plastic,138
+5,0.036231884057971016,full_depth_dependent,Miscellaneous Trash,0,Plastic,138
+4,0.028985507246376812,full_depth_dependent,Paper,0,Plastic,138
+107,0.7753623188405797,full_depth_dependent,Plastic,0,Plastic,138
+0,0.0,full_depth_dependent,Textile Trash,0,Plastic,138
+0,0.0,full_depth_dependent,Vegetation,0,Plastic,138
+1,0.02127659574468085,full_depth_dependent,Cardboard,0,Textile Trash,47
+0,0.0,full_depth_dependent,Food Organics,0,Textile Trash,47
+0,0.0,full_depth_dependent,Glass,0,Textile Trash,47
+2,0.0425531914893617,full_depth_dependent,Metal,0,Textile Trash,47
+2,0.0425531914893617,full_depth_dependent,Miscellaneous Trash,0,Textile Trash,47
+3,0.06382978723404255,full_depth_dependent,Paper,0,Textile Trash,47
+4,0.0851063829787234,full_depth_dependent,Plastic,0,Textile Trash,47
+31,0.6595744680851063,full_depth_dependent,Textile Trash,0,Textile Trash,47
+4,0.0851063829787234,full_depth_dependent,Vegetation,0,Textile Trash,47
+0,0.0,full_depth_dependent,Cardboard,0,Vegetation,65
+1,0.015384615384615385,full_depth_dependent,Food Organics,0,Vegetation,65
+0,0.0,full_depth_dependent,Glass,0,Vegetation,65
+0,0.0,full_depth_dependent,Metal,0,Vegetation,65
+1,0.015384615384615385,full_depth_dependent,Miscellaneous Trash,0,Vegetation,65
+0,0.0,full_depth_dependent,Paper,0,Vegetation,65
+0,0.0,full_depth_dependent,Plastic,0,Vegetation,65
+0,0.0,full_depth_dependent,Textile Trash,0,Vegetation,65
+63,0.9692307692307692,full_depth_dependent,Vegetation,0,Vegetation,65
+58,0.8405797101449275,full_depth_dependent,Cardboard,1,Cardboard,69
+1,0.014492753623188406,full_depth_dependent,Food Organics,1,Cardboard,69
+0,0.0,full_depth_dependent,Glass,1,Cardboard,69
+1,0.014492753623188406,full_depth_dependent,Metal,1,Cardboard,69
+1,0.014492753623188406,full_depth_dependent,Miscellaneous Trash,1,Cardboard,69
+2,0.028985507246376812,full_depth_dependent,Paper,1,Cardboard,69
+5,0.07246376811594203,full_depth_dependent,Plastic,1,Cardboard,69
+1,0.014492753623188406,full_depth_dependent,Textile Trash,1,Cardboard,69
+0,0.0,full_depth_dependent,Vegetation,1,Cardboard,69
+0,0.0,full_depth_dependent,Cardboard,1,Food Organics,61
+49,0.8032786885245902,full_depth_dependent,Food Organics,1,Food Organics,61
+0,0.0,full_depth_dependent,Glass,1,Food Organics,61
+5,0.08196721311475409,full_depth_dependent,Metal,1,Food Organics,61
+3,0.04918032786885246,full_depth_dependent,Miscellaneous Trash,1,Food Organics,61
+0,0.0,full_depth_dependent,Paper,1,Food Organics,61
+3,0.04918032786885246,full_depth_dependent,Plastic,1,Food Organics,61
+0,0.0,full_depth_dependent,Textile Trash,1,Food Organics,61
+1,0.01639344262295082,full_depth_dependent,Vegetation,1,Food Organics,61
+0,0.0,full_depth_dependent,Cardboard,1,Glass,63
+0,0.0,full_depth_dependent,Food Organics,1,Glass,63
+55,0.873015873015873,full_depth_dependent,Glass,1,Glass,63
+2,0.031746031746031744,full_depth_dependent,Metal,1,Glass,63
+1,0.015873015873015872,full_depth_dependent,Miscellaneous Trash,1,Glass,63
+0,0.0,full_depth_dependent,Paper,1,Glass,63
+5,0.07936507936507936,full_depth_dependent,Plastic,1,Glass,63
+0,0.0,full_depth_dependent,Textile Trash,1,Glass,63
+0,0.0,full_depth_dependent,Vegetation,1,Glass,63
+0,0.0,full_depth_dependent,Cardboard,1,Metal,118
+0,0.0,full_depth_dependent,Food Organics,1,Metal,118
+7,0.059322033898305086,full_depth_dependent,Glass,1,Metal,118
+92,0.7796610169491526,full_depth_dependent,Metal,1,Metal,118
+3,0.025423728813559324,full_depth_dependent,Miscellaneous Trash,1,Metal,118
+2,0.01694915254237288,full_depth_dependent,Paper,1,Metal,118
+11,0.09322033898305085,full_depth_dependent,Plastic,1,Metal,118
+2,0.01694915254237288,full_depth_dependent,Textile Trash,1,Metal,118
+1,0.00847457627118644,full_depth_dependent,Vegetation,1,Metal,118
+0,0.0,full_depth_dependent,Cardboard,1,Miscellaneous Trash,74
+2,0.02702702702702703,full_depth_dependent,Food Organics,1,Miscellaneous Trash,74
+0,0.0,full_depth_dependent,Glass,1,Miscellaneous Trash,74
+6,0.08108108108108109,full_depth_dependent,Metal,1,Miscellaneous Trash,74
+51,0.6891891891891891,full_depth_dependent,Miscellaneous Trash,1,Miscellaneous Trash,74
+3,0.04054054054054054,full_depth_dependent,Paper,1,Miscellaneous Trash,74
+7,0.0945945945945946,full_depth_dependent,Plastic,1,Miscellaneous Trash,74
+3,0.04054054054054054,full_depth_dependent,Textile Trash,1,Miscellaneous Trash,74
+2,0.02702702702702703,full_depth_dependent,Vegetation,1,Miscellaneous Trash,74
+2,0.02666666666666667,full_depth_dependent,Cardboard,1,Paper,75
+2,0.02666666666666667,full_depth_dependent,Food Organics,1,Paper,75
+0,0.0,full_depth_dependent,Glass,1,Paper,75
+2,0.02666666666666667,full_depth_dependent,Metal,1,Paper,75
+2,0.02666666666666667,full_depth_dependent,Miscellaneous Trash,1,Paper,75
+65,0.8666666666666667,full_depth_dependent,Paper,1,Paper,75
+0,0.0,full_depth_dependent,Plastic,1,Paper,75
+2,0.02666666666666667,full_depth_dependent,Textile Trash,1,Paper,75
+0,0.0,full_depth_dependent,Vegetation,1,Paper,75
+1,0.007246376811594203,full_depth_dependent,Cardboard,1,Plastic,138
+4,0.028985507246376812,full_depth_dependent,Food Organics,1,Plastic,138
+5,0.036231884057971016,full_depth_dependent,Glass,1,Plastic,138
+17,0.12318840579710146,full_depth_dependent,Metal,1,Plastic,138
+2,0.014492753623188406,full_depth_dependent,Miscellaneous Trash,1,Plastic,138
+3,0.021739130434782608,full_depth_dependent,Paper,1,Plastic,138
+106,0.7681159420289855,full_depth_dependent,Plastic,1,Plastic,138
+0,0.0,full_depth_dependent,Textile Trash,1,Plastic,138
+0,0.0,full_depth_dependent,Vegetation,1,Plastic,138
+0,0.0,full_depth_dependent,Cardboard,1,Textile Trash,47
+1,0.02127659574468085,full_depth_dependent,Food Organics,1,Textile Trash,47
+0,0.0,full_depth_dependent,Glass,1,Textile Trash,47
+1,0.02127659574468085,full_depth_dependent,Metal,1,Textile Trash,47
+7,0.14893617021276595,full_depth_dependent,Miscellaneous Trash,1,Textile Trash,47
+0,0.0,full_depth_dependent,Paper,1,Textile Trash,47
+2,0.0425531914893617,full_depth_dependent,Plastic,1,Textile Trash,47
+35,0.7446808510638298,full_depth_dependent,Textile Trash,1,Textile Trash,47
+1,0.02127659574468085,full_depth_dependent,Vegetation,1,Textile Trash,47
+0,0.0,full_depth_dependent,Cardboard,1,Vegetation,65
+1,0.015384615384615385,full_depth_dependent,Food Organics,1,Vegetation,65
+0,0.0,full_depth_dependent,Glass,1,Vegetation,65
+0,0.0,full_depth_dependent,Metal,1,Vegetation,65
+2,0.03076923076923077,full_depth_dependent,Miscellaneous Trash,1,Vegetation,65
+0,0.0,full_depth_dependent,Paper,1,Vegetation,65
+0,0.0,full_depth_dependent,Plastic,1,Vegetation,65
+0,0.0,full_depth_dependent,Textile Trash,1,Vegetation,65
+62,0.9538461538461539,full_depth_dependent,Vegetation,1,Vegetation,65
+56,0.8115942028985508,full_depth_dependent,Cardboard,2,Cardboard,69
+3,0.043478260869565216,full_depth_dependent,Food Organics,2,Cardboard,69
+0,0.0,full_depth_dependent,Glass,2,Cardboard,69
+0,0.0,full_depth_dependent,Metal,2,Cardboard,69
+1,0.014492753623188406,full_depth_dependent,Miscellaneous Trash,2,Cardboard,69
+4,0.057971014492753624,full_depth_dependent,Paper,2,Cardboard,69
+5,0.07246376811594203,full_depth_dependent,Plastic,2,Cardboard,69
+0,0.0,full_depth_dependent,Textile Trash,2,Cardboard,69
+0,0.0,full_depth_dependent,Vegetation,2,Cardboard,69
+0,0.0,full_depth_dependent,Cardboard,2,Food Organics,61
+53,0.8688524590163934,full_depth_dependent,Food Organics,2,Food Organics,61
+1,0.01639344262295082,full_depth_dependent,Glass,2,Food Organics,61
+1,0.01639344262295082,full_depth_dependent,Metal,2,Food Organics,61
+2,0.03278688524590164,full_depth_dependent,Miscellaneous Trash,2,Food Organics,61
+0,0.0,full_depth_dependent,Paper,2,Food Organics,61
+3,0.04918032786885246,full_depth_dependent,Plastic,2,Food Organics,61
+0,0.0,full_depth_dependent,Textile Trash,2,Food Organics,61
+1,0.01639344262295082,full_depth_dependent,Vegetation,2,Food Organics,61
+1,0.015873015873015872,full_depth_dependent,Cardboard,2,Glass,63
+0,0.0,full_depth_dependent,Food Organics,2,Glass,63
+52,0.8253968253968254,full_depth_dependent,Glass,2,Glass,63
+3,0.047619047619047616,full_depth_dependent,Metal,2,Glass,63
+0,0.0,full_depth_dependent,Miscellaneous Trash,2,Glass,63
+1,0.015873015873015872,full_depth_dependent,Paper,2,Glass,63
+5,0.07936507936507936,full_depth_dependent,Plastic,2,Glass,63
+1,0.015873015873015872,full_depth_dependent,Textile Trash,2,Glass,63
+0,0.0,full_depth_dependent,Vegetation,2,Glass,63
+0,0.0,full_depth_dependent,Cardboard,2,Metal,118
+0,0.0,full_depth_dependent,Food Organics,2,Metal,118
+3,0.025423728813559324,full_depth_dependent,Glass,2,Metal,118
+98,0.8305084745762712,full_depth_dependent,Metal,2,Metal,118
+3,0.025423728813559324,full_depth_dependent,Miscellaneous Trash,2,Metal,118
+1,0.00847457627118644,full_depth_dependent,Paper,2,Metal,118
+10,0.0847457627118644,full_depth_dependent,Plastic,2,Metal,118
+2,0.01694915254237288,full_depth_dependent,Textile Trash,2,Metal,118
+1,0.00847457627118644,full_depth_dependent,Vegetation,2,Metal,118
+0,0.0,full_depth_dependent,Cardboard,2,Miscellaneous Trash,74
+1,0.013513513513513514,full_depth_dependent,Food Organics,2,Miscellaneous Trash,74
+0,0.0,full_depth_dependent,Glass,2,Miscellaneous Trash,74
+4,0.05405405405405406,full_depth_dependent,Metal,2,Miscellaneous Trash,74
+56,0.7567567567567568,full_depth_dependent,Miscellaneous Trash,2,Miscellaneous Trash,74
+2,0.02702702702702703,full_depth_dependent,Paper,2,Miscellaneous Trash,74
+5,0.06756756756756757,full_depth_dependent,Plastic,2,Miscellaneous Trash,74
+2,0.02702702702702703,full_depth_dependent,Textile Trash,2,Miscellaneous Trash,74
+4,0.05405405405405406,full_depth_dependent,Vegetation,2,Miscellaneous Trash,74
+2,0.02666666666666667,full_depth_dependent,Cardboard,2,Paper,75
+1,0.013333333333333334,full_depth_dependent,Food Organics,2,Paper,75
+1,0.013333333333333334,full_depth_dependent,Glass,2,Paper,75
+1,0.013333333333333334,full_depth_dependent,Metal,2,Paper,75
+2,0.02666666666666667,full_depth_dependent,Miscellaneous Trash,2,Paper,75
+65,0.8666666666666667,full_depth_dependent,Paper,2,Paper,75
+1,0.013333333333333334,full_depth_dependent,Plastic,2,Paper,75
+2,0.02666666666666667,full_depth_dependent,Textile Trash,2,Paper,75
+0,0.0,full_depth_dependent,Vegetation,2,Paper,75
+4,0.028985507246376812,full_depth_dependent,Cardboard,2,Plastic,138
+3,0.021739130434782608,full_depth_dependent,Food Organics,2,Plastic,138
+7,0.050724637681159424,full_depth_dependent,Glass,2,Plastic,138
+6,0.043478260869565216,full_depth_dependent,Metal,2,Plastic,138
+4,0.028985507246376812,full_depth_dependent,Miscellaneous Trash,2,Plastic,138
+3,0.021739130434782608,full_depth_dependent,Paper,2,Plastic,138
+109,0.7898550724637681,full_depth_dependent,Plastic,2,Plastic,138
+2,0.014492753623188406,full_depth_dependent,Textile Trash,2,Plastic,138
+0,0.0,full_depth_dependent,Vegetation,2,Plastic,138
+0,0.0,full_depth_dependent,Cardboard,2,Textile Trash,47
+0,0.0,full_depth_dependent,Food Organics,2,Textile Trash,47
+0,0.0,full_depth_dependent,Glass,2,Textile Trash,47
+1,0.02127659574468085,full_depth_dependent,Metal,2,Textile Trash,47
+5,0.10638297872340426,full_depth_dependent,Miscellaneous Trash,2,Textile Trash,47
+0,0.0,full_depth_dependent,Paper,2,Textile Trash,47
+4,0.0851063829787234,full_depth_dependent,Plastic,2,Textile Trash,47
+36,0.7659574468085106,full_depth_dependent,Textile Trash,2,Textile Trash,47
+1,0.02127659574468085,full_depth_dependent,Vegetation,2,Textile Trash,47
+0,0.0,full_depth_dependent,Cardboard,2,Vegetation,65
+2,0.03076923076923077,full_depth_dependent,Food Organics,2,Vegetation,65
+0,0.0,full_depth_dependent,Glass,2,Vegetation,65
+0,0.0,full_depth_dependent,Metal,2,Vegetation,65
+0,0.0,full_depth_dependent,Miscellaneous Trash,2,Vegetation,65
+0,0.0,full_depth_dependent,Paper,2,Vegetation,65
+0,0.0,full_depth_dependent,Plastic,2,Vegetation,65
+0,0.0,full_depth_dependent,Textile Trash,2,Vegetation,65
+63,0.9692307692307692,full_depth_dependent,Vegetation,2,Vegetation,65
+42,0.6086956521739131,random_init_control,Cardboard,0,Cardboard,69
+2,0.028985507246376812,random_init_control,Food Organics,0,Cardboard,69
+2,0.028985507246376812,random_init_control,Glass,0,Cardboard,69
+3,0.043478260869565216,random_init_control,Metal,0,Cardboard,69
+3,0.043478260869565216,random_init_control,Miscellaneous Trash,0,Cardboard,69
+5,0.07246376811594203,random_init_control,Paper,0,Cardboard,69
+9,0.13043478260869565,random_init_control,Plastic,0,Cardboard,69
+2,0.028985507246376812,random_init_control,Textile Trash,0,Cardboard,69
+1,0.014492753623188406,random_init_control,Vegetation,0,Cardboard,69
+3,0.04918032786885246,random_init_control,Cardboard,0,Food Organics,61
+50,0.819672131147541,random_init_control,Food Organics,0,Food Organics,61
+0,0.0,random_init_control,Glass,0,Food Organics,61
+2,0.03278688524590164,random_init_control,Metal,0,Food Organics,61
+0,0.0,random_init_control,Miscellaneous Trash,0,Food Organics,61
+0,0.0,random_init_control,Paper,0,Food Organics,61
+2,0.03278688524590164,random_init_control,Plastic,0,Food Organics,61
+0,0.0,random_init_control,Textile Trash,0,Food Organics,61
+4,0.06557377049180328,random_init_control,Vegetation,0,Food Organics,61
+1,0.015873015873015872,random_init_control,Cardboard,0,Glass,63
+0,0.0,random_init_control,Food Organics,0,Glass,63
+42,0.6666666666666666,random_init_control,Glass,0,Glass,63
+6,0.09523809523809523,random_init_control,Metal,0,Glass,63
+3,0.047619047619047616,random_init_control,Miscellaneous Trash,0,Glass,63
+0,0.0,random_init_control,Paper,0,Glass,63
+7,0.1111111111111111,random_init_control,Plastic,0,Glass,63
+0,0.0,random_init_control,Textile Trash,0,Glass,63
+4,0.06349206349206349,random_init_control,Vegetation,0,Glass,63
+1,0.00847457627118644,random_init_control,Cardboard,0,Metal,118
+2,0.01694915254237288,random_init_control,Food Organics,0,Metal,118
+6,0.05084745762711865,random_init_control,Glass,0,Metal,118
+83,0.7033898305084746,random_init_control,Metal,0,Metal,118
+7,0.059322033898305086,random_init_control,Miscellaneous Trash,0,Metal,118
+3,0.025423728813559324,random_init_control,Paper,0,Metal,118
+14,0.11864406779661017,random_init_control,Plastic,0,Metal,118
+2,0.01694915254237288,random_init_control,Textile Trash,0,Metal,118
+0,0.0,random_init_control,Vegetation,0,Metal,118
+5,0.06756756756756757,random_init_control,Cardboard,0,Miscellaneous Trash,74
+1,0.013513513513513514,random_init_control,Food Organics,0,Miscellaneous Trash,74
+1,0.013513513513513514,random_init_control,Glass,0,Miscellaneous Trash,74
+4,0.05405405405405406,random_init_control,Metal,0,Miscellaneous Trash,74
+39,0.527027027027027,random_init_control,Miscellaneous Trash,0,Miscellaneous Trash,74
+4,0.05405405405405406,random_init_control,Paper,0,Miscellaneous Trash,74
+14,0.1891891891891892,random_init_control,Plastic,0,Miscellaneous Trash,74
+2,0.02702702702702703,random_init_control,Textile Trash,0,Miscellaneous Trash,74
+4,0.05405405405405406,random_init_control,Vegetation,0,Miscellaneous Trash,74
+4,0.05333333333333334,random_init_control,Cardboard,0,Paper,75
+0,0.0,random_init_control,Food Organics,0,Paper,75
+0,0.0,random_init_control,Glass,0,Paper,75
+7,0.09333333333333334,random_init_control,Metal,0,Paper,75
+4,0.05333333333333334,random_init_control,Miscellaneous Trash,0,Paper,75
+53,0.7066666666666667,random_init_control,Paper,0,Paper,75
+3,0.04,random_init_control,Plastic,0,Paper,75
+3,0.04,random_init_control,Textile Trash,0,Paper,75
+1,0.013333333333333334,random_init_control,Vegetation,0,Paper,75
+7,0.050724637681159424,random_init_control,Cardboard,0,Plastic,138
+4,0.028985507246376812,random_init_control,Food Organics,0,Plastic,138
+7,0.050724637681159424,random_init_control,Glass,0,Plastic,138
+14,0.10144927536231885,random_init_control,Metal,0,Plastic,138
+7,0.050724637681159424,random_init_control,Miscellaneous Trash,0,Plastic,138
+3,0.021739130434782608,random_init_control,Paper,0,Plastic,138
+93,0.6739130434782609,random_init_control,Plastic,0,Plastic,138
+2,0.014492753623188406,random_init_control,Textile Trash,0,Plastic,138
+1,0.007246376811594203,random_init_control,Vegetation,0,Plastic,138
+1,0.02127659574468085,random_init_control,Cardboard,0,Textile Trash,47
+1,0.02127659574468085,random_init_control,Food Organics,0,Textile Trash,47
+1,0.02127659574468085,random_init_control,Glass,0,Textile Trash,47
+2,0.0425531914893617,random_init_control,Metal,0,Textile Trash,47
+6,0.1276595744680851,random_init_control,Miscellaneous Trash,0,Textile Trash,47
+3,0.06382978723404255,random_init_control,Paper,0,Textile Trash,47
+12,0.2553191489361702,random_init_control,Plastic,0,Textile Trash,47
+19,0.40425531914893614,random_init_control,Textile Trash,0,Textile Trash,47
+2,0.0425531914893617,random_init_control,Vegetation,0,Textile Trash,47
+0,0.0,random_init_control,Cardboard,0,Vegetation,65
+3,0.046153846153846156,random_init_control,Food Organics,0,Vegetation,65
+1,0.015384615384615385,random_init_control,Glass,0,Vegetation,65
+0,0.0,random_init_control,Metal,0,Vegetation,65
+0,0.0,random_init_control,Miscellaneous Trash,0,Vegetation,65
+0,0.0,random_init_control,Paper,0,Vegetation,65
+0,0.0,random_init_control,Plastic,0,Vegetation,65
+0,0.0,random_init_control,Textile Trash,0,Vegetation,65
+61,0.9384615384615385,random_init_control,Vegetation,0,Vegetation,65
+47,0.6811594202898551,random_init_control,Cardboard,1,Cardboard,69
+5,0.07246376811594203,random_init_control,Food Organics,1,Cardboard,69
+3,0.043478260869565216,random_init_control,Glass,1,Cardboard,69
+1,0.014492753623188406,random_init_control,Metal,1,Cardboard,69
+0,0.0,random_init_control,Miscellaneous Trash,1,Cardboard,69
+2,0.028985507246376812,random_init_control,Paper,1,Cardboard,69
+9,0.13043478260869565,random_init_control,Plastic,1,Cardboard,69
+2,0.028985507246376812,random_init_control,Textile Trash,1,Cardboard,69
+0,0.0,random_init_control,Vegetation,1,Cardboard,69
+4,0.06557377049180328,random_init_control,Cardboard,1,Food Organics,61
+43,0.7049180327868853,random_init_control,Food Organics,1,Food Organics,61
+1,0.01639344262295082,random_init_control,Glass,1,Food Organics,61
+3,0.04918032786885246,random_init_control,Metal,1,Food Organics,61
+1,0.01639344262295082,random_init_control,Miscellaneous Trash,1,Food Organics,61
+1,0.01639344262295082,random_init_control,Paper,1,Food Organics,61
+2,0.03278688524590164,random_init_control,Plastic,1,Food Organics,61
+0,0.0,random_init_control,Textile Trash,1,Food Organics,61
+6,0.09836065573770492,random_init_control,Vegetation,1,Food Organics,61
+1,0.015873015873015872,random_init_control,Cardboard,1,Glass,63
+0,0.0,random_init_control,Food Organics,1,Glass,63
+48,0.7619047619047619,random_init_control,Glass,1,Glass,63
+9,0.14285714285714285,random_init_control,Metal,1,Glass,63
+0,0.0,random_init_control,Miscellaneous Trash,1,Glass,63
+0,0.0,random_init_control,Paper,1,Glass,63
+4,0.06349206349206349,random_init_control,Plastic,1,Glass,63
+0,0.0,random_init_control,Textile Trash,1,Glass,63
+1,0.015873015873015872,random_init_control,Vegetation,1,Glass,63
+2,0.01694915254237288,random_init_control,Cardboard,1,Metal,118
+1,0.00847457627118644,random_init_control,Food Organics,1,Metal,118
+1,0.00847457627118644,random_init_control,Glass,1,Metal,118
+88,0.7457627118644068,random_init_control,Metal,1,Metal,118
+8,0.06779661016949153,random_init_control,Miscellaneous Trash,1,Metal,118
+4,0.03389830508474576,random_init_control,Paper,1,Metal,118
+13,0.11016949152542373,random_init_control,Plastic,1,Metal,118
+1,0.00847457627118644,random_init_control,Textile Trash,1,Metal,118
+0,0.0,random_init_control,Vegetation,1,Metal,118
+6,0.08108108108108109,random_init_control,Cardboard,1,Miscellaneous Trash,74
+4,0.05405405405405406,random_init_control,Food Organics,1,Miscellaneous Trash,74
+1,0.013513513513513514,random_init_control,Glass,1,Miscellaneous Trash,74
+6,0.08108108108108109,random_init_control,Metal,1,Miscellaneous Trash,74
+39,0.527027027027027,random_init_control,Miscellaneous Trash,1,Miscellaneous Trash,74
+0,0.0,random_init_control,Paper,1,Miscellaneous Trash,74
+10,0.13513513513513514,random_init_control,Plastic,1,Miscellaneous Trash,74
+2,0.02702702702702703,random_init_control,Textile Trash,1,Miscellaneous Trash,74
+6,0.08108108108108109,random_init_control,Vegetation,1,Miscellaneous Trash,74
+5,0.06666666666666667,random_init_control,Cardboard,1,Paper,75
+0,0.0,random_init_control,Food Organics,1,Paper,75
+0,0.0,random_init_control,Glass,1,Paper,75
+6,0.08,random_init_control,Metal,1,Paper,75
+3,0.04,random_init_control,Miscellaneous Trash,1,Paper,75
+54,0.72,random_init_control,Paper,1,Paper,75
+2,0.02666666666666667,random_init_control,Plastic,1,Paper,75
+4,0.05333333333333334,random_init_control,Textile Trash,1,Paper,75
+1,0.013333333333333334,random_init_control,Vegetation,1,Paper,75
+5,0.036231884057971016,random_init_control,Cardboard,1,Plastic,138
+4,0.028985507246376812,random_init_control,Food Organics,1,Plastic,138
+4,0.028985507246376812,random_init_control,Glass,1,Plastic,138
+13,0.09420289855072464,random_init_control,Metal,1,Plastic,138
+8,0.057971014492753624,random_init_control,Miscellaneous Trash,1,Plastic,138
+2,0.014492753623188406,random_init_control,Paper,1,Plastic,138
+100,0.7246376811594203,random_init_control,Plastic,1,Plastic,138
+1,0.007246376811594203,random_init_control,Textile Trash,1,Plastic,138
+1,0.007246376811594203,random_init_control,Vegetation,1,Plastic,138
+1,0.02127659574468085,random_init_control,Cardboard,1,Textile Trash,47
+1,0.02127659574468085,random_init_control,Food Organics,1,Textile Trash,47
+1,0.02127659574468085,random_init_control,Glass,1,Textile Trash,47
+7,0.14893617021276595,random_init_control,Metal,1,Textile Trash,47
+6,0.1276595744680851,random_init_control,Miscellaneous Trash,1,Textile Trash,47
+3,0.06382978723404255,random_init_control,Paper,1,Textile Trash,47
+9,0.19148936170212766,random_init_control,Plastic,1,Textile Trash,47
+17,0.3617021276595745,random_init_control,Textile Trash,1,Textile Trash,47
+2,0.0425531914893617,random_init_control,Vegetation,1,Textile Trash,47
+0,0.0,random_init_control,Cardboard,1,Vegetation,65
+2,0.03076923076923077,random_init_control,Food Organics,1,Vegetation,65
+0,0.0,random_init_control,Glass,1,Vegetation,65
+1,0.015384615384615385,random_init_control,Metal,1,Vegetation,65
+2,0.03076923076923077,random_init_control,Miscellaneous Trash,1,Vegetation,65
+0,0.0,random_init_control,Paper,1,Vegetation,65
+0,0.0,random_init_control,Plastic,1,Vegetation,65
+0,0.0,random_init_control,Textile Trash,1,Vegetation,65
+60,0.9230769230769231,random_init_control,Vegetation,1,Vegetation,65
+52,0.7536231884057971,random_init_control,Cardboard,2,Cardboard,69
+3,0.043478260869565216,random_init_control,Food Organics,2,Cardboard,69
+2,0.028985507246376812,random_init_control,Glass,2,Cardboard,69
+1,0.014492753623188406,random_init_control,Metal,2,Cardboard,69
+0,0.0,random_init_control,Miscellaneous Trash,2,Cardboard,69
+4,0.057971014492753624,random_init_control,Paper,2,Cardboard,69
+7,0.10144927536231885,random_init_control,Plastic,2,Cardboard,69
+0,0.0,random_init_control,Textile Trash,2,Cardboard,69
+0,0.0,random_init_control,Vegetation,2,Cardboard,69
+4,0.06557377049180328,random_init_control,Cardboard,2,Food Organics,61
+50,0.819672131147541,random_init_control,Food Organics,2,Food Organics,61
+0,0.0,random_init_control,Glass,2,Food Organics,61
+2,0.03278688524590164,random_init_control,Metal,2,Food Organics,61
+0,0.0,random_init_control,Miscellaneous Trash,2,Food Organics,61
+1,0.01639344262295082,random_init_control,Paper,2,Food Organics,61
+1,0.01639344262295082,random_init_control,Plastic,2,Food Organics,61
+0,0.0,random_init_control,Textile Trash,2,Food Organics,61
+3,0.04918032786885246,random_init_control,Vegetation,2,Food Organics,61
+2,0.031746031746031744,random_init_control,Cardboard,2,Glass,63
+0,0.0,random_init_control,Food Organics,2,Glass,63
+45,0.7142857142857143,random_init_control,Glass,2,Glass,63
+8,0.12698412698412698,random_init_control,Metal,2,Glass,63
+1,0.015873015873015872,random_init_control,Miscellaneous Trash,2,Glass,63
+0,0.0,random_init_control,Paper,2,Glass,63
+5,0.07936507936507936,random_init_control,Plastic,2,Glass,63
+0,0.0,random_init_control,Textile Trash,2,Glass,63
+2,0.031746031746031744,random_init_control,Vegetation,2,Glass,63
+4,0.03389830508474576,random_init_control,Cardboard,2,Metal,118
+1,0.00847457627118644,random_init_control,Food Organics,2,Metal,118
+3,0.025423728813559324,random_init_control,Glass,2,Metal,118
+86,0.7288135593220338,random_init_control,Metal,2,Metal,118
+6,0.05084745762711865,random_init_control,Miscellaneous Trash,2,Metal,118
+2,0.01694915254237288,random_init_control,Paper,2,Metal,118
+14,0.11864406779661017,random_init_control,Plastic,2,Metal,118
+1,0.00847457627118644,random_init_control,Textile Trash,2,Metal,118
+1,0.00847457627118644,random_init_control,Vegetation,2,Metal,118
+4,0.05405405405405406,random_init_control,Cardboard,2,Miscellaneous Trash,74
+4,0.05405405405405406,random_init_control,Food Organics,2,Miscellaneous Trash,74
+0,0.0,random_init_control,Glass,2,Miscellaneous Trash,74
+8,0.10810810810810811,random_init_control,Metal,2,Miscellaneous Trash,74
+42,0.5675675675675675,random_init_control,Miscellaneous Trash,2,Miscellaneous Trash,74
+1,0.013513513513513514,random_init_control,Paper,2,Miscellaneous Trash,74
+8,0.10810810810810811,random_init_control,Plastic,2,Miscellaneous Trash,74
+2,0.02702702702702703,random_init_control,Textile Trash,2,Miscellaneous Trash,74
+5,0.06756756756756757,random_init_control,Vegetation,2,Miscellaneous Trash,74
+4,0.05333333333333334,random_init_control,Cardboard,2,Paper,75
+0,0.0,random_init_control,Food Organics,2,Paper,75
+0,0.0,random_init_control,Glass,2,Paper,75
+5,0.06666666666666667,random_init_control,Metal,2,Paper,75
+4,0.05333333333333334,random_init_control,Miscellaneous Trash,2,Paper,75
+56,0.7466666666666667,random_init_control,Paper,2,Paper,75
+4,0.05333333333333334,random_init_control,Plastic,2,Paper,75
+1,0.013333333333333334,random_init_control,Textile Trash,2,Paper,75
+1,0.013333333333333334,random_init_control,Vegetation,2,Paper,75
+6,0.043478260869565216,random_init_control,Cardboard,2,Plastic,138
+5,0.036231884057971016,random_init_control,Food Organics,2,Plastic,138
+5,0.036231884057971016,random_init_control,Glass,2,Plastic,138
+16,0.11594202898550725,random_init_control,Metal,2,Plastic,138
+6,0.043478260869565216,random_init_control,Miscellaneous Trash,2,Plastic,138
+3,0.021739130434782608,random_init_control,Paper,2,Plastic,138
+93,0.6739130434782609,random_init_control,Plastic,2,Plastic,138
+4,0.028985507246376812,random_init_control,Textile Trash,2,Plastic,138
+0,0.0,random_init_control,Vegetation,2,Plastic,138
+2,0.0425531914893617,random_init_control,Cardboard,2,Textile Trash,47
+0,0.0,random_init_control,Food Organics,2,Textile Trash,47
+0,0.0,random_init_control,Glass,2,Textile Trash,47
+2,0.0425531914893617,random_init_control,Metal,2,Textile Trash,47
+6,0.1276595744680851,random_init_control,Miscellaneous Trash,2,Textile Trash,47
+1,0.02127659574468085,random_init_control,Paper,2,Textile Trash,47
+13,0.2765957446808511,random_init_control,Plastic,2,Textile Trash,47
+20,0.425531914893617,random_init_control,Textile Trash,2,Textile Trash,47
+3,0.06382978723404255,random_init_control,Vegetation,2,Textile Trash,47
+0,0.0,random_init_control,Cardboard,2,Vegetation,65
+3,0.046153846153846156,random_init_control,Food Organics,2,Vegetation,65
+0,0.0,random_init_control,Glass,2,Vegetation,65
+0,0.0,random_init_control,Metal,2,Vegetation,65
+3,0.046153846153846156,random_init_control,Miscellaneous Trash,2,Vegetation,65
+0,0.0,random_init_control,Paper,2,Vegetation,65
+1,0.015384615384615385,random_init_control,Plastic,2,Vegetation,65
+0,0.0,random_init_control,Textile Trash,2,Vegetation,65
+58,0.8923076923076924,random_init_control,Vegetation,2,Vegetation,65

@@ -1,0 +1,1002 @@
+[
+  {
+    "condition": "random_init_control",
+    "step": 1,
+    "train_loss": 2.4730634689331055
+  },
+  {
+    "condition": "random_init_control",
+    "step": 2,
+    "train_loss": 1.0226129293441772
+  },
+  {
+    "condition": "random_init_control",
+    "step": 3,
+    "train_loss": 0.7660523653030396
+  },
+  {
+    "condition": "random_init_control",
+    "step": 4,
+    "train_loss": 0.3174203038215637
+  },
+  {
+    "condition": "random_init_control",
+    "step": 5,
+    "train_loss": 0.07031019032001495
+  },
+  {
+    "condition": "random_init_control",
+    "step": 6,
+    "train_loss": 0.15209420025348663
+  },
+  {
+    "condition": "random_init_control",
+    "step": 7,
+    "train_loss": 0.04562951624393463
+  },
+  {
+    "condition": "random_init_control",
+    "step": 8,
+    "train_loss": 0.0016643505077809095
+  },
+  {
+    "condition": "random_init_control",
+    "step": 9,
+    "train_loss": 0.0009218704653903842
+  },
+  {
+    "condition": "random_init_control",
+    "step": 10,
+    "train_loss": 0.0011275489814579487
+  },
+  {
+    "condition": "random_init_control",
+    "step": 11,
+    "train_loss": 0.0027291132137179375
+  },
+  {
+    "condition": "random_init_control",
+    "step": 12,
+    "train_loss": 0.0013662772253155708
+  },
+  {
+    "condition": "random_init_control",
+    "step": 13,
+    "train_loss": 0.0008817414636723697
+  },
+  {
+    "condition": "random_init_control",
+    "step": 14,
+    "train_loss": 0.00045645536738447845
+  },
+  {
+    "condition": "random_init_control",
+    "step": 15,
+    "train_loss": 0.00023579623666591942
+  },
+  {
+    "condition": "random_init_control",
+    "step": 16,
+    "train_loss": 0.00014840782387182117
+  },
+  {
+    "condition": "random_init_control",
+    "step": 17,
+    "train_loss": 0.0001121486202464439
+  },
+  {
+    "condition": "random_init_control",
+    "step": 18,
+    "train_loss": 9.375298395752907e-05
+  },
+  {
+    "condition": "random_init_control",
+    "step": 19,
+    "train_loss": 8.144945604726672e-05
+  },
+  {
+    "condition": "random_init_control",
+    "step": 20,
+    "train_loss": 7.097404886735603e-05
+  },
+  {
+    "condition": "random_init_control",
+    "step": 21,
+    "train_loss": 6.105515058152378e-05
+  },
+  {
+    "condition": "random_init_control",
+    "step": 22,
+    "train_loss": 5.191760283196345e-05
+  },
+  {
+    "condition": "random_init_control",
+    "step": 23,
+    "train_loss": 4.397177690407261e-05
+  },
+  {
+    "condition": "random_init_control",
+    "step": 24,
+    "train_loss": 3.713819387485273e-05
+  },
+  {
+    "condition": "random_init_control",
+    "step": 25,
+    "train_loss": 3.177448525093496e-05
+  },
+  {
+    "condition": "random_init_control",
+    "step": 26,
+    "train_loss": 2.7496658731251955e-05
+  },
+  {
+    "condition": "random_init_control",
+    "step": 27,
+    "train_loss": 2.4145849238266237e-05
+  },
+  {
+    "condition": "random_init_control",
+    "step": 28,
+    "train_loss": 2.1457206457853317e-05
+  },
+  {
+    "condition": "random_init_control",
+    "step": 29,
+    "train_loss": 1.9271825294708833e-05
+  },
+  {
+    "condition": "random_init_control",
+    "step": 30,
+    "train_loss": 1.749701186781749e-05
+  },
+  {
+    "condition": "random_init_control",
+    "step": 31,
+    "train_loss": 1.6040061382227577e-05
+  },
+  {
+    "condition": "random_init_control",
+    "step": 32,
+    "train_loss": 1.4755288248124998e-05
+  },
+  {
+    "condition": "random_init_control",
+    "step": 33,
+    "train_loss": 1.3761902664555237e-05
+  },
+  {
+    "condition": "random_init_control",
+    "step": 34,
+    "train_loss": 1.2874475032731425e-05
+  },
+  {
+    "condition": "random_init_control",
+    "step": 35,
+    "train_loss": 1.2119497114326805e-05
+  },
+  {
+    "condition": "random_init_control",
+    "step": 36,
+    "train_loss": 1.1536704732861836e-05
+  },
+  {
+    "condition": "random_init_control",
+    "step": 37,
+    "train_loss": 1.1020139936590567e-05
+  },
+  {
+    "condition": "random_init_control",
+    "step": 38,
+    "train_loss": 1.0516818292671815e-05
+  },
+  {
+    "condition": "random_init_control",
+    "step": 39,
+    "train_loss": 1.0172439942834899e-05
+  },
+  {
+    "condition": "random_init_control",
+    "step": 40,
+    "train_loss": 9.801571650314145e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 41,
+    "train_loss": 9.470438271819148e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 42,
+    "train_loss": 9.192287507175934e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 43,
+    "train_loss": 8.914135833038017e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 44,
+    "train_loss": 8.649230039736722e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 45,
+    "train_loss": 8.424060069955885e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 46,
+    "train_loss": 8.172399247996509e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 47,
+    "train_loss": 7.973720130394213e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 48,
+    "train_loss": 7.761796041449998e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 49,
+    "train_loss": 7.549871497758431e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 50,
+    "train_loss": 7.390928203676594e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 51,
+    "train_loss": 7.205494057416217e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 52,
+    "train_loss": 7.0465507633343805e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 53,
+    "train_loss": 6.887606559757842e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 54,
+    "train_loss": 6.702172413497465e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 55,
+    "train_loss": 6.569719971594168e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 56,
+    "train_loss": 6.437266165448818e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 57,
+    "train_loss": 6.2915682974562515e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 58,
+    "train_loss": 6.132624093879713e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 59,
+    "train_loss": 6.000171197229065e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 60,
+    "train_loss": 5.867717845831066e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 61,
+    "train_loss": 5.761754891864257e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 62,
+    "train_loss": 5.629301085718907e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 63,
+    "train_loss": 5.4968486438156106e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 64,
+    "train_loss": 5.404131115938071e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 65,
+    "train_loss": 5.337904440239072e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 66,
+    "train_loss": 5.231941486272262e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 67,
+    "train_loss": 5.139223958394723e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 68,
+    "train_loss": 5.0465068852645345e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 69,
+    "train_loss": 4.940544386045076e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 70,
+    "train_loss": 4.861072284256807e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 71,
+    "train_loss": 4.794845153810456e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 72,
+    "train_loss": 4.702127171185566e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 73,
+    "train_loss": 4.662391802412458e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 74,
+    "train_loss": 4.5961646719661076e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 75,
+    "train_loss": 4.529937541519757e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 76,
+    "train_loss": 4.463710865820758e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 77,
+    "train_loss": 4.410729616211029e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 78,
+    "train_loss": 4.3445024857646786e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 79,
+    "train_loss": 4.278275810065679e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 80,
+    "train_loss": 4.225294105708599e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 81,
+    "train_loss": 4.172312401351519e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 82,
+    "train_loss": 4.13257657783106e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 83,
+    "train_loss": 4.05310447604279e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 84,
+    "train_loss": 4.01336819777498e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 85,
+    "train_loss": 3.960386038670549e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 86,
+    "train_loss": 3.93389564123936e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 87,
+    "train_loss": 3.86766851079301e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 88,
+    "train_loss": 3.84117765861447e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 89,
+    "train_loss": 3.7617055568262003e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 90,
+    "train_loss": 3.7352147046476603e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 91,
+    "train_loss": 3.7087240798427956e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 92,
+    "train_loss": 3.6822332276642555e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 93,
+    "train_loss": 3.6292512959335e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 94,
+    "train_loss": 3.6027606711286353e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 95,
+    "train_loss": 3.5497791941452306e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 96,
+    "train_loss": 3.5365337680559605e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 97,
+    "train_loss": 3.496797262414475e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 98,
+    "train_loss": 3.4570612115203403e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 99,
+    "train_loss": 3.4438157854310703e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 100,
+    "train_loss": 3.3908343084476655e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 101,
+    "train_loss": 3.3643434562691255e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 102,
+    "train_loss": 3.2981163258227753e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 103,
+    "train_loss": 3.2716257010179106e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 104,
+    "train_loss": 3.245134621465695e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 105,
+    "train_loss": 3.231889195376425e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 106,
+    "train_loss": 3.165662064930075e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 107,
+    "train_loss": 3.13917144012521e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 108,
+    "train_loss": 3.13917144012521e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 109,
+    "train_loss": 3.0994351618574e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 110,
+    "train_loss": 3.08618973576813e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 111,
+    "train_loss": 3.0729445370525355e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 112,
+    "train_loss": 3.04645345750032e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 113,
+    "train_loss": 3.01996260532178e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 114,
+    "train_loss": 3.0067174066061852e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 115,
+    "train_loss": 2.980226554427645e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 116,
+    "train_loss": 2.953735702249105e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 117,
+    "train_loss": 2.953735702249105e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 118,
+    "train_loss": 2.9404900487861596e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 119,
+    "train_loss": 2.900753997892025e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 120,
+    "train_loss": 2.900753997892025e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 121,
+    "train_loss": 2.8477722935349448e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 122,
+    "train_loss": 2.8477722935349448e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 123,
+    "train_loss": 2.8345266400719993e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 124,
+    "train_loss": 2.8345266400719993e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 125,
+    "train_loss": 2.7815451630885946e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 126,
+    "train_loss": 2.7550543109100545e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 127,
+    "train_loss": 2.728563231357839e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 128,
+    "train_loss": 2.728563231357839e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 129,
+    "train_loss": 2.6888271804637043e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 130,
+    "train_loss": 2.662336328285164e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 131,
+    "train_loss": 2.635845476106624e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 132,
+    "train_loss": 2.6225998226436786e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 133,
+    "train_loss": 2.596109197838814e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 134,
+    "train_loss": 2.596109197838814e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 135,
+    "train_loss": 2.582863771749544e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 136,
+    "train_loss": 2.5696181182865985e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 137,
+    "train_loss": 2.529882067392464e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 138,
+    "train_loss": 2.5033909878402483e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 139,
+    "train_loss": 2.4769003630353836e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 140,
+    "train_loss": 2.4769003630353836e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 141,
+    "train_loss": 2.4636549369461136e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 142,
+    "train_loss": 2.4504095108568436e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 143,
+    "train_loss": 2.4239186586783035e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 144,
+    "train_loss": 2.410673005215358e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 145,
+    "train_loss": 2.397427579126088e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 146,
+    "train_loss": 2.397427579126088e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 147,
+    "train_loss": 2.397427579126088e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 148,
+    "train_loss": 2.370936726947548e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 149,
+    "train_loss": 2.357691300858278e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 150,
+    "train_loss": 2.317955249964143e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 151,
+    "train_loss": 2.317955249964143e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 152,
+    "train_loss": 2.3047095965011977e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 153,
+    "train_loss": 2.3047095965011977e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 154,
+    "train_loss": 2.2649733182333875e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 155,
+    "train_loss": 2.2517278921441175e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 156,
+    "train_loss": 2.2517278921441175e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 157,
+    "train_loss": 2.238482238681172e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 158,
+    "train_loss": 2.238482238681172e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 159,
+    "train_loss": 2.238482238681172e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 160,
+    "train_loss": 2.238482238681172e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 161,
+    "train_loss": 2.2252370399655774e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 162,
+    "train_loss": 2.2119916138763074e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 163,
+    "train_loss": 2.2119916138763074e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 164,
+    "train_loss": 2.1987461877870373e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 165,
+    "train_loss": 2.145764483429957e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 166,
+    "train_loss": 2.1325188299670117e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 167,
+    "train_loss": 2.1325188299670117e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 168,
+    "train_loss": 2.1192734038777417e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 169,
+    "train_loss": 2.1060279777884716e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 170,
+    "train_loss": 2.0927825516992016e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 171,
+    "train_loss": 2.0927825516992016e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 172,
+    "train_loss": 2.053046500805067e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 173,
+    "train_loss": 2.053046500805067e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 174,
+    "train_loss": 2.053046500805067e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 175,
+    "train_loss": 2.053046500805067e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 176,
+    "train_loss": 2.053046500805067e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 177,
+    "train_loss": 2.0265554212528514e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 178,
+    "train_loss": 2.0265554212528514e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 179,
+    "train_loss": 2.0000645690743113e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 180,
+    "train_loss": 2.0000645690743113e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 181,
+    "train_loss": 1.9735734895220958e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 182,
+    "train_loss": 1.9735734895220958e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 183,
+    "train_loss": 1.9603280634328257e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 184,
+    "train_loss": 1.9603280634328257e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 185,
+    "train_loss": 1.9603280634328257e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 186,
+    "train_loss": 1.933837438627961e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 187,
+    "train_loss": 1.933837438627961e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 188,
+    "train_loss": 1.933837438627961e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 189,
+    "train_loss": 1.9205917851650156e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 190,
+    "train_loss": 1.8808555068972055e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 191,
+    "train_loss": 1.8676099671210977e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 192,
+    "train_loss": 1.8543645410318277e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 193,
+    "train_loss": 1.8411192286293954e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 194,
+    "train_loss": 1.8411192286293954e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 195,
+    "train_loss": 1.8411192286293954e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 196,
+    "train_loss": 1.8146282627640176e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 197,
+    "train_loss": 1.8146282627640176e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 198,
+    "train_loss": 1.8013828366747475e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 199,
+    "train_loss": 1.7881372968986398e-06
+  },
+  {
+    "condition": "random_init_control",
+    "step": 200,
+    "train_loss": 1.7748918708093697e-06
+  }
+]

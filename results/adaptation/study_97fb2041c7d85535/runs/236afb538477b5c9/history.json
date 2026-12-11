@@ -1,0 +1,142 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 1.8644431784824127,
+    "train_accuracy": 0.35817134629229663,
+    "val_loss": 1.2587692458864668,
+    "val_accuracy": 0.5746478873239437,
+    "val_macro_f1": 0.5446672439773755,
+    "textile_recall": 0.10638297872340426,
+    "textile_tp": 5,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.001
+    }
+  },
+  {
+    "epoch": 2,
+    "train_loss": 1.0113887473179164,
+    "train_accuracy": 0.6450683945284377,
+    "val_loss": 0.9707255175415899,
+    "val_accuracy": 0.6394366197183099,
+    "val_macro_f1": 0.6191062262485381,
+    "textile_recall": 0.19148936170212766,
+    "textile_tp": 9,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.0009710435466667282
+    }
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.7065173698638822,
+    "train_accuracy": 0.7508999280057596,
+    "val_loss": 0.8231432552069006,
+    "val_accuracy": 0.6985915492957746,
+    "val_macro_f1": 0.7115011635249757,
+    "textile_recall": 0.6808510638297872,
+    "textile_tp": 32,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.0008850030151945343
+    }
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.5567291572507634,
+    "train_accuracy": 0.8002159827213823,
+    "val_loss": 0.9233001630071184,
+    "val_accuracy": 0.6830985915492958,
+    "val_macro_f1": 0.6736213948560326,
+    "textile_recall": 0.2127659574468085,
+    "textile_tp": 10,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.0007522924235593102
+    }
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.39449869530762244,
+    "train_accuracy": 0.8570914326853851,
+    "val_loss": 0.8080125828863869,
+    "val_accuracy": 0.7394366197183099,
+    "val_macro_f1": 0.7192595499696717,
+    "textile_recall": 0.1702127659574468,
+    "textile_tp": 8,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.0005889989478387753
+    }
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.24166145461596028,
+    "train_accuracy": 0.9200863930885529,
+    "val_loss": 0.8265604663902605,
+    "val_accuracy": 0.7690140845070422,
+    "val_macro_f1": 0.7763450138275079,
+    "textile_recall": 0.5957446808510638,
+    "textile_tp": 28,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.0004149170208953756
+    }
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.13819059476395834,
+    "train_accuracy": 0.9578833693304536,
+    "val_loss": 0.7818659124240069,
+    "val_accuracy": 0.776056338028169,
+    "val_macro_f1": 0.7825502736471363,
+    "textile_recall": 0.574468085106383,
+    "textile_tp": 27,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.00025114885149918944
+    }
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.07191402104108603,
+    "train_accuracy": 0.9838012958963283,
+    "val_loss": 0.8304850155199078,
+    "val_accuracy": 0.780281690140845,
+    "val_macro_f1": 0.7892775463034183,
+    "textile_recall": 0.6595744680851063,
+    "textile_tp": 31,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.00011754641487344359
+    }
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.03790585699647429,
+    "train_accuracy": 0.9949604031677466,
+    "val_loss": 0.8551152618838028,
+    "val_accuracy": 0.7816901408450704,
+    "val_macro_f1": 0.78764749820306,
+    "textile_recall": 0.574468085106383,
+    "textile_tp": 27,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 3.030499653324065e-05
+    }
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.02494391478944095,
+    "train_accuracy": 0.9978401727861771,
+    "val_loss": 0.8556847431290318,
+    "val_accuracy": 0.7845070422535211,
+    "val_macro_f1": 0.7906184431975385,
+    "textile_recall": 0.6382978723404256,
+    "textile_tp": 30,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.0
+    }
+  }
+]

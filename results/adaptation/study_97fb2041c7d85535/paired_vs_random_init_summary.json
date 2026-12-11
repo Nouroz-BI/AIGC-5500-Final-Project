@@ -1,0 +1,98 @@
+[
+  {
+    "comparison": "full_depth_dependent_minus_random_init",
+    "metric": "delta_macro_f1",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": 0.13339210515002023,
+    "sample_sd": 0.01124755950322707
+  },
+  {
+    "comparison": "full_depth_dependent_minus_random_init",
+    "metric": "delta_textile_recall",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": 0.326241134751773,
+    "sample_sd": 0.06500107368731686
+  },
+  {
+    "comparison": "full_depth_dependent_minus_random_init",
+    "metric": "delta_textile_fpr",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": -0.0035193564605329308,
+    "sample_sd": 0.005296960157291472
+  },
+  {
+    "comparison": "full_depth_dependent_minus_random_init",
+    "metric": "delta_training_seconds",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": -11.296251266666028,
+    "sample_sd": 17.643738716997632
+  },
+  {
+    "comparison": "head_only_minus_random_init",
+    "metric": "delta_macro_f1",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": -0.0058534096484812075,
+    "sample_sd": 0.019830928316334224
+  },
+  {
+    "comparison": "head_only_minus_random_init",
+    "metric": "delta_textile_recall",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": 0.05673758865248226,
+    "sample_sd": 0.03250053684365844
+  },
+  {
+    "comparison": "head_only_minus_random_init",
+    "metric": "delta_textile_fpr",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": 0.001005530417295123,
+    "sample_sd": 0.002303959625417717
+  },
+  {
+    "comparison": "head_only_minus_random_init",
+    "metric": "delta_training_seconds",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": -3.7308390000010454,
+    "sample_sd": 22.693067671927803
+  },
+  {
+    "comparison": "low_rank_adapters_minus_random_init",
+    "metric": "delta_macro_f1",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": 0.10593131995104714,
+    "sample_sd": 0.020106797396190503
+  },
+  {
+    "comparison": "low_rank_adapters_minus_random_init",
+    "metric": "delta_textile_recall",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": 0.2269503546099291,
+    "sample_sd": 0.024568096561260643
+  },
+  {
+    "comparison": "low_rank_adapters_minus_random_init",
+    "metric": "delta_textile_fpr",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": -0.005027652086475615,
+    "sample_sd": 0.002303959625417717
+  },
+  {
+    "comparison": "low_rank_adapters_minus_random_init",
+    "metric": "delta_training_seconds",
+    "seeds": 3,
+    "defined_seeds": 3,
+    "mean": -3.859185900000739,
+    "sample_sd": 26.298797170121315
+  }
+]
