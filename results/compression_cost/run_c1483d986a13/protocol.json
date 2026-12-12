@@ -1,0 +1,87 @@
+{
+  "classifier": {
+    "status": "proposed_confirm_before_full_trials",
+    "optimizer": "AdamW",
+    "learning_rates": [
+      0.001,
+      0.0003
+    ],
+    "weight_decay": 0.01,
+    "epochs": 10,
+    "batch_size": 64,
+    "gradient_clip": 1.0,
+    "schedule": "one_epoch_warmup_then_cosine",
+    "selection": "validation_macro_f1_then_loss_then_earlier_epoch",
+    "tuning_seed": 0,
+    "comparison_seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "method": {
+    "component": "compression_cost",
+    "teacher": "full_depth_dependent",
+    "student_channels": [
+      32,
+      64,
+      128
+    ],
+    "temperature": 4.0,
+    "alpha": 0.5,
+    "conditions": [
+      "labels_only_student",
+      "distilled_student",
+      "dynamic_int8",
+      "static_int8_per_tensor",
+      "static_int8_per_channel"
+    ]
+  },
+  "data": {
+    "manifest_file_sha256": "ad533ed0c4e54cd31789b13ce265cbe0db9ca4b95600198397e30331c9cf3213",
+    "image_size": 64,
+    "class_names": [
+      "Cardboard",
+      "Food Organics",
+      "Glass",
+      "Metal",
+      "Miscellaneous Trash",
+      "Paper",
+      "Plastic",
+      "Textile Trash",
+      "Vegetation"
+    ],
+    "normalization": {
+      "mean": [
+        0.5983432974790289,
+        0.6195640586157618,
+        0.6322152285678427
+      ],
+      "std": [
+        0.15222235373359247,
+        0.152190594403616,
+        0.17598109712915908
+      ],
+      "fitted_on": "train",
+      "image_size": 64,
+      "image_count": 2778,
+      "pixel_count_per_channel": 11378688
+    },
+    "split_seed": 2026,
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "preparation_config_sha256": "30fac1379615c037e7ba45fd317babb0c2917b797958d0e48fbe3b5f2fb5bc5d",
+    "archive_sha256": "1ede08b32358ee62065bcc1c8cb47a2ece04e8dff5b1fb53342bb8750895b2f3"
+  },
+  "budget": {
+    "median_ms": 25.0,
+    "p95_ms": 50.0,
+    "serialized_mb": 50.0,
+    "rare_recall": 0.7,
+    "cpu_threads": 1,
+    "batch_size": 1
+  }
+}

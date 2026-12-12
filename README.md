@@ -369,6 +369,19 @@ Measured evidence lives under `results/generated_data/study_493a7b9b36b1754c/`:
 
 The final team freeze and test campaign remain separate from this notebook.
 
+## Completed Compression Cost
+
+| Model | Accuracy | Textile Recall | Size (MB) | Median Latency (ms) |
+|---|---:|---:|---:|---:|
+| Teacher | 81.69% | 72.34% | 44.81 | 6.10 |
+| Labels-only student | 58.87% | 12.77% | 0.39 | 2.67 |
+| Distilled student | 56.34% | 0.00% | 0.39 | 2.65 |
+| Dynamic INT8 (Quantization) | 81.69% | 72.34% | 44.71 | 5.97 |
+| Static INT8 per-tensor (Quantization) | 80.28% | 68.09% | 11.23 | 2.00 |
+| Static INT8 per-channel (Quantization) | 80.89% | 71.63% | 11.32 | 2.08 |
+
+Distillation was unsuccessful, reducing accuracy and resulting in 0% Textile Trash recall. Dynamic quantization maintained accuracy but provided minimal computational savings. Static per-channel quantization produced the best overall results, reducing model size by approximately 75% and inference time by 66%, with less than a one percentage point drop in accuracy which is why it is recommended.
+
 ## Setup and execution
 
 ### Environment
