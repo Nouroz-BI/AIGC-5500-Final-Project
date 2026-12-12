@@ -1,0 +1,182 @@
+[
+  {
+    "policy": "always_cheap",
+    "seed": 0,
+    "textile_count": 31,
+    "textile_detected": 4,
+    "textile_recall": 0.12903225806451613,
+    "recall_ci_lower": 0.05134201164644764,
+    "recall_ci_upper": 0.28852756954385356,
+    "run_id": "20261212T171807Z_2f008d8f"
+  },
+  {
+    "policy": "always_cheap",
+    "seed": 1,
+    "textile_count": 31,
+    "textile_detected": 3,
+    "textile_recall": 0.0967741935483871,
+    "recall_ci_lower": 0.03346403609464399,
+    "recall_ci_upper": 0.2490028999817704,
+    "run_id": "20261212T171807Z_2f008d8f"
+  },
+  {
+    "policy": "always_cheap",
+    "seed": 2,
+    "textile_count": 31,
+    "textile_detected": 5,
+    "textile_recall": 0.16129032258064516,
+    "recall_ci_lower": 0.07092519905439934,
+    "recall_ci_upper": 0.3263470272497887,
+    "run_id": "20261212T171807Z_2f008d8f"
+  },
+  {
+    "policy": "always_expensive",
+    "seed": 0,
+    "textile_count": 31,
+    "textile_detected": 21,
+    "textile_recall": 0.6774193548387096,
+    "recall_ci_lower": 0.5014068555995079,
+    "recall_ci_upper": 0.8143076925268695,
+    "run_id": "20261212T171807Z_2f008d8f"
+  },
+  {
+    "policy": "always_expensive",
+    "seed": 1,
+    "textile_count": 31,
+    "textile_detected": 23,
+    "textile_recall": 0.7419354838709677,
+    "recall_ci_lower": 0.5675352757228489,
+    "recall_ci_upper": 0.8629845626313024,
+    "run_id": "20261212T171807Z_2f008d8f"
+  },
+  {
+    "policy": "always_expensive",
+    "seed": 2,
+    "textile_count": 31,
+    "textile_detected": 19,
+    "textile_recall": 0.6129032258064516,
+    "recall_ci_lower": 0.4382380114113197,
+    "recall_ci_upper": 0.7626712464872843,
+    "run_id": "20261212T171807Z_2f008d8f"
+  },
+  {
+    "policy": "always_review",
+    "seed": 0,
+    "textile_count": 31,
+    "textile_detected": 0,
+    "textile_recall": 0.0,
+    "recall_ci_lower": -1.3877787807814457e-17,
+    "recall_ci_upper": 0.11025900073475385,
+    "run_id": "20261212T171807Z_2f008d8f"
+  },
+  {
+    "policy": "always_review",
+    "seed": 1,
+    "textile_count": 31,
+    "textile_detected": 0,
+    "textile_recall": 0.0,
+    "recall_ci_lower": -1.3877787807814457e-17,
+    "recall_ci_upper": 0.11025900073475385,
+    "run_id": "20261212T171807Z_2f008d8f"
+  },
+  {
+    "policy": "always_review",
+    "seed": 2,
+    "textile_count": 31,
+    "textile_detected": 0,
+    "textile_recall": 0.0,
+    "recall_ci_lower": -1.3877787807814457e-17,
+    "recall_ci_upper": 0.11025900073475385,
+    "run_id": "20261212T171807Z_2f008d8f"
+  },
+  {
+    "policy": "confidence_rule",
+    "seed": 0,
+    "textile_count": 31,
+    "textile_detected": 20,
+    "textile_recall": 0.6451612903225806,
+    "recall_ci_lower": 0.469476380428149,
+    "recall_ci_upper": 0.7888355225843418,
+    "run_id": "20261212T171807Z_2f008d8f"
+  },
+  {
+    "policy": "confidence_rule",
+    "seed": 1,
+    "textile_count": 31,
+    "textile_detected": 23,
+    "textile_recall": 0.7419354838709677,
+    "recall_ci_lower": 0.5675352757228489,
+    "recall_ci_upper": 0.8629845626313024,
+    "run_id": "20261212T171807Z_2f008d8f"
+  },
+  {
+    "policy": "confidence_rule",
+    "seed": 2,
+    "textile_count": 31,
+    "textile_detected": 19,
+    "textile_recall": 0.6129032258064516,
+    "recall_ci_lower": 0.4382380114113197,
+    "recall_ci_upper": 0.7626712464872843,
+    "run_id": "20261212T171807Z_2f008d8f"
+  },
+  {
+    "policy": "oracle_bound",
+    "seed": 0,
+    "textile_count": 31,
+    "textile_detected": 21,
+    "textile_recall": 0.6774193548387096,
+    "recall_ci_lower": 0.5014068555995079,
+    "recall_ci_upper": 0.8143076925268695,
+    "run_id": "20261212T171807Z_2f008d8f"
+  },
+  {
+    "policy": "oracle_bound",
+    "seed": 1,
+    "textile_count": 31,
+    "textile_detected": 24,
+    "textile_recall": 0.7741935483870968,
+    "recall_ci_lower": 0.6018723994130262,
+    "recall_ci_upper": 0.8860500840550121,
+    "run_id": "20261212T171807Z_2f008d8f"
+  },
+  {
+    "policy": "oracle_bound",
+    "seed": 2,
+    "textile_count": 31,
+    "textile_detected": 22,
+    "textile_recall": 0.7096774193548387,
+    "recall_ci_lower": 0.5340734004245933,
+    "recall_ci_upper": 0.8390437928156713,
+    "run_id": "20261212T171807Z_2f008d8f"
+  },
+  {
+    "policy": "policy_gradient",
+    "seed": 0,
+    "textile_count": 31,
+    "textile_detected": 21,
+    "textile_recall": 0.6774193548387096,
+    "recall_ci_lower": 0.5014068555995079,
+    "recall_ci_upper": 0.8143076925268695,
+    "run_id": "20261212T171807Z_2f008d8f"
+  },
+  {
+    "policy": "policy_gradient",
+    "seed": 1,
+    "textile_count": 31,
+    "textile_detected": 23,
+    "textile_recall": 0.7419354838709677,
+    "recall_ci_lower": 0.5675352757228489,
+    "recall_ci_upper": 0.8629845626313024,
+    "run_id": "20261212T171807Z_2f008d8f"
+  },
+  {
+    "policy": "policy_gradient",
+    "seed": 2,
+    "textile_count": 31,
+    "textile_detected": 19,
+    "textile_recall": 0.6129032258064516,
+    "recall_ci_lower": 0.4382380114113197,
+    "recall_ci_upper": 0.7626712464872843,
+    "run_id": "20261212T171807Z_2f008d8f"
+  }
+]
