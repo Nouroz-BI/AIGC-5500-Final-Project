@@ -359,6 +359,16 @@ Measured evidence lives under `results/generated_data/study_493a7b9b36b1754c/`:
   final runs;
 - nine figures, plus `results/generated_data/component_handoff.json`.
 
+**Checkpoints.** They stay outside Git in `checkpoints/generated_data/`. They are shared as
+`handoff_493a7b9b36b1754c.zip`: 18 files, 31.8 MB, SHA-256
+`94aa0ab233163e2a9a75e6507c1e0ea4ef938e8fa7cf46a24cc4d351be515e5f`. To use them:
+
+1. Unzip the archive in the project root.
+2. Check each `best.pt` against the registry's SHA-256.
+3. Load it into `build_foundations_model('scratch_cnn')` from its stored `state_dict`.
+
+The final team freeze and test campaign remain separate from this notebook.
+
 ## Completed Compression Cost
 
 | Model | Accuracy | Textile Recall | Size (MB) | Median Latency (ms) |
@@ -371,16 +381,6 @@ Measured evidence lives under `results/generated_data/study_493a7b9b36b1754c/`:
 | Static INT8 per-channel (Quantization) | 80.89% | 71.63% | 11.32 | 2.08 |
 
 Distillation was unsuccessful, reducing accuracy and resulting in 0% Textile Trash recall. Dynamic quantization maintained accuracy but provided minimal computational savings. Static per-channel quantization produced the best overall results, reducing model size by approximately 75% and inference time by 66%, with less than a one percentage point drop in accuracy which is why it is recommended.
-
-**Checkpoints.** They stay outside Git in `checkpoints/generated_data/`. They are shared as
-`handoff_493a7b9b36b1754c.zip`: 18 files, 31.8 MB, SHA-256
-`94aa0ab233163e2a9a75e6507c1e0ea4ef938e8fa7cf46a24cc4d351be515e5f`. To use them:
-
-1. Unzip the archive in the project root.
-2. Check each `best.pt` against the registry's SHA-256.
-3. Load it into `build_foundations_model('scratch_cnn')` from its stored `state_dict`.
-
-The final team freeze and test campaign remain separate from this notebook.
 
 ## Setup and execution
 
