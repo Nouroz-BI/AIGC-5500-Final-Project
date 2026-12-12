@@ -1,0 +1,142 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 1.6606066590852235,
+    "train_accuracy": 0.4031677465802736,
+    "val_loss": 2.469539134603151,
+    "val_accuracy": 0.34225352112676055,
+    "val_macro_f1": 0.3165662693189532,
+    "textile_recall": 0.0,
+    "textile_tp": 0,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.001
+    }
+  },
+  {
+    "epoch": 2,
+    "train_loss": 1.3023654578657267,
+    "train_accuracy": 0.5406767458603312,
+    "val_loss": 1.8744420486436764,
+    "val_accuracy": 0.4042253521126761,
+    "val_macro_f1": 0.37471281044110466,
+    "textile_recall": 0.46808510638297873,
+    "textile_tp": 22,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.0009710435466667282
+    }
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.987784173524663,
+    "train_accuracy": 0.6414686825053996,
+    "val_loss": 1.3078953071379327,
+    "val_accuracy": 0.5366197183098591,
+    "val_macro_f1": 0.5311483661059352,
+    "textile_recall": 0.48936170212765956,
+    "textile_tp": 23,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.0008850030151945343
+    }
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.72344894860613,
+    "train_accuracy": 0.7469402447804175,
+    "val_loss": 1.990401840157492,
+    "val_accuracy": 0.44366197183098594,
+    "val_macro_f1": 0.42172882774122994,
+    "textile_recall": 0.06382978723404255,
+    "textile_tp": 3,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.0007522924235593102
+    }
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.5357834609658535,
+    "train_accuracy": 0.8142548596112311,
+    "val_loss": 1.2629269223817636,
+    "val_accuracy": 0.6112676056338028,
+    "val_macro_f1": 0.6164341274926226,
+    "textile_recall": 0.46808510638297873,
+    "textile_tp": 22,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.0005889989478387753
+    }
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.28633443647532947,
+    "train_accuracy": 0.9028077753779697,
+    "val_loss": 1.410190916733003,
+    "val_accuracy": 0.6070422535211267,
+    "val_macro_f1": 0.6044102907619183,
+    "textile_recall": 0.3404255319148936,
+    "textile_tp": 16,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.0004149170208953756
+    }
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.11978295795174276,
+    "train_accuracy": 0.9571634269258459,
+    "val_loss": 1.3429568981620628,
+    "val_accuracy": 0.6422535211267606,
+    "val_macro_f1": 0.6394807209006509,
+    "textile_recall": 0.46808510638297873,
+    "textile_tp": 22,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.00025114885149918944
+    }
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.04662536935380588,
+    "train_accuracy": 0.9874010079193665,
+    "val_loss": 1.3617090500576396,
+    "val_accuracy": 0.6929577464788732,
+    "val_macro_f1": 0.6863519424825872,
+    "textile_recall": 0.3191489361702128,
+    "textile_tp": 15,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.00011754641487344359
+    }
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.009621147921240485,
+    "train_accuracy": 0.9982001439884809,
+    "val_loss": 1.3222256146686178,
+    "val_accuracy": 0.6971830985915493,
+    "val_macro_f1": 0.6894282146677329,
+    "textile_recall": 0.3191489361702128,
+    "textile_tp": 15,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 3.030499653324065e-05
+    }
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.00453499289108152,
+    "train_accuracy": 0.9992800575953924,
+    "val_loss": 1.2981832440470307,
+    "val_accuracy": 0.7070422535211267,
+    "val_macro_f1": 0.7067102360235119,
+    "textile_recall": 0.425531914893617,
+    "textile_tp": 20,
+    "textile_support": 47,
+    "last_learning_rate_by_group": {
+      "all_trainable": 0.0
+    }
+  }
+]
