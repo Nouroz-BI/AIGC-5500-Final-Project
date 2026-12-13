@@ -1,2 +1,16 @@
 scripts/reconcile_compression_trust.py -text
 scripts/reference_cpu_benchmark.py -text
+scripts/evaluate_frozen_test.py -text whitespace=cr-at-eol
+scripts/validate_weighted_reference.py -text whitespace=cr-at-eol
+scripts/reconcile_compression_trust.py -text whitespace=cr-at-eol
+scripts/reference_cpu_benchmark.py -text whitespace=cr-at-eol
+results/compression_cost/run_repro_d4a13f913378/protocol.json -text whitespace=cr-at-eol
+results/trust/compression_reconciliation_d4a13f913378/policy.json -text whitespace=cr-at-eol
+results/trust/reference_weighted_20261213T082037Z/benchmark_repeats.csv -text whitespace=cr-at-eol
+results/trust/reference_weighted_20261213T082037Z/budget.csv -text whitespace=cr-at-eol
+results/trust/reference_weighted_20261213T082037Z/completion.json -text whitespace=cr-at-eol
+results/trust/reference_weighted_20261213T082037Z/material_audits.csv -text whitespace=cr-at-eol
+results/trust/reference_weighted_20261213T082037Z/protocol.json -text whitespace=cr-at-eol
+results/trust/reference_weighted_20261213T082037Z/timing_trace.csv -text whitespace=cr-at-eol
+results/trust/reference_weighted_20261213T082037Z/validation_metrics.csv -text whitespace=cr-at-eol
+results/trust/reference_weighted_20261213T082037Z/validation_predictions.csv -text whitespace=cr-at-eol
