@@ -1,0 +1,26 @@
+{
+  "fit": "holdout",
+  "evaluation": "val",
+  "test_evaluated": false,
+  "threshold": 0.91,
+  "epochs": 250,
+  "learning_rate": 0.01,
+  "entropy": 0.01,
+  "reward": {
+    "correct": 1.0,
+    "wrong": -2.0,
+    "missed_textile": -4.0,
+    "review": -0.25,
+    "latency_coefficient": 0.1,
+    "latency_scale_ms": 50.0
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "timing_study": "018c41c15ce356fffaaeae1ab10fa896643692871e19835fcd03c6af525dd772",
+  "cost": "MSI model median proxy only",
+  "torch": "2.9.1+cu128",
+  "source": "3bb73fb7943e2acbc0b18c17e34faee673901d9e7d3b9813a691296c40c4048c"
+}

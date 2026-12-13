@@ -99,13 +99,13 @@
     }
   ],
   "environment": {
-    "python": "3.12.14",
-    "torch": "2.14.0+cpu",
-    "numpy": "2.5.3",
-    "pillow": "12.3.0",
+    "python": "3.12.10",
+    "torch": "2.9.1+cu128",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0",
     "platform": "Windows-11-10.0.26300-SP0",
-    "selected_device": "cpu",
-    "cpu_threads": 8
+    "selected_device": "cuda",
+    "cpu_threads": 14
   },
   "loader_source_sha256": {
     "experiment_data.py": "deac384e604b9c9680d45584494734c0b7bca4b01f50e9279ca3fc4b75e68801",
