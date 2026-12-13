@@ -1,0 +1,57 @@
+[
+  {
+    "policy": "always_cheap",
+    "measured_reward_mean": -0.35756437802816904,
+    "measured_reward_std": 0.020697426158879012,
+    "median_ms_mean": 4.459783333333333,
+    "median_ms_std": 0.8524138671052538,
+    "p95_ms_mean": 7.1972249999999995,
+    "p95_ms_std": 1.947522843749207,
+    "peak_sampled_process_mb_mean": 530.0988586666666,
+    "peak_sampled_process_mb_std": 294.1228220430345
+  },
+  {
+    "policy": "always_expensive",
+    "measured_reward_mean": 0.39062817042253517,
+    "measured_reward_std": 0.03723751066974556,
+    "median_ms_mean": 10.628666666666666,
+    "median_ms_std": 0.4475524615431498,
+    "p95_ms_mean": 19.111796666666663,
+    "p95_ms_std": 7.060711242782721,
+    "peak_sampled_process_mb_mean": 498.16098133333327,
+    "peak_sampled_process_mb_std": 289.67491577429575
+  },
+  {
+    "policy": "always_review",
+    "measured_reward_mean": -0.2500036625352113,
+    "measured_reward_std": 1.0990689104016182e-06,
+    "median_ms_mean": 0.0014999999999999998,
+    "median_ms_std": 0.00034641016151377546,
+    "p95_ms_mean": 0.0037849999999999984,
+    "p95_ms_std": 0.0016386503592896175,
+    "peak_sampled_process_mb_mean": 426.14784000000003,
+    "peak_sampled_process_mb_std": 284.64549537712537
+  },
+  {
+    "policy": "confidence",
+    "measured_reward_mean": 0.38300554882629106,
+    "measured_reward_std": 0.03953867309273554,
+    "median_ms_mean": 14.736333333333334,
+    "median_ms_std": 1.7442341079491985,
+    "p95_ms_mean": 22.91390666666666,
+    "p95_ms_std": 7.124825040284024,
+    "peak_sampled_process_mb_mean": 426.84552533333334,
+    "peak_sampled_process_mb_std": 284.2632773138431
+  },
+  {
+    "policy": "gradient",
+    "measured_reward_mean": 0.3815921814084507,
+    "measured_reward_std": 0.04109767116480127,
+    "median_ms_mean": 14.978083333333332,
+    "median_ms_std": 2.594764315565738,
+    "p95_ms_mean": 24.70686333333333,
+    "p95_ms_std": 9.475964330188686,
+    "peak_sampled_process_mb_mean": 390.668288,
+    "peak_sampled_process_mb_std": 301.78905241251766
+  }
+]

@@ -13,7 +13,7 @@ The approved scope, budgets and rewards are recorded in [BRIEF.md](BRIEF.md). Th
 
 ## Current progress
 
-**Keep deployment on hold.** The fine-tuned ResNet-18 with a higher decision weight for textiles recovered more textiles on validation. Its recall cleared 70% for each seed. We still need end-to-end timing on the specified laptop, a corrected router comparison and one final test campaign after the team freezes its choices.
+**Keep deployment on hold.** The fine-tuned ResNet-18 with a higher decision weight for textiles recovered more textiles on validation. Its recall cleared 70% for each seed. We still need end-to-end timing on the specified laptop, a review of the measured routing costs and one final test campaign after the team freezes its choices.
 
 | Notebook | Work completed | Finding or next step |
 |---|---|---|
@@ -21,7 +21,7 @@ The approved scope, budgets and rewards are recorded in [BRIEF.md](BRIEF.md). Th
 | [01 · Foundations](notebooks/01_foundations.ipynb) | Tuned a pooled MLP and scratch CNN and tested warm-up | All nine comparison runs missed the textile target |
 | [02 · Adaptation](notebooks/02_adaptation.ipynb) | Compared four ResNet-18 training strategies | Full fine-tuning led on validation macro F1 |
 | [03 · Generated data](notebooks/03_generated_data.ipynb) | Compared CVAE samples, real repeats and no additions | Repeating real textiles helped more than generating them |
-| [04 · Decision layer](notebooks/04_decision_layer.ipynb) | Produced exploratory routing results | Correct the split roles, cheap model and local paths before integration |
+| [04 · Decision layer](notebooks/04_decision_layer.ipynb) | Fitted on holdout and compared six policies on validation | The learned policy always selected ResNet-18 |
 | [05 · Compression and cost](notebooks/05_compression_cost.ipynb) | Compared students and INT8 variants on an i7-13700K | Per-channel quantization reduced size and latency but missed recall on one seed |
 | [06 · Trust](notebooks/06_trust.ipynb) | Audited 45 classifier runs and replayed six checkpoints | [Weighted ResNet-18](#trust-and-mitigation) merits timing on the reference laptop |
 | [Master notebook](notebooks/final_project.ipynb) | Integration scaffold | Freeze the candidate registry and log the final test campaign |
@@ -373,7 +373,11 @@ The final team freeze and test campaign remain separate from this notebook.
 
 ## Decision layer
 
-Notebook 04 currently develops policies on validation and reports results on holdout. The [approved protocol](BRIEF.md) assigns holdout to policy fitting and validation to method comparison. The implementation also uses the pooled MLP for the cheap action. Restore the scratch CNN, align the split roles and replace the machine-specific image path before comparing the router with the classifiers. The current holdout results are excluded from notebook 06.
+Notebook 04 replaces the exploratory MLP and reversed split roles with the planned scratch CNN and ResNet-18. The corrected comparison uses all 473 holdout images for training and threshold selection, then 710 validation images per seed. The policy observes only CNN confidence. All choices remain provisional until the final freeze.
+
+Using the seed-specific measured MSI model medians as fixed training charges, the confidence threshold was 0.91. The learned policy sent every input to ResNet-18 and paid for both networks. Its mean reward was 0.3749 compared with 0.3849 for direct ResNet-18. The threshold rule called ResNet-18 on 98.08% of inputs and earned 0.3754. Both triggered the 95% action concentration warning. Always-CNN earned −0.3579, always-review earned −0.2500 and the label-aware oracle reached 0.8164. The oracle is an optimistic bound.
+
+Section 5.3 measures actual CPU paths separately. Use `results/decision_layer/validation_v2/measured_costs.csv` for per-seed end-to-end latency and reward, and `per_seed.csv` for the fixed-cost comparison. Both model calls are charged when the router escalates. See the notebook for the process-memory measurement limits.
 
 ## Compression and cost
 
@@ -476,9 +480,9 @@ Distribute the same frozen manifest and metadata to teammates outside Git and ve
 1. On a new preparation machine, run [notebook 00](notebooks/00_data_preparation.ipynb) top to bottom with CUDA available. It records the archive checksum, creates audit evidence, runs or verifies cached pilots, exports the handoff and adds observed evidence to the brief. The reviewed run is already complete.
 2. Receive the existing frozen handoff and raw dataset. The common `src/experiment_data.py` setup pins the reviewed manifest, full-precision normalization and recorded archive identity, and creates deterministic datasets/loaders. For an input-only check in notebook 01, run through Section 4.1. Notebook 01's complete Run All also performs training and exports; the other owner notebooks retain their documented method status. See [the team quickstart](docs/team_notebook_quickstart.md).
 3. Run the complete [notebook 01](notebooks/01_foundations.ipynb) on the frozen handoff. It uses the now-frozen foundations protocol: two LR trials per architecture, ten epochs, batch 64 and seeds 0/1/2. The selected two seed-0 trials are reused, so tuning plus comparison/ablation requires 11 unique fits. The real-data run and export review are complete for the study above. On the original environment, intact matching runs are verified and reused. Missing or changed artifacts stop for inspection.
-4. For notebook 06, keep the committed prediction exports from 01, 02, 03 and 05. Obtain the six original `best.pt` files listed for `scratch_cnn` and `full_depth_dependent` in the [trust registry](results/trust/study_018c41c15ce356ff/registry.csv). Keep their relative paths. The registry also lists models whose predictions suffice for the clean audit.
-5. Restart the kernel and run [notebook 06](notebooks/06_trust.ipynb) from the top to reproduce the analysis. Section 4 checks inputs and checkpoint hashes. Section 5.6 records the actual CPU. Section 6 writes a new study for each timed run. Preserve the reviewed study when rerunning.
-6. Resolve the decision-layer issues and complete the reference measurements. Integrate the approved choices in the [master notebook](notebooks/final_project.ipynb). Freeze the registry before a single logged test campaign. Keep test access disabled throughout development.
+4. For notebooks 04 and 06, keep the committed prediction exports from 01, 02, 03 and 05. Obtain the six original `best.pt` files listed for `scratch_cnn` and `full_depth_dependent` in the [trust registry](results/trust/study_018c41c15ce356ff/registry.csv). Keep their relative paths. The registry also lists models whose predictions suffice for the clean audit.
+5. Run notebook 04 with the committed MSI timing study from notebook 06 and the six original checkpoints. No root-level predictions ZIP is needed. Restart the kernel and run [notebook 06](notebooks/06_trust.ipynb) from the top to reproduce the analysis. Section 4 checks inputs and checkpoint hashes. Section 5.6 records the actual CPU. Section 6 writes a new study for each timed run. Preserve the reviewed study when rerunning.
+6. Review the decision-layer results and complete the reference measurements. Integrate the approved choices in the [master notebook](notebooks/final_project.ipynb). Freeze the registry before a single logged test campaign. Keep test access disabled throughout development.
 
 See [the preparation guide](docs/preparation_handoff.md) for implementation rationale and reproduction details.
 
@@ -492,7 +496,7 @@ python -m unittest discover -s tests -p "test_*.py" -v
 python tests/test_utils.py
 ```
 
-The eight trust tests cover alignment, holdout calibration, decision weighting, slice denominators, seed handling, bounded perturbations, model preservation during randomization and budget eligibility. The full integration check for all six notebooks currently stops at notebook 04's local image path. Resolve it before the final clean-clone rehearsal.
+The eight trust tests cover alignment, holdout calibration, decision weighting, slice denominators, seed handling, bounded perturbations, model preservation during randomization and budget eligibility. The decision-layer checks cover the fixed reward, split roles, inference charges, deferrals and oracle bound.
 
 The trust export review verified 45 artifact checksums and matched the 18 CSV/JSON pairs. Independent calculations checked holdout temperature fits, validation calibration, 87 metric records and 2,349 material-by-slice records against the prediction files. The MSI run provides the checkpoint replay and timing measurements.
 
@@ -525,6 +529,7 @@ The [foundations run guide](docs/foundations_run_guide.md) and [foundations revi
 | `src/evaluation.py` | Slice/material metrics, Wilson intervals, FPR and deferral-aware recall |
 | `src/adaptation*.py` | ResNet-18 variants, training, checkpoint loading and plots |
 | `src/generated_data*.py` | Conditional generation, quality checks and downstream comparisons |
+| `src/decision_layer.py` and `src/decision_timing.py` | Holdout fitting, validation comparison and timed CPU decisions |
 | `src/trust_inputs.py` | Prediction identity, run registries and checkpoint checks |
 | `src/trust.py` | Temperature fitting, decisions, material metrics and paired changes |
 | `src/trust_images.py` | Pixel checks, replay, shifts, saliency and CPU timing |
@@ -548,7 +553,7 @@ Shared Python style uses single quotes, spaces around assignments/defaults/keywo
 
 ## Remaining milestones
 
-- Correct notebook 04 and verify its inputs, outputs and shared setup on another machine.
+- Verify decision-layer timing and shared setup on the reference machine.
 - Measure the shortlisted endpoints on the reference laptop and review combined router costs.
 - Reconcile shared documentation and remove redundant handoffs after checking consumers.
 

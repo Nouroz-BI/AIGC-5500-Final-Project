@@ -1,0 +1,1517 @@
+[
+  {
+    "seed": 0,
+    "threshold": 0.0,
+    "mean_reward": -0.1926206818181819
+  },
+  {
+    "seed": 0,
+    "threshold": 0.01,
+    "mean_reward": -0.1926206818181819
+  },
+  {
+    "seed": 0,
+    "threshold": 0.02,
+    "mean_reward": -0.1926206818181819
+  },
+  {
+    "seed": 0,
+    "threshold": 0.03,
+    "mean_reward": -0.1926206818181819
+  },
+  {
+    "seed": 0,
+    "threshold": 0.04,
+    "mean_reward": -0.1926206818181819
+  },
+  {
+    "seed": 0,
+    "threshold": 0.05,
+    "mean_reward": -0.1926206818181819
+  },
+  {
+    "seed": 0,
+    "threshold": 0.06,
+    "mean_reward": -0.1926206818181819
+  },
+  {
+    "seed": 0,
+    "threshold": 0.07,
+    "mean_reward": -0.1926206818181819
+  },
+  {
+    "seed": 0,
+    "threshold": 0.08,
+    "mean_reward": -0.1926206818181819
+  },
+  {
+    "seed": 0,
+    "threshold": 0.09,
+    "mean_reward": -0.1926206818181819
+  },
+  {
+    "seed": 0,
+    "threshold": 0.1,
+    "mean_reward": -0.1926206818181819
+  },
+  {
+    "seed": 0,
+    "threshold": 0.11,
+    "mean_reward": -0.1926206818181819
+  },
+  {
+    "seed": 0,
+    "threshold": 0.12,
+    "mean_reward": -0.1926206818181819
+  },
+  {
+    "seed": 0,
+    "threshold": 0.13,
+    "mean_reward": -0.1926206818181819
+  },
+  {
+    "seed": 0,
+    "threshold": 0.14,
+    "mean_reward": -0.1926206818181819
+  },
+  {
+    "seed": 0,
+    "threshold": 0.15,
+    "mean_reward": -0.1926206818181819
+  },
+  {
+    "seed": 0,
+    "threshold": 0.16,
+    "mean_reward": -0.1926206818181819
+  },
+  {
+    "seed": 0,
+    "threshold": 0.17,
+    "mean_reward": -0.1926206818181819
+  },
+  {
+    "seed": 0,
+    "threshold": 0.18,
+    "mean_reward": -0.1926206818181819
+  },
+  {
+    "seed": 0,
+    "threshold": 0.19,
+    "mean_reward": -0.1926206818181819
+  },
+  {
+    "seed": 0,
+    "threshold": 0.2,
+    "mean_reward": -0.1926206818181819
+  },
+  {
+    "seed": 0,
+    "threshold": 0.21,
+    "mean_reward": -0.19902074651162802
+  },
+  {
+    "seed": 0,
+    "threshold": 0.22,
+    "mean_reward": -0.18228013720930245
+  },
+  {
+    "seed": 0,
+    "threshold": 0.23,
+    "mean_reward": -0.16971028773784366
+  },
+  {
+    "seed": 0,
+    "threshold": 0.24,
+    "mean_reward": -0.16354050295983097
+  },
+  {
+    "seed": 0,
+    "threshold": 0.25,
+    "mean_reward": -0.1595424530655392
+  },
+  {
+    "seed": 0,
+    "threshold": 0.26,
+    "mean_reward": -0.15977273298097264
+  },
+  {
+    "seed": 0,
+    "threshold": 0.27,
+    "mean_reward": -0.1665182175475688
+  },
+  {
+    "seed": 0,
+    "threshold": 0.28,
+    "mean_reward": -0.16052114270613113
+  },
+  {
+    "seed": 0,
+    "threshold": 0.29,
+    "mean_reward": -0.13755317864693453
+  },
+  {
+    "seed": 0,
+    "threshold": 0.3,
+    "mean_reward": -0.10424466997885844
+  },
+  {
+    "seed": 0,
+    "threshold": 0.31,
+    "mean_reward": -0.08562017568710367
+  },
+  {
+    "seed": 0,
+    "threshold": 0.32,
+    "mean_reward": -0.037857932558139594
+  },
+  {
+    "seed": 0,
+    "threshold": 0.33,
+    "mean_reward": -0.025748642917547627
+  },
+  {
+    "seed": 0,
+    "threshold": 0.34,
+    "mean_reward": 0.01801555031712468
+  },
+  {
+    "seed": 0,
+    "threshold": 0.35000000000000003,
+    "mean_reward": 0.053323083932346665
+  },
+  {
+    "seed": 0,
+    "threshold": 0.36,
+    "mean_reward": 0.07165972832980967
+  },
+  {
+    "seed": 0,
+    "threshold": 0.37,
+    "mean_reward": 0.06708597864693441
+  },
+  {
+    "seed": 0,
+    "threshold": 0.38,
+    "mean_reward": 0.08559533298097245
+  },
+  {
+    "seed": 0,
+    "threshold": 0.39,
+    "mean_reward": 0.10239351226215641
+  },
+  {
+    "seed": 0,
+    "threshold": 0.4,
+    "mean_reward": 0.10844815708245237
+  },
+  {
+    "seed": 0,
+    "threshold": 0.41000000000000003,
+    "mean_reward": 0.12044230676532765
+  },
+  {
+    "seed": 0,
+    "threshold": 0.42,
+    "mean_reward": 0.126554521564482
+  },
+  {
+    "seed": 0,
+    "threshold": 0.43,
+    "mean_reward": 0.11975146701902745
+  },
+  {
+    "seed": 0,
+    "threshold": 0.44,
+    "mean_reward": 0.16163177526427056
+  },
+  {
+    "seed": 0,
+    "threshold": 0.45,
+    "mean_reward": 0.16545711522198728
+  },
+  {
+    "seed": 0,
+    "threshold": 0.46,
+    "mean_reward": 0.1900786843551797
+  },
+  {
+    "seed": 0,
+    "threshold": 0.47000000000000003,
+    "mean_reward": 0.196190899154334
+  },
+  {
+    "seed": 0,
+    "threshold": 0.48,
+    "mean_reward": 0.21464268350951368
+  },
+  {
+    "seed": 0,
+    "threshold": 0.49,
+    "mean_reward": 0.22052461839323462
+  },
+  {
+    "seed": 0,
+    "threshold": 0.5,
+    "mean_reward": 0.21389427378435516
+  },
+  {
+    "seed": 0,
+    "threshold": 0.51,
+    "mean_reward": 0.21331857399577167
+  },
+  {
+    "seed": 0,
+    "threshold": 0.52,
+    "mean_reward": 0.2000003147991543
+  },
+  {
+    "seed": 0,
+    "threshold": 0.53,
+    "mean_reward": 0.2059398196617336
+  },
+  {
+    "seed": 0,
+    "threshold": 0.54,
+    "mean_reward": 0.20570953974630019
+  },
+  {
+    "seed": 0,
+    "threshold": 0.55,
+    "mean_reward": 0.2161652243128964
+  },
+  {
+    "seed": 0,
+    "threshold": 0.56,
+    "mean_reward": 0.22850479386892175
+  },
+  {
+    "seed": 0,
+    "threshold": 0.5700000000000001,
+    "mean_reward": 0.25746983276955604
+  },
+  {
+    "seed": 0,
+    "threshold": 0.58,
+    "mean_reward": 0.2573546928118393
+  },
+  {
+    "seed": 0,
+    "threshold": 0.59,
+    "mean_reward": 0.25683656300211416
+  },
+  {
+    "seed": 0,
+    "threshold": 0.6,
+    "mean_reward": 0.2629487778012685
+  },
+  {
+    "seed": 0,
+    "threshold": 0.61,
+    "mean_reward": 0.2690609926004228
+  },
+  {
+    "seed": 0,
+    "threshold": 0.62,
+    "mean_reward": 0.2751732073995771
+  },
+  {
+    "seed": 0,
+    "threshold": 0.63,
+    "mean_reward": 0.29374013171247354
+  },
+  {
+    "seed": 0,
+    "threshold": 0.64,
+    "mean_reward": 0.303735256448203
+  },
+  {
+    "seed": 0,
+    "threshold": 0.65,
+    "mean_reward": 0.3098474712473573
+  },
+  {
+    "seed": 0,
+    "threshold": 0.66,
+    "mean_reward": 0.30967476131078225
+  },
+  {
+    "seed": 0,
+    "threshold": 0.67,
+    "mean_reward": 0.3154991262156448
+  },
+  {
+    "seed": 0,
+    "threshold": 0.68,
+    "mean_reward": 0.32772355581395346
+  },
+  {
+    "seed": 0,
+    "threshold": 0.6900000000000001,
+    "mean_reward": 0.3273781359408034
+  },
+  {
+    "seed": 0,
+    "threshold": 0.7000000000000001,
+    "mean_reward": 0.3206326513742072
+  },
+  {
+    "seed": 0,
+    "threshold": 0.71,
+    "mean_reward": 0.3263418763213531
+  },
+  {
+    "seed": 0,
+    "threshold": 0.72,
+    "mean_reward": 0.32611159640591975
+  },
+  {
+    "seed": 0,
+    "threshold": 0.73,
+    "mean_reward": 0.33839359598308666
+  },
+  {
+    "seed": 0,
+    "threshold": 0.74,
+    "mean_reward": 0.3381633160676533
+  },
+  {
+    "seed": 0,
+    "threshold": 0.75,
+    "mean_reward": 0.33764518625792816
+  },
+  {
+    "seed": 0,
+    "threshold": 0.76,
+    "mean_reward": 0.33741490634249477
+  },
+  {
+    "seed": 0,
+    "threshold": 0.77,
+    "mean_reward": 0.33729976638477804
+  },
+  {
+    "seed": 0,
+    "threshold": 0.78,
+    "mean_reward": 0.33666649661733616
+  },
+  {
+    "seed": 0,
+    "threshold": 0.79,
+    "mean_reward": 0.3364362167019028
+  },
+  {
+    "seed": 0,
+    "threshold": 0.8,
+    "mean_reward": 0.3359180868921776
+  },
+  {
+    "seed": 0,
+    "threshold": 0.81,
+    "mean_reward": 0.3354575270613109
+  },
+  {
+    "seed": 0,
+    "threshold": 0.8200000000000001,
+    "mean_reward": 0.33539995708245246
+  },
+  {
+    "seed": 0,
+    "threshold": 0.8300000000000001,
+    "mean_reward": 0.33522724714587737
+  },
+  {
+    "seed": 0,
+    "threshold": 0.84,
+    "mean_reward": 0.334824257293869
+  },
+  {
+    "seed": 0,
+    "threshold": 0.85,
+    "mean_reward": 0.3344788374207189
+  },
+  {
+    "seed": 0,
+    "threshold": 0.86,
+    "mean_reward": 0.3341909875264271
+  },
+  {
+    "seed": 0,
+    "threshold": 0.87,
+    "mean_reward": 0.3340182775898521
+  },
+  {
+    "seed": 0,
+    "threshold": 0.88,
+    "mean_reward": 0.3336728577167019
+  },
+  {
+    "seed": 0,
+    "threshold": 0.89,
+    "mean_reward": 0.3335001477801269
+  },
+  {
+    "seed": 0,
+    "threshold": 0.9,
+    "mean_reward": 0.34372555243128966
+  },
+  {
+    "seed": 0,
+    "threshold": 0.91,
+    "mean_reward": 0.34366798245243135
+  },
+  {
+    "seed": 0,
+    "threshold": 0.92,
+    "mean_reward": 0.3434952725158563
+  },
+  {
+    "seed": 0,
+    "threshold": 0.93,
+    "mean_reward": 0.34332256257928123
+  },
+  {
+    "seed": 0,
+    "threshold": 0.9400000000000001,
+    "mean_reward": 0.3431498526427062
+  },
+  {
+    "seed": 0,
+    "threshold": 0.9500000000000001,
+    "mean_reward": 0.34280443276955613
+  },
+  {
+    "seed": 0,
+    "threshold": 0.96,
+    "mean_reward": 0.3426892928118394
+  },
+  {
+    "seed": 0,
+    "threshold": 0.97,
+    "mean_reward": 0.3425741528541227
+  },
+  {
+    "seed": 0,
+    "threshold": 0.98,
+    "mean_reward": 0.3425741528541227
+  },
+  {
+    "seed": 0,
+    "threshold": 0.99,
+    "mean_reward": 0.3425165828752643
+  },
+  {
+    "seed": 0,
+    "threshold": 1.0,
+    "mean_reward": 0.3425165828752643
+  },
+  {
+    "seed": 1,
+    "threshold": 0.0,
+    "mean_reward": -0.23368797991543352
+  },
+  {
+    "seed": 1,
+    "threshold": 0.01,
+    "mean_reward": -0.23368797991543352
+  },
+  {
+    "seed": 1,
+    "threshold": 0.02,
+    "mean_reward": -0.23368797991543352
+  },
+  {
+    "seed": 1,
+    "threshold": 0.03,
+    "mean_reward": -0.23368797991543352
+  },
+  {
+    "seed": 1,
+    "threshold": 0.04,
+    "mean_reward": -0.23368797991543352
+  },
+  {
+    "seed": 1,
+    "threshold": 0.05,
+    "mean_reward": -0.23368797991543352
+  },
+  {
+    "seed": 1,
+    "threshold": 0.06,
+    "mean_reward": -0.23368797991543352
+  },
+  {
+    "seed": 1,
+    "threshold": 0.07,
+    "mean_reward": -0.23368797991543352
+  },
+  {
+    "seed": 1,
+    "threshold": 0.08,
+    "mean_reward": -0.23368797991543352
+  },
+  {
+    "seed": 1,
+    "threshold": 0.09,
+    "mean_reward": -0.23368797991543352
+  },
+  {
+    "seed": 1,
+    "threshold": 0.1,
+    "mean_reward": -0.23368797991543352
+  },
+  {
+    "seed": 1,
+    "threshold": 0.11,
+    "mean_reward": -0.23368797991543352
+  },
+  {
+    "seed": 1,
+    "threshold": 0.12,
+    "mean_reward": -0.23368797991543352
+  },
+  {
+    "seed": 1,
+    "threshold": 0.13,
+    "mean_reward": -0.23368797991543352
+  },
+  {
+    "seed": 1,
+    "threshold": 0.14,
+    "mean_reward": -0.23368797991543352
+  },
+  {
+    "seed": 1,
+    "threshold": 0.15,
+    "mean_reward": -0.23368797991543352
+  },
+  {
+    "seed": 1,
+    "threshold": 0.16,
+    "mean_reward": -0.23368797991543352
+  },
+  {
+    "seed": 1,
+    "threshold": 0.17,
+    "mean_reward": -0.23368797991543352
+  },
+  {
+    "seed": 1,
+    "threshold": 0.18,
+    "mean_reward": -0.22741048308668088
+  },
+  {
+    "seed": 1,
+    "threshold": 0.19,
+    "mean_reward": -0.22741048308668088
+  },
+  {
+    "seed": 1,
+    "threshold": 0.2,
+    "mean_reward": -0.22741048308668088
+  },
+  {
+    "seed": 1,
+    "threshold": 0.21,
+    "mean_reward": -0.21485548942917557
+  },
+  {
+    "seed": 1,
+    "threshold": 0.22,
+    "mean_reward": -0.19807216596194513
+  },
+  {
+    "seed": 1,
+    "threshold": 0.23,
+    "mean_reward": -0.18795632663847792
+  },
+  {
+    "seed": 1,
+    "threshold": 0.24,
+    "mean_reward": -0.18187382346723055
+  },
+  {
+    "seed": 1,
+    "threshold": 0.25,
+    "mean_reward": -0.1527305000000001
+  },
+  {
+    "seed": 1,
+    "threshold": 0.26,
+    "mean_reward": -0.13402800528541234
+  },
+  {
+    "seed": 1,
+    "threshold": 0.27,
+    "mean_reward": -0.12378217019027495
+  },
+  {
+    "seed": 1,
+    "threshold": 0.28,
+    "mean_reward": -0.10111133720930242
+  },
+  {
+    "seed": 1,
+    "threshold": 0.29,
+    "mean_reward": -0.09515882980972526
+  },
+  {
+    "seed": 1,
+    "threshold": 0.3,
+    "mean_reward": -0.0577538403805498
+  },
+  {
+    "seed": 1,
+    "threshold": 0.31,
+    "mean_reward": -0.05180133298097262
+  },
+  {
+    "seed": 1,
+    "threshold": 0.32,
+    "mean_reward": -0.016510508456659717
+  },
+  {
+    "seed": 1,
+    "threshold": 0.33,
+    "mean_reward": 0.02505781289640584
+  },
+  {
+    "seed": 1,
+    "threshold": 0.34,
+    "mean_reward": 0.04772864587737837
+  },
+  {
+    "seed": 1,
+    "threshold": 0.35000000000000003,
+    "mean_reward": 0.08526363107822403
+  },
+  {
+    "seed": 1,
+    "threshold": 0.36,
+    "mean_reward": 0.11427695877378431
+  },
+  {
+    "seed": 1,
+    "threshold": 0.37,
+    "mean_reward": 0.11977448097251579
+  },
+  {
+    "seed": 1,
+    "threshold": 0.38,
+    "mean_reward": 0.11931949577167011
+  },
+  {
+    "seed": 1,
+    "threshold": 0.39,
+    "mean_reward": 0.13538784249471456
+  },
+  {
+    "seed": 1,
+    "threshold": 0.4,
+    "mean_reward": 0.16440117019027478
+  },
+  {
+    "seed": 1,
+    "threshold": 0.41000000000000003,
+    "mean_reward": 0.18713700105708242
+  },
+  {
+    "seed": 1,
+    "threshold": 0.42,
+    "mean_reward": 0.19289451479915426
+  },
+  {
+    "seed": 1,
+    "threshold": 0.43,
+    "mean_reward": 0.21774451057082447
+  },
+  {
+    "seed": 1,
+    "threshold": 0.44,
+    "mean_reward": 0.25079117441860466
+  },
+  {
+    "seed": 1,
+    "threshold": 0.45,
+    "mean_reward": 0.2442536860465116
+  },
+  {
+    "seed": 1,
+    "threshold": 0.46,
+    "mean_reward": 0.23957037103594075
+  },
+  {
+    "seed": 1,
+    "threshold": 0.47000000000000003,
+    "mean_reward": 0.2391153858350951
+  },
+  {
+    "seed": 1,
+    "threshold": 0.48,
+    "mean_reward": 0.25128039217758985
+  },
+  {
+    "seed": 1,
+    "threshold": 0.49,
+    "mean_reward": 0.26364039217758983
+  },
+  {
+    "seed": 1,
+    "threshold": 0.5,
+    "mean_reward": 0.2697228953488372
+  },
+  {
+    "seed": 1,
+    "threshold": 0.51,
+    "mean_reward": 0.2692029122621564
+  },
+  {
+    "seed": 1,
+    "threshold": 0.52,
+    "mean_reward": 0.2791237579281184
+  },
+  {
+    "seed": 1,
+    "threshold": 0.53,
+    "mean_reward": 0.28507626532769553
+  },
+  {
+    "seed": 1,
+    "threshold": 0.54,
+    "mean_reward": 0.30979626532769555
+  },
+  {
+    "seed": 1,
+    "threshold": 0.55,
+    "mean_reward": 0.31555377906976745
+  },
+  {
+    "seed": 1,
+    "threshold": 0.56,
+    "mean_reward": 0.32778378329809726
+  },
+  {
+    "seed": 1,
+    "threshold": 0.5700000000000001,
+    "mean_reward": 0.34437211310782245
+  },
+  {
+    "seed": 1,
+    "threshold": 0.58,
+    "mean_reward": 0.35051961416490485
+  },
+  {
+    "seed": 1,
+    "threshold": 0.59,
+    "mean_reward": 0.356472121564482
+  },
+  {
+    "seed": 1,
+    "threshold": 0.6,
+    "mean_reward": 0.3625546247357294
+  },
+  {
+    "seed": 1,
+    "threshold": 0.61,
+    "mean_reward": 0.3558221427061311
+  },
+  {
+    "seed": 1,
+    "threshold": 0.62,
+    "mean_reward": 0.3555621511627907
+  },
+  {
+    "seed": 1,
+    "threshold": 0.63,
+    "mean_reward": 0.3614496606765328
+  },
+  {
+    "seed": 1,
+    "threshold": 0.64,
+    "mean_reward": 0.3675971617336153
+  },
+  {
+    "seed": 1,
+    "threshold": 0.65,
+    "mean_reward": 0.37328967758985204
+  },
+  {
+    "seed": 1,
+    "threshold": 0.66,
+    "mean_reward": 0.36649219767441865
+  },
+  {
+    "seed": 1,
+    "threshold": 0.67,
+    "mean_reward": 0.3727046966173362
+  },
+  {
+    "seed": 1,
+    "threshold": 0.68,
+    "mean_reward": 0.37852720824524316
+  },
+  {
+    "seed": 1,
+    "threshold": 0.6900000000000001,
+    "mean_reward": 0.37166473044397463
+  },
+  {
+    "seed": 1,
+    "threshold": 0.7000000000000001,
+    "mean_reward": 0.3776822357293869
+  },
+  {
+    "seed": 1,
+    "threshold": 0.71,
+    "mean_reward": 0.37735724630021145
+  },
+  {
+    "seed": 1,
+    "threshold": 0.72,
+    "mean_reward": 0.3769672589852009
+  },
+  {
+    "seed": 1,
+    "threshold": 0.73,
+    "mean_reward": 0.3764472758985202
+  },
+  {
+    "seed": 1,
+    "threshold": 0.74,
+    "mean_reward": 0.3761872843551798
+  },
+  {
+    "seed": 1,
+    "threshold": 0.75,
+    "mean_reward": 0.37586229492600426
+  },
+  {
+    "seed": 1,
+    "threshold": 0.76,
+    "mean_reward": 0.3753423118393235
+  },
+  {
+    "seed": 1,
+    "threshold": 0.77,
+    "mean_reward": 0.3748223287526427
+  },
+  {
+    "seed": 1,
+    "threshold": 0.78,
+    "mean_reward": 0.3745623372093024
+  },
+  {
+    "seed": 1,
+    "threshold": 0.79,
+    "mean_reward": 0.37436734355179707
+  },
+  {
+    "seed": 1,
+    "threshold": 0.8,
+    "mean_reward": 0.3739773562367865
+  },
+  {
+    "seed": 1,
+    "threshold": 0.81,
+    "mean_reward": 0.3737173646934462
+  },
+  {
+    "seed": 1,
+    "threshold": 0.8200000000000001,
+    "mean_reward": 0.37358736892177596
+  },
+  {
+    "seed": 1,
+    "threshold": 0.8300000000000001,
+    "mean_reward": 0.37339237526427066
+  },
+  {
+    "seed": 1,
+    "threshold": 0.84,
+    "mean_reward": 0.3728073942917548
+  },
+  {
+    "seed": 1,
+    "threshold": 0.85,
+    "mean_reward": 0.37241740697674425
+  },
+  {
+    "seed": 1,
+    "threshold": 0.86,
+    "mean_reward": 0.372222413319239
+  },
+  {
+    "seed": 1,
+    "threshold": 0.87,
+    "mean_reward": 0.3718324260042284
+  },
+  {
+    "seed": 1,
+    "threshold": 0.88,
+    "mean_reward": 0.37124744503171253
+  },
+  {
+    "seed": 1,
+    "threshold": 0.89,
+    "mean_reward": 0.3711824471458774
+  },
+  {
+    "seed": 1,
+    "threshold": 0.9,
+    "mean_reward": 0.370857457716702
+  },
+  {
+    "seed": 1,
+    "threshold": 0.91,
+    "mean_reward": 0.3812332885835095
+  },
+  {
+    "seed": 1,
+    "threshold": 0.92,
+    "mean_reward": 0.38110329281183936
+  },
+  {
+    "seed": 1,
+    "threshold": 0.93,
+    "mean_reward": 0.38084330126849897
+  },
+  {
+    "seed": 1,
+    "threshold": 0.9400000000000001,
+    "mean_reward": 0.3807133054968288
+  },
+  {
+    "seed": 1,
+    "threshold": 0.9500000000000001,
+    "mean_reward": 0.38045331395348847
+  },
+  {
+    "seed": 1,
+    "threshold": 0.96,
+    "mean_reward": 0.3803883160676533
+  },
+  {
+    "seed": 1,
+    "threshold": 0.97,
+    "mean_reward": 0.3803883160676533
+  },
+  {
+    "seed": 1,
+    "threshold": 0.98,
+    "mean_reward": 0.3803883160676533
+  },
+  {
+    "seed": 1,
+    "threshold": 0.99,
+    "mean_reward": 0.3803883160676533
+  },
+  {
+    "seed": 1,
+    "threshold": 1.0,
+    "mean_reward": 0.3803883160676533
+  },
+  {
+    "seed": 2,
+    "threshold": 0.0,
+    "mean_reward": -0.25494902896405935
+  },
+  {
+    "seed": 2,
+    "threshold": 0.01,
+    "mean_reward": -0.25494902896405935
+  },
+  {
+    "seed": 2,
+    "threshold": 0.02,
+    "mean_reward": -0.25494902896405935
+  },
+  {
+    "seed": 2,
+    "threshold": 0.03,
+    "mean_reward": -0.25494902896405935
+  },
+  {
+    "seed": 2,
+    "threshold": 0.04,
+    "mean_reward": -0.25494902896405935
+  },
+  {
+    "seed": 2,
+    "threshold": 0.05,
+    "mean_reward": -0.25494902896405935
+  },
+  {
+    "seed": 2,
+    "threshold": 0.06,
+    "mean_reward": -0.25494902896405935
+  },
+  {
+    "seed": 2,
+    "threshold": 0.07,
+    "mean_reward": -0.25494902896405935
+  },
+  {
+    "seed": 2,
+    "threshold": 0.08,
+    "mean_reward": -0.25494902896405935
+  },
+  {
+    "seed": 2,
+    "threshold": 0.09,
+    "mean_reward": -0.25494902896405935
+  },
+  {
+    "seed": 2,
+    "threshold": 0.1,
+    "mean_reward": -0.25494902896405935
+  },
+  {
+    "seed": 2,
+    "threshold": 0.11,
+    "mean_reward": -0.25494902896405935
+  },
+  {
+    "seed": 2,
+    "threshold": 0.12,
+    "mean_reward": -0.25494902896405935
+  },
+  {
+    "seed": 2,
+    "threshold": 0.13,
+    "mean_reward": -0.25494902896405935
+  },
+  {
+    "seed": 2,
+    "threshold": 0.14,
+    "mean_reward": -0.25494902896405935
+  },
+  {
+    "seed": 2,
+    "threshold": 0.15,
+    "mean_reward": -0.25494902896405935
+  },
+  {
+    "seed": 2,
+    "threshold": 0.16,
+    "mean_reward": -0.25494902896405935
+  },
+  {
+    "seed": 2,
+    "threshold": 0.17,
+    "mean_reward": -0.25494902896405935
+  },
+  {
+    "seed": 2,
+    "threshold": 0.18,
+    "mean_reward": -0.25494902896405935
+  },
+  {
+    "seed": 2,
+    "threshold": 0.19,
+    "mean_reward": -0.2550114507399579
+  },
+  {
+    "seed": 2,
+    "threshold": 0.2,
+    "mean_reward": -0.24450304799154346
+  },
+  {
+    "seed": 2,
+    "threshold": 0.21,
+    "mean_reward": -0.23822297505285425
+  },
+  {
+    "seed": 2,
+    "threshold": 0.22,
+    "mean_reward": -0.21521684820295994
+  },
+  {
+    "seed": 2,
+    "threshold": 0.23,
+    "mean_reward": -0.2152792699788585
+  },
+  {
+    "seed": 2,
+    "threshold": 0.24,
+    "mean_reward": -0.2154041135306555
+  },
+  {
+    "seed": 2,
+    "threshold": 0.25,
+    "mean_reward": -0.21571622241014812
+  },
+  {
+    "seed": 2,
+    "threshold": 0.26,
+    "mean_reward": -0.1863676008456661
+  },
+  {
+    "seed": 2,
+    "threshold": 0.27,
+    "mean_reward": -0.16765222558139548
+  },
+  {
+    "seed": 2,
+    "threshold": 0.28,
+    "mean_reward": -0.11759890739957729
+  },
+  {
+    "seed": 2,
+    "threshold": 0.29,
+    "mean_reward": -0.11163094334038066
+  },
+  {
+    "seed": 2,
+    "threshold": 0.3,
+    "mean_reward": -0.08688518224101491
+  },
+  {
+    "seed": 2,
+    "threshold": 0.31,
+    "mean_reward": -0.07681373192389017
+  },
+  {
+    "seed": 2,
+    "threshold": 0.32,
+    "mean_reward": -0.051880705496828855
+  },
+  {
+    "seed": 2,
+    "threshold": 0.33,
+    "mean_reward": -0.0018273873150106631
+  },
+  {
+    "seed": 2,
+    "threshold": 0.34,
+    "mean_reward": -0.0022019179704017926
+  },
+  {
+    "seed": 2,
+    "threshold": 0.35000000000000003,
+    "mean_reward": 0.016014083086680647
+  },
+  {
+    "seed": 2,
+    "threshold": 0.36,
+    "mean_reward": 0.015265021775898403
+  },
+  {
+    "seed": 2,
+    "threshold": 0.37,
+    "mean_reward": 0.06730766131078213
+  },
+  {
+    "seed": 2,
+    "threshold": 0.38,
+    "mean_reward": 0.07949327653276946
+  },
+  {
+    "seed": 2,
+    "threshold": 0.39,
+    "mean_reward": 0.097958964693446
+  },
+  {
+    "seed": 2,
+    "threshold": 0.4,
+    "mean_reward": 0.09727232515856228
+  },
+  {
+    "seed": 2,
+    "threshold": 0.41000000000000003,
+    "mean_reward": 0.13265133255813946
+  },
+  {
+    "seed": 2,
+    "threshold": 0.42,
+    "mean_reward": 0.16380201014799145
+  },
+  {
+    "seed": 2,
+    "threshold": 0.43,
+    "mean_reward": 0.17586278181818174
+  },
+  {
+    "seed": 2,
+    "threshold": 0.44,
+    "mean_reward": 0.18817324059196608
+  },
+  {
+    "seed": 2,
+    "threshold": 0.45,
+    "mean_reward": 0.19426604820295973
+  },
+  {
+    "seed": 2,
+    "threshold": 0.46,
+    "mean_reward": 0.21671037906976734
+  },
+  {
+    "seed": 2,
+    "threshold": 0.47000000000000003,
+    "mean_reward": 0.23542575433403795
+  },
+  {
+    "seed": 2,
+    "threshold": 0.48,
+    "mean_reward": 0.24767379133192377
+  },
+  {
+    "seed": 2,
+    "threshold": 0.49,
+    "mean_reward": 0.2744712955602536
+  },
+  {
+    "seed": 2,
+    "threshold": 0.5,
+    "mean_reward": 0.2847924329809724
+  },
+  {
+    "seed": 2,
+    "threshold": 0.51,
+    "mean_reward": 0.2907603970401691
+  },
+  {
+    "seed": 2,
+    "threshold": 0.52,
+    "mean_reward": 0.28416821522198726
+  },
+  {
+    "seed": 2,
+    "threshold": 0.53,
+    "mean_reward": 0.2901986010570824
+  },
+  {
+    "seed": 2,
+    "threshold": 0.54,
+    "mean_reward": 0.3152564710359407
+  },
+  {
+    "seed": 2,
+    "threshold": 0.55,
+    "mean_reward": 0.31469467505285403
+  },
+  {
+    "seed": 2,
+    "threshold": 0.56,
+    "mean_reward": 0.3270675556025369
+  },
+  {
+    "seed": 2,
+    "threshold": 0.5700000000000001,
+    "mean_reward": 0.3496991517970401
+  },
+  {
+    "seed": 2,
+    "threshold": 0.58,
+    "mean_reward": 0.3495743082452431
+  },
+  {
+    "seed": 2,
+    "threshold": 0.59,
+    "mean_reward": 0.3556671158562367
+  },
+  {
+    "seed": 2,
+    "threshold": 0.6,
+    "mean_reward": 0.34888766871035937
+  },
+  {
+    "seed": 2,
+    "threshold": 0.61,
+    "mean_reward": 0.3590839625792811
+  },
+  {
+    "seed": 2,
+    "threshold": 0.62,
+    "mean_reward": 0.37126957780126846
+  },
+  {
+    "seed": 2,
+    "threshold": 0.63,
+    "mean_reward": 0.3773623854122621
+  },
+  {
+    "seed": 2,
+    "threshold": 0.64,
+    "mean_reward": 0.3833927712473572
+  },
+  {
+    "seed": 2,
+    "threshold": 0.65,
+    "mean_reward": 0.38942315708245234
+  },
+  {
+    "seed": 2,
+    "threshold": 0.66,
+    "mean_reward": 0.3953911211416489
+  },
+  {
+    "seed": 2,
+    "threshold": 0.67,
+    "mean_reward": 0.40577468033826625
+  },
+  {
+    "seed": 2,
+    "threshold": 0.68,
+    "mean_reward": 0.4053377279069766
+  },
+  {
+    "seed": 2,
+    "threshold": 0.6900000000000001,
+    "mean_reward": 0.3983710154334038
+  },
+  {
+    "seed": 2,
+    "threshold": 0.7000000000000001,
+    "mean_reward": 0.39799648477801264
+  },
+  {
+    "seed": 2,
+    "threshold": 0.71,
+    "mean_reward": 0.40402687061310777
+  },
+  {
+    "seed": 2,
+    "threshold": 0.72,
+    "mean_reward": 0.40993241289640586
+  },
+  {
+    "seed": 2,
+    "threshold": 0.73,
+    "mean_reward": 0.4094330386892177
+  },
+  {
+    "seed": 2,
+    "threshold": 0.74,
+    "mean_reward": 0.40887124270613096
+  },
+  {
+    "seed": 2,
+    "threshold": 0.75,
+    "mean_reward": 0.40855913382663844
+  },
+  {
+    "seed": 2,
+    "threshold": 0.76,
+    "mean_reward": 0.4079349160676532
+  },
+  {
+    "seed": 2,
+    "threshold": 0.77,
+    "mean_reward": 0.40774765073995767
+  },
+  {
+    "seed": 2,
+    "threshold": 0.78,
+    "mean_reward": 0.40743554186046504
+  },
+  {
+    "seed": 2,
+    "threshold": 0.79,
+    "mean_reward": 0.4069985894291754
+  },
+  {
+    "seed": 2,
+    "threshold": 0.8,
+    "mean_reward": 0.4065616369978857
+  },
+  {
+    "seed": 2,
+    "threshold": 0.81,
+    "mean_reward": 0.40624952811839316
+  },
+  {
+    "seed": 2,
+    "threshold": 0.8200000000000001,
+    "mean_reward": 0.4061246845665962
+  },
+  {
+    "seed": 2,
+    "threshold": 0.8300000000000001,
+    "mean_reward": 0.40599984101479913
+  },
+  {
+    "seed": 2,
+    "threshold": 0.84,
+    "mean_reward": 0.40568773213530646
+  },
+  {
+    "seed": 2,
+    "threshold": 0.85,
+    "mean_reward": 0.40531320147991534
+  },
+  {
+    "seed": 2,
+    "threshold": 0.86,
+    "mean_reward": 0.40518835792811825
+  },
+  {
+    "seed": 2,
+    "threshold": 0.87,
+    "mean_reward": 0.4047514054968287
+  },
+  {
+    "seed": 2,
+    "threshold": 0.88,
+    "mean_reward": 0.4044392966173361
+  },
+  {
+    "seed": 2,
+    "threshold": 0.89,
+    "mean_reward": 0.4040023441860464
+  },
+  {
+    "seed": 2,
+    "threshold": 0.9,
+    "mean_reward": 0.40375265708245234
+  },
+  {
+    "seed": 2,
+    "threshold": 0.91,
+    "mean_reward": 0.4035029699788582
+  },
+  {
+    "seed": 2,
+    "threshold": 0.92,
+    "mean_reward": 0.40325328287526413
+  },
+  {
+    "seed": 2,
+    "threshold": 0.93,
+    "mean_reward": 0.40312843932346715
+  },
+  {
+    "seed": 2,
+    "threshold": 0.9400000000000001,
+    "mean_reward": 0.40287875221987307
+  },
+  {
+    "seed": 2,
+    "threshold": 0.9500000000000001,
+    "mean_reward": 0.40275390866807603
+  },
+  {
+    "seed": 2,
+    "threshold": 0.96,
+    "mean_reward": 0.40275390866807603
+  },
+  {
+    "seed": 2,
+    "threshold": 0.97,
+    "mean_reward": 0.4026914868921775
+  },
+  {
+    "seed": 2,
+    "threshold": 0.98,
+    "mean_reward": 0.402629065116279
+  },
+  {
+    "seed": 2,
+    "threshold": 0.99,
+    "mean_reward": 0.402629065116279
+  },
+  {
+    "seed": 2,
+    "threshold": 1.0,
+    "mean_reward": 0.402629065116279
+  }
+]
