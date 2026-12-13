@@ -1,4 +1,4 @@
-# Sort or Escalate
+# Sort or Escalate: Reliable Waste Classification Under a Laptop CPU Budget
 
 **Can a laptop recognize at least 70% of textiles in a nine-material waste stream while staying within a fixed CPU and storage budget?** Team MVPs studied this question for AIGC 5500 at Humber Polytechnic.
 
@@ -76,11 +76,11 @@ The [audit](results/data_audit/) found no exact decoded-pixel duplicates. Six of
 
 | Member | Responsibility |
 |---|---|
-| Daniel Castillo | Shared preparation, training foundations, trust, integration of corrected routing and reference runs, frozen evaluation and reporting |
+| Daniel Castillo | Team leader, shared preparation, training foundations, trust, integration of corrected routing and reference runs, frozen evaluation and reporting |
 | Abhi Patel | Pretrained adaptation, low-rank implementation and random control |
 | Bryan Jacome | Conditional generator, quality checks and augmentation comparison |
 | Nouroz Ali | Decision layer, reward and routing experiments |
-| Eric Ly | Student training, quantization and compression comparison |
+| Eric Ly | Student training, quantization, compression comparison and presentation |
 
 ## Sources and assistance
 
