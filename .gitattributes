@@ -1,0 +1,2 @@
+scripts/reconcile_compression_trust.py -text
+scripts/reference_cpu_benchmark.py -text
