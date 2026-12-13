@@ -1,0 +1,33 @@
+{
+  "source_test_run": "results/final_test/frozen_weighted_d4a13f913378",
+  "freeze_commit": "63ca927dc259ae0e74b13e44dc02bdbbbff173cb",
+  "freeze_sha256": "48a758658006f7320e771c483d6f7ce11593a8b7816831c783ed65093bc7f68d",
+  "source_file_sha256": {
+    "completion.json": "3bb64f12e4b98d39a1957a8e231cbc89de6b18d4ff8926b26b4a6eebb5e27b64",
+    "confusion_matrices.csv": "8a2ba2e51bcc285cbafb5149c4dc44d2906407a64ee38fe4abae9ec8c90ca644",
+    "material_audits.csv": "a0ab5f7c89da3961a19827ab6c4d2b8ff59443fb04e4a369ca1440f01431a56a",
+    "per_seed_metrics.csv": "8ed2f2707dda70d7e35b58a775bdee967513eb168073568a3f1769d6dd286ea4",
+    "protocol.json": "6e3c7f3ec0a10c97b620b8f4e0a088134861414fb510cc0a2171607e685c0ff9",
+    "seed_summary.csv": "48f8a11f976f985cd1c4436287a171d7ae8751d80aab045c3fec30191d53a3c9",
+    "test_predictions.csv": "dddcd74a4ec2e8996b14abfdf081e7834d0e304a45e910c2a3927ac49f76051b"
+  },
+  "prediction_rows_verified": 2160,
+  "unique_test_images": 720,
+  "weighted_decision_mismatches": 0,
+  "per_seed_metrics_verified": 3,
+  "material_audit_rows_verified": 81,
+  "confusion_matrix_cells_verified": 243,
+  "seed_summary_rows_verified": 8,
+  "holdout_validation_id_overlap": 0,
+  "reference_evidence_hashes_verified": 8,
+  "test_recall_target_pass_count": 3,
+  "validation_budget_pass_count": 3,
+  "decision": "Eligible for controlled classroom prototype deployment; not production-ready.",
+  "limitations": [
+    "Raw model binaries, test image pixels and training split manifest were not included in the review ZIP; their verification relies on the reference preflight.",
+    "ECE/NLL describe calibrated probabilities before cost-sensitive decision weighting.",
+    "Timing comes from the reference validation benchmark, not a new test-set latency measurement.",
+    "All point estimates pass 70% recall, but all test Wilson lower bounds are below 70%.",
+    "No particular deployment seed was selected using test performance."
+  ]
+}

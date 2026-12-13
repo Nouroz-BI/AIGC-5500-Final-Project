@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "selection_frozen": true,
+  "test_evaluated": true,
+  "prediction_rows": 2160,
+  "material_audit_rows": 81,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "test_recall_target_pass_count": 3,
+  "no_retraining_or_retuning": true
+}
