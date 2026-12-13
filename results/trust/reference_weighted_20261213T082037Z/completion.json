@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "repeat_rows": 6,
+  "timed_rows": 1800,
+  "warmup_rows": 180,
+  "validation_rows": 2130,
+  "benchmark_parity_mismatches": 0,
+  "validation_budget_pass_count": 3,
+  "test_evaluated": false,
+  "selection_frozen": false,
+  "completion_recovered": true,
+  "recovery_reason": "NumPy int64 JSON serialization error"
+}
