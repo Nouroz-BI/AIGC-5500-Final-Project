@@ -3,7 +3,7 @@
 - **Course:** AIGC 5500 - Advanced Deep Learning
 - **Institution:** Humber College
 - **Team:** MVPs
-- **Data preparation and foundations owner:** Daniel Alejandro Castillo Martin
+- **Data preparation, foundations and trust owner:** Daniel Alejandro Castillo Martin
 
 ## Project overview
 
@@ -13,29 +13,20 @@ The approved scope, budgets and rewards are recorded in [BRIEF.md](BRIEF.md). Th
 
 ## Current progress
 
-**Notebooks 00 and 01 have completed their RealWaste CUDA runs.** Preparation exported the frozen 64 × 64 handoff; foundations completed matched tuning, three-seed comparisons, a paired warm-up ablation and checkpoint/prediction exports. The executed foundations export was reviewed before this results commit. CPU deployment measurements and the final test campaign remain pending.
+**Keep deployment on hold.** The fine-tuned ResNet-18 with a higher decision weight for textiles recovered more textiles on validation. Its recall cleared 70% for each seed. We still need end-to-end timing on the specified laptop, a corrected router comparison and one final test campaign after the team freezes its choices.
 
-**Notebook 03 has completed its RealWaste CPU study.** Three conditional VAE generators, 12 scratch-CNN fits comparing no additions, repeated real textiles and generated textiles, quality and memorization checks, and prediction exports are complete. See [the generated-data results](#completed-generated-data-study).
-
-Notebooks 01–06 now share executable frozen-data imports, deterministic seed/loader setup and image-readiness checks. Each owner can run their notebook to validate the handoff and export a readiness report before implementing their method. See [the team quickstart](docs/team_notebook_quickstart.md).
-
-Notebook 01 implements the pooled MLP baseline, unchanged scratch CNN, matched LR
-search, three-seed comparison, paired warm-up ablation, verified artifact caching,
-holdout/validation prediction exports, figures and a portable model handoff. See
-[the foundations run guide](docs/foundations_run_guide.md) for setup commands and scope.
-
-| Notebook | Responsibility | Current status |
+| Notebook | Work completed | Finding or next step |
 |---|---|---|
-| `00_data_preparation.ipynb` | Inventory, duplicate decisions, partitions, resolution pilots and frozen artifacts | Executed on RealWaste; 64 × 64 selected; handoff validated |
-| `01_foundations.ipynb` | Tuned baseline, scratch CNN and training-recipe ablation | Executed on RealWaste: 11 ten-epoch fits, nine final run records, exports reviewed |
-| `02_adaptation.ipynb` | Pretrained adaptation and random-initialization control | Shared data/seed/readiness setup implemented; adaptation methods pending |
-| `03_generated_data.ipynb` | Conditional VAE and real-repeat/no-addition controls | Executed on RealWaste (CPU): 3 generators, 12 ten-epoch fits, nine final run records, quality and memorization checks |
-| `04_decision_layer.ipynb` | Learned routing, rules and reward/collapse audit | Shared data/seed/readiness setup implemented; policy methods pending |
-| `05_compression_cost.ipynb` | Distillation, quantization and common CPU benchmark | Shared data/seed/readiness setup implemented; method/benchmark work pending |
-| `06_trust.ipynb` | Calibration, robustness, explanations, group audits and recommendation | Shared data/seed/readiness setup implemented; measured analyses pending |
-| `final_project.ipynb` | Required integrated reproduction notebook | Integration scaffold |
+| [00 · Data preparation](notebooks/00_data_preparation.ipynb) | Audited images, compared resolutions and exported the frozen splits | Use the 64 × 64 handoff and training statistics |
+| [01 · Foundations](notebooks/01_foundations.ipynb) | Tuned a pooled MLP and scratch CNN and tested warm-up | All nine comparison runs missed the textile target |
+| [02 · Adaptation](notebooks/02_adaptation.ipynb) | Compared four ResNet-18 training strategies | Full fine-tuning led on validation macro F1 |
+| [03 · Generated data](notebooks/03_generated_data.ipynb) | Compared CVAE samples, real repeats and no additions | Repeating real textiles helped more than generating them |
+| [04 · Decision layer](notebooks/04_decision_layer.ipynb) | Produced exploratory routing results | Correct the split roles, cheap model and local paths before integration |
+| [05 · Compression and cost](notebooks/05_compression_cost.ipynb) | Compared students and INT8 variants on an i7-13700K | Per-channel quantization reduced size and latency but missed recall on one seed |
+| [06 · Trust](notebooks/06_trust.ipynb) | Audited 45 classifier runs and replayed six checkpoints | [Weighted ResNet-18](#trust-and-mitigation) merits timing on the reference laptop |
+| [Master notebook](notebooks/final_project.ipynb) | Integration scaffold | Freeze the candidate registry and log the final test campaign |
 
-These statuses distinguish working shared components from completed experimental sections. Completing preparation does not establish deployment suitability.
+Start with [setup and execution](#setup-and-execution). The [notebook contract](docs/notebook_contract.md) defines shared interfaces. The status table above tracks current progress.
 
 ## Fixed deployment requirements
 
@@ -136,8 +127,7 @@ The pooled MLP uses 16 × 16 adaptive RGB pooling, a 128-unit ReLU hidden layer 
 nine logits: **99,593 parameters**. The original shared scratch CNN uses three
 32/64/128 Conv-BatchNorm-ReLU-pool stages, global pooling, dropout 0.2 and nine logits:
 **94,857 parameters**. Their measured serialized state sizes were 0.400733 MB and
-0.388702 MB. These state-only measurements are supplemental; the deployed bundle
-size and common end-to-end CPU benchmark still require measurement.
+0.388702 MB. Notebook 05 reports separate measurements of exported artifacts and CPU timing. The reference-laptop benchmark remains open.
 
 Both models passed the separate nine-training-image, 200-step correctness check,
 with all examples memorized, finite gradients and updated parameters. This diagnostic
@@ -248,6 +238,19 @@ bytes, complete off-screen table columns or bundle contents. The read-only comma
 in [the precommit review](docs/foundations_precommit_review.md) check saved file hashes.
 No test model performance or CPU-budget compliance is claimed by this milestone.
 
+## Adaptation
+
+[Notebook 02 results](results/adaptation/study_97fb2041c7d85535/metric_summary.csv) cover four ResNet-18 conditions across three seeds. The pretrained models use torchvision’s ImageNet-1K V1 weights. A fixed input transform converts the shared normalized images to the distribution expected by those weights.
+
+| Method | Mean validation macro F1 ± sample SD | Mean textile recall | Trainable parameters |
+|---|---:|---:|---:|
+| Head only | 0.6837 ± 0.0042 | 45.39% | 4,617 |
+| Low-rank adapters | 0.7955 ± 0.0043 | 62.41% | 69,561 |
+| Full fine-tuning with depth-dependent rates | 0.8230 ± 0.0077 | 72.34% | 11,181,129 |
+| Random initialization | 0.6896 ± 0.0162 | 39.72% | 11,181,129 |
+
+Full fine-tuning improved mean macro F1 by 0.1334 over random initialization. Its original decisions identified 31, 35 and 36 of the 47 validation textiles. The first seed missed the target, motivating a separate examination of decision costs in notebook 06.
+
 ## Completed generated-data study
 
 ### Protocol and observed run
@@ -329,11 +332,10 @@ Each training set is used to train the notebook 01 scratch CNN with the same rec
   - Fréchet distance to validation textiles was 38 to 55, against 2.6 to 2.9 for real
     training textiles.
   - k = 3 recall against training textiles was 0.00 to 0.06.
-- **No copying.** 3 of 360 samples fell below the near-copy threshold: the closest any
+- **Nearest-neighbour screen.** Three of 360 samples fell below the near-copy threshold: the closest any
   validation textile comes to a training image. Their nearest training images were Glass
   and Plastic photos, not textiles.
-- **No memorization in reconstruction.** Validation-textile reconstruction error was only
-  about 30% above training-textile error.
+- **Reconstruction gap.** Validation-textile reconstruction error was about 30% above training-textile error. Neither check rules out memorization.
 
 For this component, repeating real textiles is recommended over CVAE samples, as risk 2 of
 the brief anticipated. Even so, it is not a fix for the textile requirement. The
@@ -369,7 +371,13 @@ Measured evidence lives under `results/generated_data/study_493a7b9b36b1754c/`:
 
 The final team freeze and test campaign remain separate from this notebook.
 
-## Completed Compression Cost
+## Decision layer
+
+Notebook 04 currently develops policies on validation and reports results on holdout. The [approved protocol](BRIEF.md) assigns holdout to policy fitting and validation to method comparison. The implementation also uses the pooled MLP for the cheap action. Restore the scratch CNN, align the split roles and replace the machine-specific image path before comparing the router with the classifiers. The current holdout results are excluded from notebook 06.
+
+## Compression and cost
+
+[Notebook 05](results/compression_cost/run_c1483d986a13/summary_mean_sd.csv) reports three-seed means on validation. The latency column averages the three seed medians measured on an Intel Core i7-13700K. Size is the serialized inference state in decimal MB.
 
 | Model | Accuracy | Textile Recall | Size (MB) | Median Latency (ms) |
 |---|---:|---:|---:|---:|
@@ -380,7 +388,53 @@ The final team freeze and test campaign remain separate from this notebook.
 | Static INT8 per-tensor (Quantization) | 80.28% | 68.09% | 11.23 | 2.00 |
 | Static INT8 per-channel (Quantization) | 80.89% | 71.63% | 11.32 | 2.08 |
 
-Distillation was unsuccessful, reducing accuracy and resulting in 0% Textile Trash recall. Dynamic quantization maintained accuracy but provided minimal computational savings. Static per-channel quantization produced the best overall results, reducing model size by approximately 75% and inference time by 66%, with less than a one percentage point drop in accuracy which is why it is recommended.
+The distilled student missed all 47 validation textiles in each seed. Static per-channel INT8 retained most of the teacher's accuracy while reducing serialized state by about 75% and median latency by about 66% on the same desktop. Its textile counts were 31, 35 and 35 out of 47. Only two seeds cleared the recall target. The desktop timings are supplemental.
+
+## Trust and mitigation
+
+The [reviewed run](results/trust/study_018c41c15ce356ff/completion.json) used 473 holdout images for calibration and 710 validation images for evaluation. It combined three foundations conditions, four adaptation conditions, three generated-data conditions and five new compression conditions across seeds 0, 1 and 2. Each of the six replayed checkpoints reproduced all 710 clean predictions. The study used no test predictions.
+
+### Confidence and operator decisions
+
+We fitted one temperature per run by minimizing holdout negative log-likelihood. The ResNet-18's mean validation expected calibration error (ECE, 15 bins) fell from 0.1115 to 0.0395. The scratch CNN's ECE rose from 0.0619 to 0.0633. Positive temperature scaling preserved every original top class.
+
+Correcting a missed textile earns five points under the project reward. Correcting another misclassification earns three. With equal inference costs across labels, the weighted rule multiplies the calibrated textile probability by 5/3 when selecting a class. It leaves the probabilities used for calibration unchanged.
+
+| ResNet-18 decision | Mean macro F1 ± SD | Mean textile recall ± SD | Mean false-positive rate | Seeds at ≥70% recall |
+|---|---:|---:|---:|---:|
+| Original | 0.8230 ± 0.0077 | 72.34% ± 5.63 pp | 1.11% | 2/3 |
+| Weighted | 0.8252 ± 0.0056 | 78.72% ± 3.69 pp | 1.56% | 3/3 |
+
+The table below compares the same images within each seed. The intervals describe uncertainty for one run. Sample SD above measures variation across seeds, in percentage points (pp) for recall.
+
+| Seed | Original hits | Weighted hits | Weighted recall and 95% Wilson interval | False alarms before → after |
+|---|---:|---:|---:|---:|
+| 0 | 31/47 | 36/47 | 76.60% [62.78%, 86.40%] | 5 → 9 of 663 |
+| 1 | 35/47 | 39/47 | 82.98% [69.86%, 91.11%] | 8 → 12 of 663 |
+| 2 | 36/47 | 36/47 | 76.60% [62.78%, 86.40%] | 9 → 10 of 663 |
+
+All three weighted point estimates clear the target, and every lower confidence bound is below 70%. Seed 2 gained no textile hits and produced one more false alarm. On the five low-contrast textiles both rules recovered 3, 4 and 3 respectively. All additional hits came from the other 42 textiles.
+
+### Robustness and explanations
+
+| Weighted ResNet-18 | Mean accuracy | Mean textile recall |
+|---|---:|---:|
+| Clean images | 81.88% | 78.72% |
+| Brightness × 0.60 | 65.92% | 71.63% |
+| Gaussian blur, 7 × 7 kernel, σ = 1.5 px | 63.80% | 68.09% |
+| Gaussian noise, σ = 0.08 on [0, 1] | 42.35% | 25.53% |
+
+Noise caused the largest observed drop at these severities. The four fixed examples per seed also showed that the trained and randomized ResNet-18 saliency maps differed (median spatial correlation 0.025 across 12 comparisons). The original classifier called `Textile Trash_12.jpg` Plastic in every seed. Changing the weights changed the map, but the maps alone cannot identify the cause of that error.
+
+See the [reliability plots](results/trust/study_018c41c15ce356ff/reliability.png), [recall by shift](results/trust/study_018c41c15ce356ff/textile_recall.png), [example saliency maps](results/trust/study_018c41c15ce356ff/saliency_full_depth_dependent_0.png) and [all material and contrast counts](results/trust/study_018c41c15ce356ff/material_audits.csv).
+
+### Deployment decision
+
+**Hold deployment and benchmark the weighted ResNet-18 on the reference laptop.** Its state occupied 44.81 MB. On the MSI i7-12700H, median latency ranged from 13.30 to 13.86 ms and p95 ranged from 17.62 to 23.44 ms across seeds. The [budget table](results/trust/study_018c41c15ce356ff/budget.csv) distinguishes those passing numeric measurements from the missing reference-machine evidence. Each model and rule used one PyTorch CPU thread, batch size one, 30 warm-ups and the same 300 timed validation inputs.
+
+We require all three seeds to pass as a conservative team decision. A router would need separate measurements for the combined system. The validation audit informed model selection and cannot substitute for the final evaluation.
+
+The [study directory](results/trust/study_018c41c15ce356ff/) contains 18 CSV/JSON table pairs, eight figures, the interpretation and a completion record. The readiness status one level above describes the initial data check. The completion record retains the parent commit, dirty working-tree flag, source hashes and hardware recorded at execution. Git preserves the study bytes so the output checksums remain verifiable across platforms.
 
 ## Setup and execution
 
@@ -411,7 +465,9 @@ Keep the downloaded archive at `data/raw/realwaste.zip` and extract the dataset 
 | `results/resolution_pilots/` | Pilot metrics, histories, decision and provenance CSV/JSON; commit these |
 | `*.pt` pilot checkpoints | Retain locally or transfer outside Git; hashes remain in run records |
 | `results/foundations/` | Readiness, study/run records, CSV/JSON tables and figures; commit current evidence |
-| `checkpoints/foundations/` | Best checkpoints and the portable handoff ZIP; ignored and shared outside Git |
+| `checkpoints/foundations/` | Best checkpoints and the portable handoff ZIP, shared outside Git |
+| `checkpoints/adaptation/` | Original ResNet-18 checkpoints, shared outside Git |
+| `results/trust/` | Shared readiness files and a separate directory for each validation study |
 
 Distribute the same frozen manifest and metadata to teammates outside Git and verify the manifest hash above. Each machine also needs the same raw dataset. Committing the repository alone does not distribute ignored data or checkpoints. Retain local pilot checkpoints because cache verification requires their contents and hashes.
 
@@ -420,41 +476,33 @@ Distribute the same frozen manifest and metadata to teammates outside Git and ve
 1. On a new preparation machine, run [notebook 00](notebooks/00_data_preparation.ipynb) top to bottom with CUDA available. It records the archive checksum, creates audit evidence, runs or verifies cached pilots, exports the handoff and adds observed evidence to the brief. The reviewed run is already complete.
 2. Receive the existing frozen handoff and raw dataset. The common `src/experiment_data.py` setup pins the reviewed manifest, full-precision normalization and recorded archive identity, and creates deterministic datasets/loaders. For an input-only check in notebook 01, run through Section 4.1. Notebook 01's complete Run All also performs training and exports; the other owner notebooks retain their documented method status. See [the team quickstart](docs/team_notebook_quickstart.md).
 3. Run the complete [notebook 01](notebooks/01_foundations.ipynb) on the frozen handoff. It uses the now-frozen foundations protocol: two LR trials per architecture, ten epochs, batch 64 and seeds 0/1/2. The selected two seed-0 trials are reused, so tuning plus comparison/ablation requires 11 unique fits. The real-data run and export review are complete for the study above. On the original environment, intact matching runs are verified and reused. Missing or changed artifacts stop for inspection.
-4. Component owners implement notebooks 02–06 and return compatible checkpoints, configurations, histories and aligned holdout/validation predictions. See [the notebook contract](docs/notebook_contract.md) and [the Section 1 plan](docs/section1_plan.md).
-5. Integrate completed components in [the master notebook](notebooks/final_project.ipynb). Freeze all team choices before the single final test campaign. The master must not silently retrain missing checkpoints or repeatedly score test during development.
+4. For notebook 06, keep the committed prediction exports from 01, 02, 03 and 05. Obtain the six original `best.pt` files listed for `scratch_cnn` and `full_depth_dependent` in the [trust registry](results/trust/study_018c41c15ce356ff/registry.csv). Keep their relative paths. The registry also lists models whose predictions suffice for the clean audit.
+5. Restart the kernel and run [notebook 06](notebooks/06_trust.ipynb) from the top to reproduce the analysis. Section 4 checks inputs and checkpoint hashes. Section 5.6 records the actual CPU. Section 6 writes a new study for each timed run. Preserve the reviewed study when rerunning.
+6. Resolve the decision-layer issues and complete the reference measurements. Integrate the approved choices in the [master notebook](notebooks/final_project.ipynb). Freeze the registry before a single logged test campaign. Keep test access disabled throughout development.
 
 See [the preparation guide](docs/preparation_handoff.md) for implementation rationale and reproduction details.
 
 ## Validation
 
-Run the complete unittest suite and the instructor's utility checks:
+From the repository root, run the trust checks first, then the full suite and instructor utilities.
 
 ```powershell
+python -m unittest discover -s tests -p "test_trust.py" -v
 python -m unittest discover -s tests -p "test_*.py" -v
 python tests/test_utils.py
 ```
 
-Local constructed-data verification passes **54 unit tests and four utility checks**. The 14 preparation/pilot tests cover duplicate components and contradictory reviews, count derivation, train-only normalization, both image/model resolutions, freeze loading, invalid metadata, input changes, pilot caching/corruption, the resolution rule and brief-update idempotence. CPU smoke tests explicitly select CPU even when CUDA is available; a regression test simulates that hardware condition.
+The eight trust tests cover alignment, holdout calibration, decision weighting, slice denominators, seed handling, bounded perturbations, model preservation during randomization and budget eligibility. The full integration check for all six notebooks currently stops at notebook 04's local image path. Resolve it before the final clean-clone rehearsal.
 
-Eight shared-starter integration checks cover a different valid freeze, altered normalization, missing inputs, changed sampled raw pixels, seed resets, repeatable train ordering, stable evaluation order and all six notebooks. Their shared code cells were executed in notebook order against the same isolated constructed image fixture on CPU, substituting only the fixture's identity pins and CPU availability. Their manifest, normalization and sampled tensor fingerprints agreed. Tests select cells tagged `shared_setup`, so later owner training cells are outside smoke-test execution. The original starter templates had empty outputs and retain the actual RealWaste identity pins. Notebook 01 now has a completed real-data export; other owners run their own readiness checks locally.
+The trust export review verified 45 artifact checksums and matched the 18 CSV/JSON pairs. Independent calculations checked holdout temperature fits, validation calibration, 87 metric records and 2,349 material-by-slice records against the prediction files. The MSI run provides the checkpoint replay and timing measurements.
 
-Fifteen foundations tests exercise real CPU training on constructed images, all
-four tuning trials and nine final run records, checkpoint/prediction reload, exact
-seed-0 reuse, validation-only selection, paired initialization/order, the fixed
-warm-up ablation, input changes and missing/altered/incomplete caches. The complete
-55-cell foundations notebook is executed twice in order on a constructed CPU
-fixture; its second pass cannot refit comparison models. Shortened epochs and
-diagnostics are explicitly labeled test overrides, not delivered official settings.
-All 40 delivered code cells parse and contain at most one display/show. The completed
-real CUDA export was reviewed separately: all expected fits and final runs are visible,
-and the final interpretation agrees with the observed metrics. Some wide PDF tables
-and code lines are clipped; the executed IPYNB and saved CSV/JSON remain the evidence
-for complete columns and exact values. This review did not independently access the
-Windows checkpoint or raw-image files.
+To verify the saved study without loading checkpoints or training, run this command from the repository root.
 
-All 18 code cells in the reviewed notebook-00 export parse successfully. The export contains no traceback or warning output and reaches the validated frozen handoff and brief update. Observed split totals, audit coverage and promotion-rule flags agree with the displayed outputs. This review used the exported notebook; it did not independently rehash the files on Daniel's laptop.
+```powershell
+python -c "from pathlib import Path; from src.artifacts import verify_record; p = Path('results/trust/study_018c41c15ce356ff'); r = verify_record(p / 'completion.json', p, '018c41c15ce356fffaaeae1ab10fa896643692871e19835fcd03c6af525dd772'); print(len(r['artifact_sha256']), 'verified files')"
+```
 
-Earlier synthetic execution also exercised the preparation notebook twice with explicit CPU-only overrides to check figures, exports and cached reruns. Constructed-input checks, the resolution pilots and the completed foundations comparison serve different purposes; the common CPU benchmark and final team test campaign remain subsequent milestones.
+The [foundations run guide](docs/foundations_run_guide.md) and [foundations review](docs/foundations_precommit_review.md) describe the earlier training and cache checks.
 
 ## Shared implementation and coding conventions
 
@@ -475,6 +523,12 @@ Earlier synthetic execution also exercised the preparation notebook twice with e
 | `src/foundations_plots.py` | Separate figures generated from saved result evidence |
 | `src/resolution_pilots.py` | Matched pilots, verified caching and fixed promotion rule |
 | `src/evaluation.py` | Slice/material metrics, Wilson intervals, FPR and deferral-aware recall |
+| `src/adaptation*.py` | ResNet-18 variants, training, checkpoint loading and plots |
+| `src/generated_data*.py` | Conditional generation, quality checks and downstream comparisons |
+| `src/trust_inputs.py` | Prediction identity, run registries and checkpoint checks |
+| `src/trust.py` | Temperature fitting, decisions, material metrics and paired changes |
+| `src/trust_images.py` | Pixel checks, replay, shifts, saliency and CPU timing |
+| `src/trust_reporting.py` | Figures, measured interpretation and verified export |
 | `src/utils.py` | Instructor helpers with consistent formatting, comments and docstrings |
 
 The instructor's utility behavior and tests are retained. Project partitioning lives in `src/data.py` because class-proportional allocation and a training-only cap require different behavior from the starter split helper. Undefined metric denominators are reported as null.
@@ -494,9 +548,10 @@ Shared Python style uses single quotes, spaces around assignments/defaults/keywo
 
 ## Remaining milestones
 
-- Share the registered foundations and generated-data checkpoint bundles and coordinate downstream controls and prediction interfaces.
-- Complete each owner's method, controls and compatible exports.
-- Complete CPU end-to-end benchmarks, calibration, robustness, explanations, both-group audits and mitigation.
+- Correct notebook 04 and verify its inputs, outputs and shared setup on another machine.
+- Measure the shortlisted endpoints on the reference laptop and review combined router costs.
+- Reconcile shared documentation and remove redundant handoffs after checking consumers.
+
 - Freeze final candidates; run and log the final test campaign; make the ship/do-not-ship decision against unchanged budgets.
 - Finish the model card, integrated master, report, slides, environment lock and clean-clone reproduction rehearsal.
 - Record the required 20–25 minute presentation and add the presenter, actual duration and tested Humber OneDrive view link.
@@ -508,11 +563,14 @@ The full README is updated at completed milestones and before commits to keep im
 - Single, S., Iranmanesh, S., & Raad, R. (2023). *RealWaste*. UCI Machine Learning Repository. https://doi.org/10.24432/C5SS4G.
 - Instructor's Blackboard final-project instructions, starter notebook, utility helpers and tests.
 - Instructor approval and clarifications dated December 4, 2026, preserved in the current brief.
-- Torchvision ResNet-18 with `IMAGENET1K_V1` weights is the approved planned adaptation checkpoint. Preparation pilots use random initialization and no pretrained features.
+- Torchvision ResNet-18 with `IMAGENET1K_V1` weights supplied the pretrained weights for adaptation. Preparation pilots use random initialization and no pretrained features.
 - Module 07 lesson code (conditional VAE, Fréchet distance, k-NN precision/recall and nearest-training distance) was adapted for notebook 03.
 - Kingma, D. P., & Welling, M. (2014). Auto-encoding variational Bayes. *ICLR*.
 - Sohn, K., Lee, H., & Yan, X. (2015). Learning structured output representation using deep conditional generative models. *NeurIPS*.
 - Heusel, M., Ramsauer, H., Unterthiner, T., Nessler, B., & Hochreiter, S. (2017). GANs trained by a two time-scale update rule converge to a local Nash equilibrium. *NeurIPS*.
 - Kynkäänniemi, T., Karras, T., Laine, S., Lehtinen, J., & Aila, T. (2019). Improved precision and recall metric for assessing generative models. *NeurIPS*.
-- OpenAI ChatGPT assisted with planning, preparation code, test cases, shared-data interfaces, notebook templates, source formatting and documentation. Daniel reviewed and executed notebooks 00 and 01; each team member remains responsible for reviewing, executing and defending their owned implementation and results.
+- Guo et al. (2017). [On Calibration of Modern Neural Networks](https://proceedings.mlr.press/v70/guo17a.html).
+- Simonyan et al. (2014). [Deep Inside Convolutional Networks](https://arxiv.org/abs/1312.6034).
+- Adebayo et al. (2018). [Sanity Checks for Saliency Maps](https://arxiv.org/abs/1810.03292).
+- OpenAI ChatGPT assisted with planning, preparation code, test cases, shared-data interfaces, notebook templates, source formatting and documentation. The team also used ChatGPT for the trust analysis, interpretation template and validation checks. Daniel executed notebooks 00, 01, 02 and 06. Each member remains responsible for reviewing and defending their component.
 - Anthropic Claude assisted with the generated-data implementation, checks and documentation for notebook 03. Bryan reviewed and executed notebook 03 and is responsible for its results.

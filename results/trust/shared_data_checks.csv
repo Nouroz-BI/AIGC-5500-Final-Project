@@ -1,0 +1,4 @@
+finite_tensors,images,low_contrast,raw_hashes_match,sample_tensor_sha256,sampled_images,split,tensor_dtype,tensor_shape,textiles
+True,2778,555,True,9570b2807484cbcc4b4d9576b005051f948f7eb8f41722cf3547221701093fd7,9,train,torch.float32,"[9, 3, 64, 64]",120
+True,473,94,True,c6063214af85364053d3626e634eb217222de9636c0eba053feef730db6e3188,9,holdout,torch.float32,"[9, 3, 64, 64]",31
+True,710,142,True,4e0aba3ab5ad6aeede7aaf7c703dc2d70779981dc5278f1210734843a7eca52c,9,val,torch.float32,"[9, 3, 64, 64]",47

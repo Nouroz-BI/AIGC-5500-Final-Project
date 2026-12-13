@@ -1,0 +1,242 @@
+[
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "image_id": "Cardboard/Cardboard_100.jpg",
+    "target": "Food Organics",
+    "material": "Cardboard",
+    "low_contrast": false,
+    "correlation": -0.0031277823404086374,
+    "random_seed": 9000
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "image_id": "Cardboard/Cardboard_133.jpg",
+    "target": "Plastic",
+    "material": "Cardboard",
+    "low_contrast": true,
+    "correlation": 0.11028190441119694,
+    "random_seed": 9000
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "image_id": "Textile Trash/Textile Trash_110.jpg",
+    "target": "Metal",
+    "material": "Textile Trash",
+    "low_contrast": false,
+    "correlation": 0.025672625859807383,
+    "random_seed": 9000
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "image_id": "Textile Trash/Textile Trash_12.jpg",
+    "target": "Plastic",
+    "material": "Textile Trash",
+    "low_contrast": true,
+    "correlation": 0.018865748407251828,
+    "random_seed": 9000
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "image_id": "Cardboard/Cardboard_100.jpg",
+    "target": "Food Organics",
+    "material": "Cardboard",
+    "low_contrast": false,
+    "correlation": -0.001991463156040903,
+    "random_seed": 9001
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "image_id": "Cardboard/Cardboard_133.jpg",
+    "target": "Plastic",
+    "material": "Cardboard",
+    "low_contrast": true,
+    "correlation": 0.12046276274177425,
+    "random_seed": 9001
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "image_id": "Textile Trash/Textile Trash_110.jpg",
+    "target": "Metal",
+    "material": "Textile Trash",
+    "low_contrast": false,
+    "correlation": -0.0006372969813425519,
+    "random_seed": 9001
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "image_id": "Textile Trash/Textile Trash_12.jpg",
+    "target": "Plastic",
+    "material": "Textile Trash",
+    "low_contrast": true,
+    "correlation": 0.005079136291540674,
+    "random_seed": 9001
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "image_id": "Cardboard/Cardboard_100.jpg",
+    "target": "Food Organics",
+    "material": "Cardboard",
+    "low_contrast": false,
+    "correlation": 0.06197158522167566,
+    "random_seed": 9002
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "image_id": "Cardboard/Cardboard_133.jpg",
+    "target": "Plastic",
+    "material": "Cardboard",
+    "low_contrast": true,
+    "correlation": 0.052757436485462585,
+    "random_seed": 9002
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "image_id": "Textile Trash/Textile Trash_110.jpg",
+    "target": "Metal",
+    "material": "Textile Trash",
+    "low_contrast": false,
+    "correlation": 0.11462551314153768,
+    "random_seed": 9002
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "image_id": "Textile Trash/Textile Trash_12.jpg",
+    "target": "Plastic",
+    "material": "Textile Trash",
+    "low_contrast": true,
+    "correlation": 0.023904463604921117,
+    "random_seed": 9002
+  },
+  {
+    "method": "full_depth_dependent",
+    "seed": 0,
+    "image_id": "Cardboard/Cardboard_100.jpg",
+    "target": "Cardboard",
+    "material": "Cardboard",
+    "low_contrast": false,
+    "correlation": 0.056503264390498506,
+    "random_seed": 9000
+  },
+  {
+    "method": "full_depth_dependent",
+    "seed": 0,
+    "image_id": "Cardboard/Cardboard_133.jpg",
+    "target": "Plastic",
+    "material": "Cardboard",
+    "low_contrast": true,
+    "correlation": 0.030078675591982865,
+    "random_seed": 9000
+  },
+  {
+    "method": "full_depth_dependent",
+    "seed": 0,
+    "image_id": "Textile Trash/Textile Trash_110.jpg",
+    "target": "Textile Trash",
+    "material": "Textile Trash",
+    "low_contrast": false,
+    "correlation": 0.0335423312582167,
+    "random_seed": 9000
+  },
+  {
+    "method": "full_depth_dependent",
+    "seed": 0,
+    "image_id": "Textile Trash/Textile Trash_12.jpg",
+    "target": "Plastic",
+    "material": "Textile Trash",
+    "low_contrast": true,
+    "correlation": 0.03537454887425482,
+    "random_seed": 9000
+  },
+  {
+    "method": "full_depth_dependent",
+    "seed": 1,
+    "image_id": "Cardboard/Cardboard_100.jpg",
+    "target": "Cardboard",
+    "material": "Cardboard",
+    "low_contrast": false,
+    "correlation": 0.20588924205015952,
+    "random_seed": 9001
+  },
+  {
+    "method": "full_depth_dependent",
+    "seed": 1,
+    "image_id": "Cardboard/Cardboard_133.jpg",
+    "target": "Plastic",
+    "material": "Cardboard",
+    "low_contrast": true,
+    "correlation": 0.011415380174219688,
+    "random_seed": 9001
+  },
+  {
+    "method": "full_depth_dependent",
+    "seed": 1,
+    "image_id": "Textile Trash/Textile Trash_110.jpg",
+    "target": "Miscellaneous Trash",
+    "material": "Textile Trash",
+    "low_contrast": false,
+    "correlation": 0.019601406518729214,
+    "random_seed": 9001
+  },
+  {
+    "method": "full_depth_dependent",
+    "seed": 1,
+    "image_id": "Textile Trash/Textile Trash_12.jpg",
+    "target": "Plastic",
+    "material": "Textile Trash",
+    "low_contrast": true,
+    "correlation": -0.004633049036228489,
+    "random_seed": 9001
+  },
+  {
+    "method": "full_depth_dependent",
+    "seed": 2,
+    "image_id": "Cardboard/Cardboard_100.jpg",
+    "target": "Food Organics",
+    "material": "Cardboard",
+    "low_contrast": false,
+    "correlation": 0.06968686038253924,
+    "random_seed": 9002
+  },
+  {
+    "method": "full_depth_dependent",
+    "seed": 2,
+    "image_id": "Cardboard/Cardboard_133.jpg",
+    "target": "Plastic",
+    "material": "Cardboard",
+    "low_contrast": true,
+    "correlation": -0.0662615659562071,
+    "random_seed": 9002
+  },
+  {
+    "method": "full_depth_dependent",
+    "seed": 2,
+    "image_id": "Textile Trash/Textile Trash_110.jpg",
+    "target": "Textile Trash",
+    "material": "Textile Trash",
+    "low_contrast": false,
+    "correlation": -0.015904356013489263,
+    "random_seed": 9002
+  },
+  {
+    "method": "full_depth_dependent",
+    "seed": 2,
+    "image_id": "Textile Trash/Textile Trash_12.jpg",
+    "target": "Plastic",
+    "material": "Textile Trash",
+    "low_contrast": true,
+    "correlation": -0.03695007505098172,
+    "random_seed": 9002
+  }
+]

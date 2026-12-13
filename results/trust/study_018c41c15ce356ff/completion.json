@@ -1,0 +1,196 @@
+{
+  "signature": "018c41c15ce356fffaaeae1ab10fa896643692871e19835fcd03c6af525dd772",
+  "context": {
+    "protocol": {
+      "studies": {
+        "foundations": "223d9b170280de72",
+        "adaptation": "97fb2041c7d85535",
+        "generated_data": "493a7b9b36b1754c"
+      },
+      "compression_run": "run_c1483d986a13",
+      "image_methods": [
+        "scratch_cnn",
+        "full_depth_dependent"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "temperature_range": [
+        0.05,
+        20.0
+      ],
+      "fit": "holdout_nll",
+      "evaluation": "val",
+      "ece_bins": 15,
+      "intervals": "(lower, upper]",
+      "shifts": {
+        "dim": {
+          "brightness_factor": 0.6
+        },
+        "blur": {
+          "kernel": 7,
+          "sigma": 1.5
+        },
+        "noise": {
+          "sigma": 0.08,
+          "seed": 2026
+        }
+      },
+      "textile_weight": 1.6666666666666667,
+      "budget": {
+        "median_ms": 25.0,
+        "p95_ms": 50.0,
+        "serialized_mb": 50.0,
+        "rare_recall": 0.7,
+        "cpu_threads": 1,
+        "batch_size": 1
+      },
+      "explanation": "max absolute input gradient, fixed clean target, full randomization",
+      "timing": {
+        "sample_seed": 2026,
+        "inputs": 300,
+        "warmups": 30,
+        "unit": "ms"
+      }
+    },
+    "data": {
+      "manifest_file_sha256": "ad533ed0c4e54cd31789b13ce265cbe0db9ca4b95600198397e30331c9cf3213",
+      "image_size": 64,
+      "class_names": [
+        "Cardboard",
+        "Food Organics",
+        "Glass",
+        "Metal",
+        "Miscellaneous Trash",
+        "Paper",
+        "Plastic",
+        "Textile Trash",
+        "Vegetation"
+      ],
+      "normalization": {
+        "mean": [
+          0.5983432974790289,
+          0.6195640586157618,
+          0.6322152285678427
+        ],
+        "std": [
+          0.15222235373359247,
+          0.152190594403616,
+          0.17598109712915908
+        ],
+        "fitted_on": "train",
+        "image_size": 64,
+        "image_count": 2778,
+        "pixel_count_per_channel": 11378688
+      },
+      "split_seed": 2026,
+      "training_seeds": [
+        0,
+        1,
+        2
+      ],
+      "preparation_config_sha256": "30fac1379615c037e7ba45fd317babb0c2917b797958d0e48fbe3b5f2fb5bc5d",
+      "archive_sha256": "1ede08b32358ee62065bcc1c8cb47a2ece04e8dff5b1fb53342bb8750895b2f3"
+    },
+    "environment": {
+      "device": "cuda",
+      "hardware": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "python": "3.12.10",
+      "torch": "2.9.1+cu128",
+      "torchvision": "0.24.1+cu128",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "pillow": "13.0.0",
+      "cuda_runtime": "12.8",
+      "driver": "617.42",
+      "cudnn": 91002,
+      "cpu_threads": 14
+    },
+    "git": {
+      "commit": "972287e51b1cfe122695ee7b80e0c903ecae618d",
+      "dirty": true
+    },
+    "source_sha256": {
+      "src/__init__.py": "8692c9c99635589edabad3dbe83c2c40a67a24359cfb9804cf9464998f2bc67d",
+      "src/adaptation.py": "21002b21b51ad412f17d6774daa1beaf40723178e4707d834076204e061d70f7",
+      "src/adaptation_models.py": "3bb8277d647fa392c5211b62adf61081158c6c7e4d00bb608bec21c91ee04197",
+      "src/adaptation_plots.py": "47be15f9f063f7fd0f6a2c652f98c284dbd5c5db19e47af170ea93534f5ed890",
+      "src/artifacts.py": "dab9adcfe7f26829ed485cd891a9938554c578c14eb1b6727721ff084dfb4bc8",
+      "src/config.py": "de4b0aa4c1521201c219baf56065ec71579b118ac0119ca58cd7052035644a7a",
+      "src/data.py": "fcdaf0a645f0b7749478dff1a590fbd8250a8d8861e2a9aa84e49f5457d527d4",
+      "src/evaluation.py": "9029caffff34674f54af093c19672ac79633ccf8cbd0e36e868f418cccf6c19d",
+      "src/experiment_data.py": "deac384e604b9c9680d45584494734c0b7bca4b01f50e9279ca3fc4b75e68801",
+      "src/foundations.py": "453e5646a401b686b6f44253ad6b142fd8550257ce329163ab9c14d8b17553ab",
+      "src/foundations_models.py": "f754c6bdc734de6f9df32938fdc91d597e3cb3c5da7adb1a3d6dbfce15060db4",
+      "src/foundations_plots.py": "132639bd5444fff57c869b888942d4007b7cfd5188d487fd6423cc648f878e0d",
+      "src/foundations_reporting.py": "2dcb91e1c5cd3048ed9a74152027ec141633832ee832df1679cd3b5fe35d895a",
+      "src/generated_data.py": "715c3c9d2afeaca80e54c68e76c302892735ac1d817e9cb16515efe85f69d4bf",
+      "src/generated_data_evaluation.py": "8e7a86092aa8c23361ecc659152847fbac3a616b39bb788c35f95e0bc52ffc7e",
+      "src/generated_data_plots.py": "24d11316c92f3e55bab4d6f395b1f1579c91413047b3cdc38b90f834c8e65259",
+      "src/image_data.py": "230b81b6e2a9d9388d2697ce36ed24430993ab964ffe94cf801123f5355e1253",
+      "src/models.py": "77aa91ebca1d77adb4ec840f50d309f20ca52f7130abbac9d439b0521ca163c1",
+      "src/preparation.py": "2242effa42ac3781d4748a61e954659e6e7863214ae5f31fa39c7fcef7ee3dba",
+      "src/prepared_data.py": "d0a61ff4e8b42496fb09d2232ab5993022b1481af3ed5671e95f228f1b1c2196",
+      "src/resolution_pilots.py": "c10a0ac36c7331451e4638349b24a2714fd29d65f9f0e4fef998853e59fa302a",
+      "src/training.py": "b8c570433551503b4c3ef90bb1b852f1378a63176db878ca546c902af0b695e9",
+      "src/trust.py": "6836a59819fbc4ba3ac969b7addbc75106aab99b629e59178327aa6f391da132",
+      "src/trust_images.py": "62ba8f56966f573f7254dcc125081ab03553cdcde710b7d70ed3e744b1e27577",
+      "src/trust_inputs.py": "d6a495d0ae5d62e0bfc88a90e9b7500753736e68dbbb100fa3712e0ad86ed003",
+      "src/trust_reporting.py": "c36db9f5a26eb1bd72c8d4f6956ec3cee07e642b0e22431ac9f1d0b7ef9625c8",
+      "src/utils.py": "59b913774221f2ed7a03b2b4789c8fe3d23b2ed419987900f916ea725dc983b9"
+    },
+    "created_utc": "2026-12-13T04:26:32.556986+00:00",
+    "test_evaluated": false
+  },
+  "artifact_sha256": {
+    "budget.csv": "8244e4b6362a8b5427f6c892ee0c92b9e615ad63a2cbfead5c04b2d596459e37",
+    "budget.json": "1b2ecd35b946f97d6616734b3c264836d3c7fb67d85b1319dba35a909f91010b",
+    "calibration.csv": "e1ae939dd8ca5ec53d614da3abfa507f344bc78456b3aceee8a832ba2473e825",
+    "calibration.json": "8868fde8bbb4da92ccade714c64c5b74ad32e1f25c8f4022c408549c63bf61c8",
+    "calibration_summary.csv": "4f954afd74c821b153cbe03d7dbde7c58b13ffbf78592da096b86761be7e2c9f",
+    "calibration_summary.json": "e44a47654202217dc979416c1c6ed09f1f3d96b7bb4192c21735a26790b19be7",
+    "clean_replay.csv": "479de3c9b4eb4f335e7e80fdef4a67016ddfdaf8cc92545c389a8ea12dc36423",
+    "clean_replay.json": "db17d054272dbb5dac9398995d87c51330bafdb4cae08b7da0cc9647b315ded1",
+    "contrast_summary.csv": "af101f2c2a2787aeaeedab7cdfa3832a40902c905bf0a22c078d786a53e77bfe",
+    "contrast_summary.json": "2a737673c7b590b933548d336c17aaa22af573582ca93b15050cf25d24029f5c",
+    "cost_summary.csv": "6c19f0126305bcb17b84ed3a5563b44a716b1bd08e6913335929646a9af92f7f",
+    "cost_summary.json": "2359a5dd9f1b7575185b1a9cea91e9f0d784ff14f8d4f8b19e4ad6bf5cbccbcf",
+    "explanations.csv": "3bef5430b5f7a15e2b6a37f86f27f99efb9a45edec5c8dbe301c4b04ae10781d",
+    "explanations.json": "90f240abebc00874b1f3246088474aa2e25773e313d33e7ed6b62351cdac55da",
+    "explanation_summary.csv": "8f7a40a91d2086d472398c6dad6cb65365a9a12aa0e328a9a8529bc4ccd3ff87",
+    "explanation_summary.json": "e6ef53da78319807e74d69516ff2d16ef02e8d02cc1d20d522fea3f92275b5eb",
+    "interpretation.md": "1b8340d02a19f1574e536d35c3a6c76cb0d68c00f050a98a1e6ad70c44be58d3",
+    "material_audits.csv": "b29a9665e4bd389e599b9206b109f0ec0495bac826433456da0a38b64feb7886",
+    "material_audits.json": "01279f584f5d1abd5e0cd68eb55179cfd0486d98fc85719d6d8fbd78a6fe08da",
+    "metric_summary.csv": "74e7c76619a496ce5c5a7c4e54009b50974a11bc2cc656153c8deec46a08ffd2",
+    "metric_summary.json": "a87302b9aa57b4945c93f8fb46a92e571cced2b00dd25c986a811efa242c0075",
+    "mitigation.csv": "0838eea35a2ae80c74583bada17a1f6082036165112cae17240dd9d2f019a990",
+    "mitigation.json": "bd68288ca7a1790202a9ed3bb37c6702163e3a065795efa7fbd46e7b590630aa",
+    "mitigation_summary.csv": "9e9b18d920c11a66294f52becd104c27e3818285a7042a8c0412786f22bbd146",
+    "mitigation_summary.json": "db8ce6d4d3252360e160bf98406c2bf992cbf460d1145fa7e1c6daa5895cd315",
+    "registry.csv": "d2d2fb73886bdfd3da1c73f9f09e73159778760db0d8dd03b5e8feab0699c417",
+    "registry.json": "123e2831ce40f9cbf5d70f6de3221a5bf9b6da9e2daea2af3c306c2270339878",
+    "reliability.png": "bef1ade9731787663a5f55c636559a151397437b3e4702011df7f833674d5252",
+    "reliability_bins.csv": "6dfd300d8928c99edac183fe56570ddc5ce5d40fdea1af85a3c6b2c56cf884bc",
+    "reliability_bins.json": "af3c33efbb39456b63bf51d584cb0118d6c69c14cccfbd70ed31343f2188dab1",
+    "saliency_full_depth_dependent_0.png": "e8200b8c6decc61bb4e087cc7e9e070d2ab4472f1abaa94e906cbd7bd59597c3",
+    "saliency_full_depth_dependent_1.png": "d6af6c63e1023d4445146380119690477bd1539280b621fd58ac62f524585ad9",
+    "saliency_full_depth_dependent_2.png": "67c3157b2a3a1331527b0484baf8dbea6c3779026574a2c24805a6630e096d1b",
+    "saliency_scratch_cnn_0.png": "a313a3f7166551bf01efc652993ed946b22a3da1a47e3df091c6376e65f5b5b8",
+    "saliency_scratch_cnn_1.png": "4ff426bfff0ab5588773f0f5e686810b4b908e756b32de14953303725330435b",
+    "saliency_scratch_cnn_2.png": "9d9a8564a0e1457f04c5f1489f42f0283d50f4f2f26d22d6c760100117a7ab4c",
+    "shift_changes.csv": "3fb4f90efa892d46d737b687015e6296f248332d8cf27cb775798a385da36b5d",
+    "shift_changes.json": "b708633f331b7d1123d4ff4bde82396defc29d6e52a0da3faf863cbbd0d44ab3",
+    "shift_summary.csv": "85e010b01f5c862238780d61b801f7f8160b06e3843be8fdc3187ce1326c1824",
+    "shift_summary.json": "34d65b4ac937bc37fc4d7ea7ac74226221c8661b08555384bcf26cf982f4135a",
+    "textile_recall.png": "0c2a5649b0afdcc2a3a2e271c7bd13ad142ced4f02866d011f0eadd0ae5c9ada",
+    "validation_decisions.csv": "75b651860ce45afc2281103868cc82599cc32e37e395658d209c2a5fb2d7da72",
+    "validation_decisions.json": "a75e5996f34ad8828cc441ce8af4c749f6286bb7cd31dd6888f23e89e92903dc",
+    "validation_metrics.csv": "8a968ffb516614a268f974d19e2fa409c7ebfd19740ecad2edcafd0673f7fac8",
+    "validation_metrics.json": "8583379772bac10f1b206a76e9d72227fff40d2a81d7c8507caa36a0b1338655"
+  },
+  "payload_sha256": "8ab317400103058871c174537091990b54abac6457abfcd0452af78e54a26568"
+}
