@@ -100,3 +100,30 @@ Source archive SHA-256: `1ede08b32358ee62065bcc1c8cb47a2ece04e8dff5b1fb53342bb87
 Resolution rule and evidence: `results/resolution_pilots/ab40c29ef66fac3a/decision.json`.
 Duplicate audit coverage: 6 reviewed pairs; 442 dHash candidates. Unreviewed candidates are unknown. Exact pixel groups were checked across the inventory; no exhaustive claim about visual duplicates is made.
 <!-- preparation-evidence:end -->
+
+## Final results against the approved budget · December 13, 2026
+
+| Candidate | Mean textile recall | Minimum recall | State MB | Worst median ms | Worst p95 ms | Evidence | Seeds passing |
+|---|---:|---:|---:|---:|---:|---|---:|
+| Weighted FP32 | 78.72% | 76.60% | 44.81 | 17.76 | 27.50 | Full reference validation | 3/3 |
+| Pooled MLP | 14.89% | 12.77% | 0.40 | 1.20 | 1.80 | MSI recall and reference subset timing | 0/3 |
+| Scratch CNN | 12.77% | 8.51% | 0.39 | 4.21 | 5.34 | MSI recall and reference subset timing | 0/3 |
+| CNN without warm-up | 12.77% | 8.51% | 0.39 | 3.96 | 5.62 | MSI recall and reference subset timing | 0/3 |
+| Head only | 45.39% | 44.68% | 44.81 | 19.94 | 23.13 | MSI recall and reference subset timing | 0/3 |
+| Low-rank adapters | 62.41% | 57.45% | 44.81 | 7.90 | 9.26 | MSI recall and reference subset timing | 0/3 |
+| Full FP32 | 72.34% | 65.96% | 44.81 | 8.84 | 10.48 | MSI recall and reference subset timing | 2/3 |
+| Random ResNet-18 | 39.72% | 36.17% | 44.81 | 9.05 | 10.60 | MSI recall and reference subset timing | 0/3 |
+| Labels only | 12.77% | 8.51% | 0.39 | 4.37 | 5.84 | MSI recall and reference subset timing | 0/3 |
+| Distilled student | 0.00% | 0.00% | 0.39 | 4.58 | 7.74 | MSI recall and reference subset timing | 0/3 |
+| Dynamic INT8 | 72.34% | 65.96% | 44.71 | 8.92 | 12.07 | MSI recall and reference subset timing | 2/3 |
+| INT8 per channel | 71.63% | 65.96% | 11.32 | 3.41 | 4.00 | MSI recall and reference subset timing | 2/3 |
+| INT8 per tensor | 67.38% | 63.83% | 11.23 | 2.94 | 4.11 | MSI recall and reference subset timing | 1/3 |
+| No additions | 12.77% | 8.51% | n/a | n/a | n/a | Reference cost unverified | n/a |
+| Repeat real | 36.88% | 34.04% | n/a | n/a | n/a | Reference cost unverified | n/a |
+| Generated | 21.28% | 19.15% | n/a | n/a | n/a | Reference cost unverified | n/a |
+| Weighted CNN | 21.99% | 19.15% | n/a | n/a | n/a | Reference cost unverified | n/a |
+| Always CNN | 12.77% | 8.51% | n/a | n/a | n/a | Reference cost unverified | n/a |
+| Always ResNet | 72.34% | 65.96% | n/a | n/a | n/a | Reference cost unverified | n/a |
+| Always review | 0.00% | 0.00% | n/a | n/a | n/a | Reference cost unverified | n/a |
+| Confidence rule | 72.34% | 65.96% | n/a | n/a | n/a | Reference cost unverified | n/a |
+| Learned router | 72.34% | 65.96% | n/a | n/a | n/a | Reference cost unverified | n/a |

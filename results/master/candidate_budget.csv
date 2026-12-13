@@ -1,67 +1,67 @@
 method,seed,textile_recall,state_mb,worst_repeat_median_ms,worst_repeat_p95_ms,evidence,recall_ok,size_ok,timing_ok,numeric_pass
-baseline_mlp,0,0.1702127659574468,0.401055,0.9094999986700714,1.1241100022743922,"Provisional: MSI recall, reference subset timing",False,True,True,False
-baseline_mlp,1,0.1276595744680851,0.401055,1.202849998662714,1.801515005354304,"Provisional: MSI recall, reference subset timing",False,True,True,False
-baseline_mlp,2,0.1489361702127659,0.401055,1.0836000001290813,1.4564550081558998,"Provisional: MSI recall, reference subset timing",False,True,True,False
-distilled_student,0,0.0,0.3898,4.581450004479848,7.738075004454004,"Provisional: MSI recall, reference subset timing",False,True,True,False
-distilled_student,1,0.0,0.3898,4.270700002962258,5.104509995726403,"Provisional: MSI recall, reference subset timing",False,True,True,False
-distilled_student,2,0.0,0.3898,3.8621499988948926,5.820495007355931,"Provisional: MSI recall, reference subset timing",False,True,True,False
-dynamic_int8,0,0.6595744680851063,44.710205,8.92454999848269,10.753955000109272,"Provisional: MSI recall, reference subset timing",False,True,True,False
-dynamic_int8,1,0.7446808510638298,44.710205,8.640699998068158,12.068079996242895,"Provisional: MSI recall, reference subset timing",True,True,True,True
-dynamic_int8,2,0.7659574468085106,44.710205,8.589249999204185,10.034570001153044,"Provisional: MSI recall, reference subset timing",True,True,True,True
-full_depth_dependent,0,0.6595744680851063,44.807217,8.668000002217013,9.851050013094213,"Provisional: MSI recall, reference subset timing",False,True,True,False
-full_depth_dependent,1,0.7446808510638298,44.807217,8.84444999974221,10.21650499824318,"Provisional: MSI recall, reference subset timing",True,True,True,True
-full_depth_dependent,2,0.7659574468085106,44.807217,8.741550002014264,10.4807699972298,"Provisional: MSI recall, reference subset timing",True,True,True,True
-head_only,0,0.4680851063829787,44.805723,8.863700008078013,10.181099987676136,"Provisional: MSI recall, reference subset timing",False,True,True,False
-head_only,1,0.4468085106382978,44.805723,9.165999996184835,10.669884998787891,"Provisional: MSI recall, reference subset timing",False,True,True,False
-head_only,2,0.4468085106382978,44.805723,19.93965000292519,23.12681000039448,"Provisional: MSI recall, reference subset timing",False,True,True,False
-labels_only_student,0,0.1489361702127659,0.389858,4.372249997686595,5.330274995503718,"Provisional: MSI recall, reference subset timing",False,True,True,False
-labels_only_student,1,0.1489361702127659,0.389858,3.809200003161095,4.626335007196758,"Provisional: MSI recall, reference subset timing",False,True,True,False
-labels_only_student,2,0.0851063829787234,0.389858,4.277999993064441,5.839890006609495,"Provisional: MSI recall, reference subset timing",False,True,True,False
-low_rank_adapters,0,0.6595744680851063,44.806827,7.5236000047880225,8.71012000425253,"Provisional: MSI recall, reference subset timing",False,True,True,False
-low_rank_adapters,1,0.574468085106383,44.806827,7.677950001379941,9.047739994275616,"Provisional: MSI recall, reference subset timing",False,True,True,False
-low_rank_adapters,2,0.6382978723404256,44.806827,7.899349999206606,9.262280005350476,"Provisional: MSI recall, reference subset timing",False,True,True,False
-random_init_control,0,0.4042553191489361,44.807087,8.987049994175322,10.600940007134342,"Provisional: MSI recall, reference subset timing",False,True,True,False
-random_init_control,1,0.3617021276595745,44.807087,8.692049996170681,10.264419994928176,"Provisional: MSI recall, reference subset timing",False,True,True,False
-random_init_control,2,0.425531914893617,44.807087,9.046549996128306,10.209424999629846,"Provisional: MSI recall, reference subset timing",False,True,True,False
-scratch_cnn,0,0.1489361702127659,0.389562,3.986350006016437,4.873865000263323,"Provisional: MSI recall, reference subset timing",False,True,True,False
-scratch_cnn,1,0.1489361702127659,0.389562,4.21039999491768,5.340955004066927,"Provisional: MSI recall, reference subset timing",False,True,True,False
-scratch_cnn,2,0.0851063829787234,0.389562,3.796600001805928,4.980229996726848,"Provisional: MSI recall, reference subset timing",False,True,True,False
-scratch_cnn_no_warmup,0,0.1489361702127659,0.389916,3.7815000032424,4.735919993254357,"Provisional: MSI recall, reference subset timing",False,True,True,False
-scratch_cnn_no_warmup,1,0.1489361702127659,0.389916,3.786850007600151,4.778319997421932,"Provisional: MSI recall, reference subset timing",False,True,True,False
-scratch_cnn_no_warmup,2,0.0851063829787234,0.389916,3.955099993618205,5.62372000567848,"Provisional: MSI recall, reference subset timing",False,True,True,False
-static_int8_per_channel,0,0.6595744680851063,11.319115,3.0184999923221767,3.759605004597689,"Provisional: MSI recall, reference subset timing",False,True,True,False
-static_int8_per_channel,1,0.7446808510638298,11.319115,3.4061999976984225,3.996329986694036,"Provisional: MSI recall, reference subset timing",True,True,True,True
-static_int8_per_channel,2,0.7446808510638298,11.319115,3.129499993519857,3.809400001046015,"Provisional: MSI recall, reference subset timing",True,True,True,True
-static_int8_per_tensor,0,0.6382978723404256,11.230137,2.6999000037903897,3.565355001774152,"Provisional: MSI recall, reference subset timing",False,True,True,False
-static_int8_per_tensor,1,0.6595744680851063,11.230137,2.941200007626321,4.113620013231412,"Provisional: MSI recall, reference subset timing",False,True,True,False
-static_int8_per_tensor,2,0.723404255319149,11.230137,2.824700000928715,3.776139995170525,"Provisional: MSI recall, reference subset timing",True,True,True,True
-full_depth_dependent_weighted,0,0.7659574468085106,44.807217,17.76275000156602,27.502949997870026,Full reference validation and timing,True,True,True,True
-full_depth_dependent_weighted,1,0.8297872340425532,44.807217,7.817949997843243,9.155790005024755,Full reference validation and timing,True,True,True,True
-full_depth_dependent_weighted,2,0.7659574468085106,44.807217,9.661349999078084,11.854220007808182,Full reference validation and timing,True,True,True,True
-no_additions,0,0.1702127659574468,,,,No official deployment benchmark for this condition,False,,,False
-no_additions,1,0.1276595744680851,,,,No official deployment benchmark for this condition,False,,,False
-no_additions,2,0.0851063829787234,,,,No official deployment benchmark for this condition,False,,,False
-equal_count_real_repeat,0,0.3404255319148936,,,,No official deployment benchmark for this condition,False,,,False
-equal_count_real_repeat,1,0.3829787234042553,,,,No official deployment benchmark for this condition,False,,,False
-equal_count_real_repeat,2,0.3829787234042553,,,,No official deployment benchmark for this condition,False,,,False
-conditional_vae_generated,0,0.2127659574468085,,,,No official deployment benchmark for this condition,False,,,False
-conditional_vae_generated,1,0.19148936170212766,,,,No official deployment benchmark for this condition,False,,,False
-conditional_vae_generated,2,0.23404255319148937,,,,No official deployment benchmark for this condition,False,,,False
-router_always_cheap,0,0.14893617021276595,,,,MSI replay only; reference policy cost not established,False,,,False
-router_always_expensive,0,0.6595744680851063,,,,MSI replay only; reference policy cost not established,False,,,False
-router_always_review,0,0.0,,,,MSI replay only; reference policy cost not established,False,,,False
-router_confidence,0,0.6595744680851063,,,,MSI replay only; reference policy cost not established,False,,,False
-router_gradient,0,0.6595744680851063,,,,MSI replay only; reference policy cost not established,False,,,False
-router_always_cheap,1,0.14893617021276595,,,,MSI replay only; reference policy cost not established,False,,,False
-router_always_expensive,1,0.7446808510638298,,,,MSI replay only; reference policy cost not established,True,,,False
-router_always_review,1,0.0,,,,MSI replay only; reference policy cost not established,False,,,False
-router_confidence,1,0.7446808510638298,,,,MSI replay only; reference policy cost not established,True,,,False
-router_gradient,1,0.7446808510638298,,,,MSI replay only; reference policy cost not established,True,,,False
-router_always_cheap,2,0.0851063829787234,,,,MSI replay only; reference policy cost not established,False,,,False
-router_always_expensive,2,0.7659574468085106,,,,MSI replay only; reference policy cost not established,True,,,False
-router_always_review,2,0.0,,,,MSI replay only; reference policy cost not established,False,,,False
-router_confidence,2,0.7659574468085106,,,,MSI replay only; reference policy cost not established,True,,,False
-router_gradient,2,0.7659574468085106,,,,MSI replay only; reference policy cost not established,True,,,False
-scratch_cnn_weighted,0,0.2127659574468085,,,,MSI weighted-policy study only,False,,,False
-scratch_cnn_weighted,1,0.2553191489361702,,,,MSI weighted-policy study only,False,,,False
-scratch_cnn_weighted,2,0.19148936170212766,,,,MSI weighted-policy study only,False,,,False
+baseline_mlp,0,0.170212765957,0.401055,0.90949999867,1.12411000227,"Provisional: MSI recall, reference subset timing",False,True,True,False
+baseline_mlp,1,0.127659574468,0.401055,1.20284999866,1.80151500535,"Provisional: MSI recall, reference subset timing",False,True,True,False
+baseline_mlp,2,0.148936170213,0.401055,1.08360000013,1.45645500816,"Provisional: MSI recall, reference subset timing",False,True,True,False
+distilled_student,0,0,0.3898,4.58145000448,7.73807500445,"Provisional: MSI recall, reference subset timing",False,True,True,False
+distilled_student,1,0,0.3898,4.27070000296,5.10450999573,"Provisional: MSI recall, reference subset timing",False,True,True,False
+distilled_student,2,0,0.3898,3.86214999889,5.82049500736,"Provisional: MSI recall, reference subset timing",False,True,True,False
+dynamic_int8,0,0.659574468085,44.710205,8.92454999848,10.7539550001,"Provisional: MSI recall, reference subset timing",False,True,True,False
+dynamic_int8,1,0.744680851064,44.710205,8.64069999807,12.0680799962,"Provisional: MSI recall, reference subset timing",True,True,True,True
+dynamic_int8,2,0.765957446809,44.710205,8.5892499992,10.0345700012,"Provisional: MSI recall, reference subset timing",True,True,True,True
+full_depth_dependent,0,0.659574468085,44.807217,8.66800000222,9.85105001309,"Provisional: MSI recall, reference subset timing",False,True,True,False
+full_depth_dependent,1,0.744680851064,44.807217,8.84444999974,10.2165049982,"Provisional: MSI recall, reference subset timing",True,True,True,True
+full_depth_dependent,2,0.765957446809,44.807217,8.74155000201,10.4807699972,"Provisional: MSI recall, reference subset timing",True,True,True,True
+head_only,0,0.468085106383,44.805723,8.86370000808,10.1810999877,"Provisional: MSI recall, reference subset timing",False,True,True,False
+head_only,1,0.446808510638,44.805723,9.16599999618,10.6698849988,"Provisional: MSI recall, reference subset timing",False,True,True,False
+head_only,2,0.446808510638,44.805723,19.9396500029,23.1268100004,"Provisional: MSI recall, reference subset timing",False,True,True,False
+labels_only_student,0,0.148936170213,0.389858,4.37224999769,5.3302749955,"Provisional: MSI recall, reference subset timing",False,True,True,False
+labels_only_student,1,0.148936170213,0.389858,3.80920000316,4.6263350072,"Provisional: MSI recall, reference subset timing",False,True,True,False
+labels_only_student,2,0.0851063829787,0.389858,4.27799999306,5.83989000661,"Provisional: MSI recall, reference subset timing",False,True,True,False
+low_rank_adapters,0,0.659574468085,44.806827,7.52360000479,8.71012000425,"Provisional: MSI recall, reference subset timing",False,True,True,False
+low_rank_adapters,1,0.574468085106,44.806827,7.67795000138,9.04773999428,"Provisional: MSI recall, reference subset timing",False,True,True,False
+low_rank_adapters,2,0.63829787234,44.806827,7.89934999921,9.26228000535,"Provisional: MSI recall, reference subset timing",False,True,True,False
+random_init_control,0,0.404255319149,44.807087,8.98704999418,10.6009400071,"Provisional: MSI recall, reference subset timing",False,True,True,False
+random_init_control,1,0.36170212766,44.807087,8.69204999617,10.2644199949,"Provisional: MSI recall, reference subset timing",False,True,True,False
+random_init_control,2,0.425531914894,44.807087,9.04654999613,10.2094249996,"Provisional: MSI recall, reference subset timing",False,True,True,False
+scratch_cnn,0,0.148936170213,0.389562,3.98635000602,4.87386500026,"Provisional: MSI recall, reference subset timing",False,True,True,False
+scratch_cnn,1,0.148936170213,0.389562,4.21039999492,5.34095500407,"Provisional: MSI recall, reference subset timing",False,True,True,False
+scratch_cnn,2,0.0851063829787,0.389562,3.79660000181,4.98022999673,"Provisional: MSI recall, reference subset timing",False,True,True,False
+scratch_cnn_no_warmup,0,0.148936170213,0.389916,3.78150000324,4.73591999325,"Provisional: MSI recall, reference subset timing",False,True,True,False
+scratch_cnn_no_warmup,1,0.148936170213,0.389916,3.7868500076,4.77831999742,"Provisional: MSI recall, reference subset timing",False,True,True,False
+scratch_cnn_no_warmup,2,0.0851063829787,0.389916,3.95509999362,5.62372000568,"Provisional: MSI recall, reference subset timing",False,True,True,False
+static_int8_per_channel,0,0.659574468085,11.319115,3.01849999232,3.7596050046,"Provisional: MSI recall, reference subset timing",False,True,True,False
+static_int8_per_channel,1,0.744680851064,11.319115,3.4061999977,3.99632998669,"Provisional: MSI recall, reference subset timing",True,True,True,True
+static_int8_per_channel,2,0.744680851064,11.319115,3.12949999352,3.80940000105,"Provisional: MSI recall, reference subset timing",True,True,True,True
+static_int8_per_tensor,0,0.63829787234,11.230137,2.69990000379,3.56535500177,"Provisional: MSI recall, reference subset timing",False,True,True,False
+static_int8_per_tensor,1,0.659574468085,11.230137,2.94120000763,4.11362001323,"Provisional: MSI recall, reference subset timing",False,True,True,False
+static_int8_per_tensor,2,0.723404255319,11.230137,2.82470000093,3.77613999517,"Provisional: MSI recall, reference subset timing",True,True,True,True
+full_depth_dependent_weighted,0,0.765957446809,44.807217,17.7627500016,27.5029499979,Full reference validation and timing,True,True,True,True
+full_depth_dependent_weighted,1,0.829787234043,44.807217,7.81794999784,9.15579000502,Full reference validation and timing,True,True,True,True
+full_depth_dependent_weighted,2,0.765957446809,44.807217,9.66134999908,11.8542200078,Full reference validation and timing,True,True,True,True
+no_additions,0,0.170212765957,,,,No official deployment benchmark for this condition,False,,,False
+no_additions,1,0.127659574468,,,,No official deployment benchmark for this condition,False,,,False
+no_additions,2,0.0851063829787,,,,No official deployment benchmark for this condition,False,,,False
+equal_count_real_repeat,0,0.340425531915,,,,No official deployment benchmark for this condition,False,,,False
+equal_count_real_repeat,1,0.382978723404,,,,No official deployment benchmark for this condition,False,,,False
+equal_count_real_repeat,2,0.382978723404,,,,No official deployment benchmark for this condition,False,,,False
+conditional_vae_generated,0,0.212765957447,,,,No official deployment benchmark for this condition,False,,,False
+conditional_vae_generated,1,0.191489361702,,,,No official deployment benchmark for this condition,False,,,False
+conditional_vae_generated,2,0.234042553191,,,,No official deployment benchmark for this condition,False,,,False
+router_always_cheap,0,0.148936170213,,,,MSI replay only; reference policy cost not established,False,,,False
+router_always_expensive,0,0.659574468085,,,,MSI replay only; reference policy cost not established,False,,,False
+router_always_review,0,0,,,,MSI replay only; reference policy cost not established,False,,,False
+router_confidence,0,0.659574468085,,,,MSI replay only; reference policy cost not established,False,,,False
+router_gradient,0,0.659574468085,,,,MSI replay only; reference policy cost not established,False,,,False
+router_always_cheap,1,0.148936170213,,,,MSI replay only; reference policy cost not established,False,,,False
+router_always_expensive,1,0.744680851064,,,,MSI replay only; reference policy cost not established,True,,,False
+router_always_review,1,0,,,,MSI replay only; reference policy cost not established,False,,,False
+router_confidence,1,0.744680851064,,,,MSI replay only; reference policy cost not established,True,,,False
+router_gradient,1,0.744680851064,,,,MSI replay only; reference policy cost not established,True,,,False
+router_always_cheap,2,0.0851063829787,,,,MSI replay only; reference policy cost not established,False,,,False
+router_always_expensive,2,0.765957446809,,,,MSI replay only; reference policy cost not established,True,,,False
+router_always_review,2,0,,,,MSI replay only; reference policy cost not established,False,,,False
+router_confidence,2,0.765957446809,,,,MSI replay only; reference policy cost not established,True,,,False
+router_gradient,2,0.765957446809,,,,MSI replay only; reference policy cost not established,True,,,False
+scratch_cnn_weighted,0,0.212765957447,,,,MSI weighted-policy study only,False,,,False
+scratch_cnn_weighted,1,0.255319148936,,,,MSI weighted-policy study only,False,,,False
+scratch_cnn_weighted,2,0.191489361702,,,,MSI weighted-policy study only,False,,,False

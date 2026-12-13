@@ -1,5 +1,7 @@
 # Notebook 00: complete preparation and handoff
 
+> **Historical run record.** This document describes the component at the time of development. For the submitted results, environment and run order, use the [current guide](../README.md).
+
 ## Scope and decisions
 
 | Decision | Implementation and reason |

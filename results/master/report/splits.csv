@@ -1,0 +1,5 @@
+Split,Images,Textiles,Low contrast,Purpose
+Training,"2,778",120,555,Learn weights
+Holdout,473,31,94,Fit policies
+Validation,710,47,142,Select models
+Test,720,50,144,Check frozen rule

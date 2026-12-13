@@ -1,5 +1,7 @@
 # Section 1: data, baseline and training foundations
 
+> **Historical run record.** This document describes the component at the time of development. For the submitted results, environment and run order, use the [current guide](../README.md).
+
 Status: notebook 00 completed its RealWaste CUDA run, including evidenced duplicate handling, proportional splits, both resolution pilots, train-only normalization and validated exports. The selected resolution is 64 × 64. Observed train/holdout/validation/test counts are 2,778/473/710/720, plus 70 excluded training textiles. The README records measured pilot results and the frozen manifest hash. Notebook 01 has also completed its real-data CUDA tuning, three-seed comparisons, paired warm-up ablation and exports. No test predictions have been produced.
 
 Notebook 01 now implements the full baseline/CNN/ablation study, with a frozen
