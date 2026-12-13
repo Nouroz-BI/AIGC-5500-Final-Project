@@ -1,0 +1,26 @@
+{
+  "source_reference_run": "reference_cpu_20261213T072227Z",
+  "source_reproduction": "results/compression_cost/run_repro_d4a13f913378",
+  "reference_protocol_sha256": "90023274622d90e475f225b99fed54f60dc2e05b3711b60358691478d8379a77",
+  "source_protocol_verified": true,
+  "artifact_registry_hashes_match": true,
+  "input_order_match": true,
+  "repeat_rows": 72,
+  "timed_rows": 21600,
+  "warmup_rows": 2160,
+  "max_abs_median_difference_ms": 1.7763568394002505e-15,
+  "max_abs_p95_difference_ms": 3.552713678800501e-15,
+  "all_repeats_pass_latency": true,
+  "all_artifacts_pass_size": true,
+  "parity_mismatches": 2,
+  "unique_mismatched_method_seed_image": 1,
+  "provisional_budget_pass_count": 7,
+  "test_evaluated": false,
+  "limitations": [
+    "Validation classification metrics are from the MSI reproduction; reference parity is limited to the 330 benchmark inputs.",
+    "Budget pass uses both repeats meeting timing limits and MSI validation recall, not full reference validation or final test evidence.",
+    "Binary model integrity was verified on the reference laptop according to the supplied preflight, not independently from these ZIPs.",
+    "Timing trace has no measured warm-up latency by design.",
+    "The cause of the dynamic INT8 prediction mismatch is not established."
+  ]
+}
