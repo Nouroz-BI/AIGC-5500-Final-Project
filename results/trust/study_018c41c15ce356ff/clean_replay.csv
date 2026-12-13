@@ -1,0 +1,7 @@
+matched,max_logit_error,method,seed,state_mb
+710,0.0,scratch_cnn,0,0.388894
+710,0.0,scratch_cnn,1,0.388894
+710,0.0,scratch_cnn,2,0.388894
+710,0.0,full_depth_dependent,0,44.805703
+710,0.0,full_depth_dependent,1,44.805703
+710,0.0,full_depth_dependent,2,44.805703

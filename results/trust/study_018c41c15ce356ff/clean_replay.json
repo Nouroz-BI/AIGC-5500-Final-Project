@@ -1,0 +1,44 @@
+[
+  {
+    "method": "scratch_cnn",
+    "seed": 0,
+    "matched": 710,
+    "max_logit_error": 0.0,
+    "state_mb": 0.388894
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 1,
+    "matched": 710,
+    "max_logit_error": 0.0,
+    "state_mb": 0.388894
+  },
+  {
+    "method": "scratch_cnn",
+    "seed": 2,
+    "matched": 710,
+    "max_logit_error": 0.0,
+    "state_mb": 0.388894
+  },
+  {
+    "method": "full_depth_dependent",
+    "seed": 0,
+    "matched": 710,
+    "max_logit_error": 0.0,
+    "state_mb": 44.805703
+  },
+  {
+    "method": "full_depth_dependent",
+    "seed": 1,
+    "matched": 710,
+    "max_logit_error": 0.0,
+    "state_mb": 44.805703
+  },
+  {
+    "method": "full_depth_dependent",
+    "seed": 2,
+    "matched": 710,
+    "max_logit_error": 0.0,
+    "state_mb": 44.805703
+  }
+]
