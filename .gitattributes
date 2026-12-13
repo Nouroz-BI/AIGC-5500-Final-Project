@@ -14,3 +14,4 @@ results/trust/reference_weighted_20261213T082037Z/protocol.json -text whitespace
 results/trust/reference_weighted_20261213T082037Z/timing_trace.csv -text whitespace=cr-at-eol
 results/trust/reference_weighted_20261213T082037Z/validation_metrics.csv -text whitespace=cr-at-eol
 results/trust/reference_weighted_20261213T082037Z/validation_predictions.csv -text whitespace=cr-at-eol
+results/final_test/frozen_weighted_d4a13f913378/** -text whitespace=cr-at-eol
