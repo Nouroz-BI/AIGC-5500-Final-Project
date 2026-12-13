@@ -322,7 +322,8 @@ def slides(folder, t, art):
     p.text(38, 55, 'HUMBER     /     AIGC 5500     /     MVPs', 13, MINT, True)
     p.text(38, 222, 'Sort or Escalate', 51, WHITE, True)
     p.paragraph(38, 273, 'Reliable waste classification under a laptop CPU budget', 398, 25, WHITE)
-    p.text(38, 447, 'Daniel Castillo', 20, MINT, True)
+    p.text(38, 422, 'Team leader: Daniel Castillo', 20, MINT, True)
+    p.text(38, 451, 'Presenter: Eric Ly', 20, MINT, True)
     p.text(38, 503, 'Image: RealWaste, Textile Trash 110, CC BY 4.0', 11, WHITE)
 
     p.heading('What would a sorting operator need?', 'The system has to recognize textiles while it runs on a laptop CPU', 'MVPs, approved client brief and December clarifications')
