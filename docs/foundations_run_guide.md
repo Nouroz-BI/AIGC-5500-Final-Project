@@ -1,5 +1,7 @@
 # Notebook 01: full foundations implementation
 
+> **Historical run record.** This document describes the component at the time of development. For the submitted results, environment and run order, use the [current guide](../README.md).
+
 This update is based on merged team-starter commit
 `176ec999f631fd2f84de206288d7815d008abb63`. It implements the complete foundations
 comparison while reusing notebook 00's data and original CNN. Real-data results are

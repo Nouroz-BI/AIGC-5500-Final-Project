@@ -1,0 +1,5 @@
+Split and contrast,Textiles,Hits,Recall,Others,False calls,FPR
+"Validation, low",5,3 / 4 / 3,66.67%,137,0 / 2 / 3,1.22%
+"Validation, other",42,33 / 35 / 33,80.16%,526,9 / 10 / 7,1.65%
+"Test, low",6,2 / 3 / 4,50.00%,138,1 / 0 / 0,0.24%
+"Test, other",44,35 / 36 / 35,80.30%,532,8 / 8 / 10,1.63%

@@ -1,4 +1,4 @@
-'''Check the shared component setup and execute all six owner starters on constructed data.'''
+'''Check the shared component setup and execute the four training and routing setups on constructed data.'''
 
 # Import required libraries
 from contextlib import redirect_stdout
@@ -117,7 +117,7 @@ class ExperimentDataTests(unittest.TestCase):
 
     def test_changed_normalization_cannot_reuse_the_same_manifest(self):
         path = self.prepared_dir / 'metadata.json'
-        changed = json.loads(path.read_text())
+        changed = json.loads(path.read_text(encoding = 'utf-8'))
         changed['normalization']['mean'][0] += 0.01
         path.write_text(json.dumps(changed))
         with self.assertRaisesRegex(ValueError, 'Normalization differs'):
@@ -148,7 +148,7 @@ class ExperimentDataTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'agreed training seeds'):
             configure_seed(2026)
 
-    def test_all_six_notebooks_execute_shared_setup_consistently(self):
+    def test_training_and_routing_notebooks_share_setup(self):
         # Shared tags keep future owner training cells outside the smoke-test execution
         shutil.copytree(
             self.project / 'src', self.root / 'src',
@@ -164,8 +164,11 @@ class ExperimentDataTests(unittest.TestCase):
                 patch('src.experiment_data.torch.cuda.is_available', return_value = False),
                 redirect_stdout(io.StringIO()),
             ):
-                for path in sorted((self.project / 'notebooks').glob('0[1-6]_*.ipynb')):
-                    notebook = json.loads(path.read_text())
+                # Notebooks 05 and 06 read frozen evidence. Their tests run every code cell.
+                paths = sorted((self.project / 'notebooks').glob('0[1-4]_*.ipynb'))
+                self.assertEqual([path.name[:2] for path in paths], ['01', '02', '03', '04'])
+                for path in paths:
+                    notebook = json.loads(path.read_text(encoding = 'utf-8'))
                     namespace = {'__name__': '__main__'}
                     for index, cell in enumerate(notebook['cells']):
                         if (
@@ -190,7 +193,7 @@ class ExperimentDataTests(unittest.TestCase):
             os.chdir(old_cwd)
             sys.path[:] = old_path
 
-        self.assertEqual(len(snapshots), 6)
+        self.assertEqual(len(snapshots), 4)
         self.assertTrue(all(snapshot == snapshots[0] for snapshot in snapshots))
 
 

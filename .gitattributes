@@ -1,5 +1,4 @@
-scripts/reconcile_compression_trust.py -text
-scripts/reference_cpu_benchmark.py -text
+# Preserve original bytes wherever the study records cryptographic checksums.
 scripts/evaluate_frozen_test.py -text whitespace=cr-at-eol
 scripts/validate_weighted_reference.py -text whitespace=cr-at-eol
 scripts/reconcile_compression_trust.py -text whitespace=cr-at-eol
@@ -15,3 +14,9 @@ results/trust/reference_weighted_20261213T082037Z/timing_trace.csv -text whitesp
 results/trust/reference_weighted_20261213T082037Z/validation_metrics.csv -text whitespace=cr-at-eol
 results/trust/reference_weighted_20261213T082037Z/validation_predictions.csv -text whitespace=cr-at-eol
 results/final_test/frozen_weighted_d4a13f913378/** -text whitespace=cr-at-eol
+results/trust/final_candidate_freeze.json -text whitespace=cr-at-eol
+results/trust/reference_weighted_20261213T082037Z/executed_validation_script.py.txt -text
+results/compression_cost/reference_cpu_20261213T072227Z/protocol.json -text
+results/master/** text eol=lf
+notebooks/*.ipynb text eol=lf
+*.pdf binary

@@ -1,0 +1,222 @@
+[
+  {
+    "method":"baseline_mlp",
+    "evidence":"Provisional: MSI recall, reference subset timing",
+    "mean_textile_recall":0.1489361702,
+    "min_textile_recall":0.1276595745,
+    "max_state_mb":0.401055,
+    "worst_median_ms":1.2028499987,
+    "worst_p95_ms":1.8015150054,
+    "seeds_passing":0
+  },
+  {
+    "method":"distilled_student",
+    "evidence":"Provisional: MSI recall, reference subset timing",
+    "mean_textile_recall":0.0,
+    "min_textile_recall":0.0,
+    "max_state_mb":0.3898,
+    "worst_median_ms":4.5814500045,
+    "worst_p95_ms":7.7380750045,
+    "seeds_passing":0
+  },
+  {
+    "method":"dynamic_int8",
+    "evidence":"Provisional: MSI recall, reference subset timing",
+    "mean_textile_recall":0.7234042553,
+    "min_textile_recall":0.6595744681,
+    "max_state_mb":44.710205,
+    "worst_median_ms":8.9245499985,
+    "worst_p95_ms":12.0680799962,
+    "seeds_passing":2
+  },
+  {
+    "method":"full_depth_dependent",
+    "evidence":"Provisional: MSI recall, reference subset timing",
+    "mean_textile_recall":0.7234042553,
+    "min_textile_recall":0.6595744681,
+    "max_state_mb":44.807217,
+    "worst_median_ms":8.8444499997,
+    "worst_p95_ms":10.4807699972,
+    "seeds_passing":2
+  },
+  {
+    "method":"head_only",
+    "evidence":"Provisional: MSI recall, reference subset timing",
+    "mean_textile_recall":0.4539007092,
+    "min_textile_recall":0.4468085106,
+    "max_state_mb":44.805723,
+    "worst_median_ms":19.9396500029,
+    "worst_p95_ms":23.1268100004,
+    "seeds_passing":0
+  },
+  {
+    "method":"labels_only_student",
+    "evidence":"Provisional: MSI recall, reference subset timing",
+    "mean_textile_recall":0.1276595745,
+    "min_textile_recall":0.085106383,
+    "max_state_mb":0.389858,
+    "worst_median_ms":4.3722499977,
+    "worst_p95_ms":5.8398900066,
+    "seeds_passing":0
+  },
+  {
+    "method":"low_rank_adapters",
+    "evidence":"Provisional: MSI recall, reference subset timing",
+    "mean_textile_recall":0.6241134752,
+    "min_textile_recall":0.5744680851,
+    "max_state_mb":44.806827,
+    "worst_median_ms":7.8993499992,
+    "worst_p95_ms":9.2622800054,
+    "seeds_passing":0
+  },
+  {
+    "method":"random_init_control",
+    "evidence":"Provisional: MSI recall, reference subset timing",
+    "mean_textile_recall":0.3971631206,
+    "min_textile_recall":0.3617021277,
+    "max_state_mb":44.807087,
+    "worst_median_ms":9.0465499961,
+    "worst_p95_ms":10.6009400071,
+    "seeds_passing":0
+  },
+  {
+    "method":"scratch_cnn",
+    "evidence":"Provisional: MSI recall, reference subset timing",
+    "mean_textile_recall":0.1276595745,
+    "min_textile_recall":0.085106383,
+    "max_state_mb":0.389562,
+    "worst_median_ms":4.2103999949,
+    "worst_p95_ms":5.3409550041,
+    "seeds_passing":0
+  },
+  {
+    "method":"scratch_cnn_no_warmup",
+    "evidence":"Provisional: MSI recall, reference subset timing",
+    "mean_textile_recall":0.1276595745,
+    "min_textile_recall":0.085106383,
+    "max_state_mb":0.389916,
+    "worst_median_ms":3.9550999936,
+    "worst_p95_ms":5.6237200057,
+    "seeds_passing":0
+  },
+  {
+    "method":"static_int8_per_channel",
+    "evidence":"Provisional: MSI recall, reference subset timing",
+    "mean_textile_recall":0.7163120567,
+    "min_textile_recall":0.6595744681,
+    "max_state_mb":11.319115,
+    "worst_median_ms":3.4061999977,
+    "worst_p95_ms":3.9963299867,
+    "seeds_passing":2
+  },
+  {
+    "method":"static_int8_per_tensor",
+    "evidence":"Provisional: MSI recall, reference subset timing",
+    "mean_textile_recall":0.6737588652,
+    "min_textile_recall":0.6382978723,
+    "max_state_mb":11.230137,
+    "worst_median_ms":2.9412000076,
+    "worst_p95_ms":4.1136200132,
+    "seeds_passing":1
+  },
+  {
+    "method":"full_depth_dependent_weighted",
+    "evidence":"Full reference validation and timing",
+    "mean_textile_recall":0.7872340426,
+    "min_textile_recall":0.7659574468,
+    "max_state_mb":44.807217,
+    "worst_median_ms":17.7627500016,
+    "worst_p95_ms":27.5029499979,
+    "seeds_passing":3
+  },
+  {
+    "method":"no_additions",
+    "evidence":"No official deployment benchmark for this condition",
+    "mean_textile_recall":0.1276595745,
+    "min_textile_recall":0.085106383,
+    "max_state_mb":null,
+    "worst_median_ms":null,
+    "worst_p95_ms":null,
+    "seeds_passing":0
+  },
+  {
+    "method":"equal_count_real_repeat",
+    "evidence":"No official deployment benchmark for this condition",
+    "mean_textile_recall":0.3687943262,
+    "min_textile_recall":0.3404255319,
+    "max_state_mb":null,
+    "worst_median_ms":null,
+    "worst_p95_ms":null,
+    "seeds_passing":0
+  },
+  {
+    "method":"conditional_vae_generated",
+    "evidence":"No official deployment benchmark for this condition",
+    "mean_textile_recall":0.2127659574,
+    "min_textile_recall":0.1914893617,
+    "max_state_mb":null,
+    "worst_median_ms":null,
+    "worst_p95_ms":null,
+    "seeds_passing":0
+  },
+  {
+    "method":"router_always_cheap",
+    "evidence":"MSI replay only; reference policy cost not established",
+    "mean_textile_recall":0.1276595745,
+    "min_textile_recall":0.085106383,
+    "max_state_mb":null,
+    "worst_median_ms":null,
+    "worst_p95_ms":null,
+    "seeds_passing":0
+  },
+  {
+    "method":"router_always_expensive",
+    "evidence":"MSI replay only; reference policy cost not established",
+    "mean_textile_recall":0.7234042553,
+    "min_textile_recall":0.6595744681,
+    "max_state_mb":null,
+    "worst_median_ms":null,
+    "worst_p95_ms":null,
+    "seeds_passing":0
+  },
+  {
+    "method":"router_always_review",
+    "evidence":"MSI replay only; reference policy cost not established",
+    "mean_textile_recall":0.0,
+    "min_textile_recall":0.0,
+    "max_state_mb":null,
+    "worst_median_ms":null,
+    "worst_p95_ms":null,
+    "seeds_passing":0
+  },
+  {
+    "method":"router_confidence",
+    "evidence":"MSI replay only; reference policy cost not established",
+    "mean_textile_recall":0.7234042553,
+    "min_textile_recall":0.6595744681,
+    "max_state_mb":null,
+    "worst_median_ms":null,
+    "worst_p95_ms":null,
+    "seeds_passing":0
+  },
+  {
+    "method":"router_gradient",
+    "evidence":"MSI replay only; reference policy cost not established",
+    "mean_textile_recall":0.7234042553,
+    "min_textile_recall":0.6595744681,
+    "max_state_mb":null,
+    "worst_median_ms":null,
+    "worst_p95_ms":null,
+    "seeds_passing":0
+  },
+  {
+    "method":"scratch_cnn_weighted",
+    "evidence":"MSI weighted-policy study only",
+    "mean_textile_recall":0.219858156,
+    "min_textile_recall":0.1914893617,
+    "max_state_mb":null,
+    "worst_median_ms":null,
+    "worst_p95_ms":null,
+    "seeds_passing":0
+  }
+]

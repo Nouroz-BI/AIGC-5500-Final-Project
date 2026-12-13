@@ -1,0 +1,4 @@
+method,seed,textile_recall_validation,state_mb,worst_repeat_median_ms,worst_repeat_p95_ms,evidence,recall_ok,size_ok,timing_ok,numeric_pass,accuracy,macro_f1,textile_recall_test,ci_low,ci_high,test_recall_target_met
+full_depth_dependent_weighted,0,0.765957446809,44.807217,17.7627500016,27.5029499979,Full reference validation and timing,True,True,True,True,0.834722222222,0.837497858879,0.74,0.604468427352,0.841284725064,True
+full_depth_dependent_weighted,1,0.829787234043,44.807217,7.81794999784,9.15579000502,Full reference validation and timing,True,True,True,True,0.806944444444,0.81348782313,0.78,0.647584504187,0.872460840298,True
+full_depth_dependent_weighted,2,0.765957446809,44.807217,9.66134999908,11.8542200078,Full reference validation and timing,True,True,True,True,0.841666666667,0.840532392251,0.78,0.647584504187,0.872460840298,True

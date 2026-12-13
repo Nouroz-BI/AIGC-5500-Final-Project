@@ -1,0 +1,23 @@
+method,evidence,mean_textile_recall,min_textile_recall,max_state_mb,worst_median_ms,worst_p95_ms,seeds_passing
+baseline_mlp,"Provisional: MSI recall, reference subset timing",0.148936170213,0.127659574468,0.401055,1.20284999866,1.80151500535,0
+distilled_student,"Provisional: MSI recall, reference subset timing",0,0,0.3898,4.58145000448,7.73807500445,0
+dynamic_int8,"Provisional: MSI recall, reference subset timing",0.723404255319,0.659574468085,44.710205,8.92454999848,12.0680799962,2
+full_depth_dependent,"Provisional: MSI recall, reference subset timing",0.723404255319,0.659574468085,44.807217,8.84444999974,10.4807699972,2
+head_only,"Provisional: MSI recall, reference subset timing",0.45390070922,0.446808510638,44.805723,19.9396500029,23.1268100004,0
+labels_only_student,"Provisional: MSI recall, reference subset timing",0.127659574468,0.0851063829787,0.389858,4.37224999769,5.83989000661,0
+low_rank_adapters,"Provisional: MSI recall, reference subset timing",0.624113475177,0.574468085106,44.806827,7.89934999921,9.26228000535,0
+random_init_control,"Provisional: MSI recall, reference subset timing",0.397163120567,0.36170212766,44.807087,9.04654999613,10.6009400071,0
+scratch_cnn,"Provisional: MSI recall, reference subset timing",0.127659574468,0.0851063829787,0.389562,4.21039999492,5.34095500407,0
+scratch_cnn_no_warmup,"Provisional: MSI recall, reference subset timing",0.127659574468,0.0851063829787,0.389916,3.95509999362,5.62372000568,0
+static_int8_per_channel,"Provisional: MSI recall, reference subset timing",0.716312056738,0.659574468085,11.319115,3.4061999977,3.99632998669,2
+static_int8_per_tensor,"Provisional: MSI recall, reference subset timing",0.673758865248,0.63829787234,11.230137,2.94120000763,4.11362001323,1
+full_depth_dependent_weighted,Full reference validation and timing,0.787234042553,0.765957446809,44.807217,17.7627500016,27.5029499979,3
+no_additions,No official deployment benchmark for this condition,0.127659574468,0.0851063829787,,,,0
+equal_count_real_repeat,No official deployment benchmark for this condition,0.368794326241,0.340425531915,,,,0
+conditional_vae_generated,No official deployment benchmark for this condition,0.212765957447,0.191489361702,,,,0
+router_always_cheap,MSI replay only; reference policy cost not established,0.127659574468,0.0851063829787,,,,0
+router_always_expensive,MSI replay only; reference policy cost not established,0.723404255319,0.659574468085,,,,0
+router_always_review,MSI replay only; reference policy cost not established,0,0,,,,0
+router_confidence,MSI replay only; reference policy cost not established,0.723404255319,0.659574468085,,,,0
+router_gradient,MSI replay only; reference policy cost not established,0.723404255319,0.659574468085,,,,0
+scratch_cnn_weighted,MSI weighted-policy study only,0.219858156028,0.191489361702,,,,0

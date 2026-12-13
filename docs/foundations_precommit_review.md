@@ -1,5 +1,7 @@
 # Notebook 01 precommit review
 
+> **Historical run record.** This document describes the component at the time of development. For the submitted results, environment and run order, use the [current guide](../README.md).
+
 Reviewed milestone: December 8, 2026. Input: Daniel's executed 22-page
 `01_foundations.pdf`, compared with the supplied foundations implementation and
 frozen preparation contract. All unit tests had passed on Daniel's machine.

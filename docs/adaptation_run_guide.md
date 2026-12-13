@@ -1,5 +1,7 @@
 # Adaptation (notebook 02) run guide
 
+> **Historical run record.** This document describes the component at the time of development. For the submitted results, environment and run order, use the [current guide](../README.md).
+
 Owner: Abhi Patel. Code: `src/adaptation_models.py`, `src/adaptation.py`,
 `src/adaptation_plots.py`. Tests: `tests/test_adaptation.py` (13 CPU tests on constructed images).
 
