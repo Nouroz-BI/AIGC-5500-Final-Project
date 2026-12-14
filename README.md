@@ -8,7 +8,11 @@ We recommend a **supervised classroom trial** of a fully fine-tuned, temperature
 
 ## Video presentation
 
-Daniel Castillo is the planned presenter. The recording is pending.
+| | |
+| --- | --- |
+| **Presenter** | Eric Ly |
+| **Length** | 19:20 minutes |
+| **Link** | [Watch the video on Humber OneDrive](https://humberital-my.sharepoint.com/:v:/r/personal/n10036594_humber_ca/_layouts/15/stream.aspx?id=%2Fpersonal%2Fn10036594_humber_ca%2FDocuments%2FAIGC-5500%20Final%20Video%20Presentation.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&share=cQpmC_h7Gq24RLPUKgR7OtLcEgUCAk9pLMLbtHDOARxIQjpq0g) |
 
 ## Reproduce the submission
 
